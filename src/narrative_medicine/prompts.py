@@ -14,6 +14,13 @@ METAPHOR_STRUCTURE_HINTS = (
     "Favor action-verb metaphors, where the verb carries the image.",
     "Favor sensory-adjective metaphors that make a bodily sensation tangible.",
     "Favor transformation metaphors using constructions such as 'became' or 'turned into'.",
+    "Use a transitive verb where the sensation or emotion acts like a physical object (e.g., 'Anxiety knotted my stomach.').",
+    "Make the body part itself transform into another material or state (e.g., 'My calves hardened into iron.').",
+    "Describe the sensation as an object occupying or lining a body part (e.g., 'Sandpaper lined my throat.').",
+    "Place a weather, sound, or spatial phenomenon inside the body without using 'was/is' (e.g., 'Fog pooled behind my eyes.').",
+    "Convey the metaphor through material adjectives rather than nouns (e.g., 'A tinny, frayed ache pulled at my jaw.').",
+    "Frame the sensation by how it moves or travels (e.g., 'Dizziness spiraled down my spine.').",
+    "Imply a physical tool or force acting on the body without naming it as a copula (e.g., 'Every cough sawed at my sternum.').",
 )
 
 _CATEGORY_INSTRUCTIONS = {
