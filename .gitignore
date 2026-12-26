@@ -1,0 +1,7 @@
+Wi25_ResponsibleGenerationSyntheticDatasets.pdf
+
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
