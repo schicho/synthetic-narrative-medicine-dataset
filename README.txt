@@ -14,23 +14,24 @@ The dataset is stored as UTF-8 CSV with a header and these columns:
 - Phrase: the generated sentence, reviewed and corrected by project members.
 - Category: one of metaphor, other_figures_of_speech, or non-rhetorical.
 - Notes: optional comments or context. Generated records include run and model
-  provenance and a prompted figure subtype when applicable. Prompted subtype
-  is provenance, not a verified label; record manual corrections or verified
-  subtypes here if useful.
+  provenance and the selected prompt modifier. Prompted modifier is provenance,
+  not a verified label; record manual corrections or verified subtypes here if
+  useful.
 
 Scope and label ontology:
 - metaphor: a direct non-literal identification of one thing with another
   ("My heartbeat was a drum"). A simile using "like" or "as ... as" is not
   labelled metaphor.
-- other_figures_of_speech: a non-metaphorical rhetorical device. The initial
-  controlled subtypes are simile, hyperbole, rhetorical question, and
-  repetition/anaphora. Personification is excluded from the initial taxonomy
-  because it is often metaphorical and can blur the no-metaphor boundary.
+- other_figures_of_speech: a non-metaphorical rhetorical device. The modifiers
+  include simile, hyperbole, rhetorical question, repetition/anaphora, litotes,
+  understatement, antithesis, asyndeton, polysyndeton, and paradox.
+  Personification is excluded because it can blur the no-metaphor boundary.
 - non-rhetorical: a literal, direct patient or care statement without a
   rhetorical device.
 The project brief's "heart ... like a drum" sentence is a simile and belongs
-to other_figures_of_speech. The subtype is recorded in Notes to permit
-subtype-level balancing while preserving the requested three Category labels.
+to other_figures_of_speech. The selected modifier is recorded in Notes to
+permit subtype-level balancing while preserving the requested three Category
+labels.
 
 Generation method:
 Sentences can be generated with a locally running model through the
@@ -40,7 +41,7 @@ The default endpoint is http://localhost:1234/v1. Record the exact model name,
 model version/file, quantization, LM Studio version, generation date, and
 relevant settings in the project records before creating the final dataset.
 Generation writes to a CSV and a JSON Lines run manifest next to the CSV with
-the exact prompt, model ID, category/subtype, timestamp, temperature, and
+the exact prompt, model ID, category/modifier, timestamp, temperature, and
 output path. Generated labels are intended labels, not verified ground truth;
 manually inspect and correct the CSV before using it as reviewed data.
 
@@ -54,15 +55,9 @@ Prompt templates used by the command:
   experiences. Avoid real patient details, diagnoses, and medical advice.
 - Other figures: Generate {count} distinct short, natural sentences about
   bodily sensations or care, using exactly one selected device per generation
-  batch: simile, hyperbole, rhetorical question, or repetition/anaphora. Use
-  the `--figure-type` option to select it. Separate prompts support better
-  subtype coverage than asking one prompt to mix devices; the selected type is
-  recorded in Notes as prompt provenance, not as a verified annotation.
-  The prompts require an explicit simile marker, an obvious subjective
-  exaggeration for hyperbole, a question mark for rhetorical questions, and
-  repeated clause openings for anaphora. Review every sentence for label fit.
-  If targeting 500 examples in the other-figures class, aim for about 125
-  reviewed examples of each subtype.
+  batch. A modifier is selected randomly for each call and recorded in Notes
+  as prompt provenance, not as a verified annotation. The prompts set clear
+  boundaries and examples for each device. Review every sentence for label fit.
 - Non-rhetorical: Generate {count} distinct short, plain sentences in a
   patient's voice, reporting a specific bodily sensation or moment of care
   literally (for example, "I felt pain in my lower back while sitting"). Do
@@ -77,7 +72,7 @@ batches, inspect and edit every output, and retain model/prompt manifests.
 Responsible-generation procedure:
 1. Define the scope and label boundaries above before generation. The paper
    recommends an explicit ontology; this project uses a three-class rhetorical
-   ontology with four controlled subtypes under the non-metaphor class.
+   ontology with controlled modifiers under each class.
 2. Compare candidate local models on the same prompt, batch size, and settings.
    Record model IDs and settings; select based on human-assessed label fit,
    naturalness, diversity, and absence of bias, not on one output alone.
@@ -90,9 +85,8 @@ Responsible-generation procedure:
    `semantic-audit` for anchor-based cosine similarities and a PCA projection,
    and `balance` for lexical and structural feature summaries.
    These automated measures are exploratory only; they do not prove a label.
-5. Balance to at least 500 manually checked examples per top-level class. For the
-   500-example non-metaphor class, target about 125 examples for each of the
-   four rhetorical subtypes. Inspect sentence-length, first-person,
+5. Balance to at least 500 manually checked examples per top-level class.
+   Inspect modifier coverage and sentence-length, first-person,
    negation, and question distributions as prompts are iterated. These
    automatically reported text features are simple proxies, not full linguistic
    analyses.

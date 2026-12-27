@@ -29,10 +29,7 @@ the LM Studio server; it may vary by model and LM Studio configuration.
 
 ```console
 uv run narrative-medicine generate metaphor 10 --model local-model
-uv run narrative-medicine generate other_figures_of_speech 10 --figure-type simile --model local-model
-uv run narrative-medicine generate other_figures_of_speech 10 --figure-type hyperbole --model local-model
-uv run narrative-medicine generate other_figures_of_speech 10 --figure-type rhetorical-question --model local-model
-uv run narrative-medicine generate other_figures_of_speech 10 --figure-type repetition --model local-model
+uv run narrative-medicine generate other_figures_of_speech 10 --model local-model
 uv run narrative-medicine generate non-rhetorical 10 --model local-model
 ```
 
@@ -42,30 +39,28 @@ file. Generated category labels are intended labels, not verified ground truth.
 Manually inspect and correct or remove rows directly in the CSV before using
 them as reviewed data.
 
-Metaphor prompts randomly select an action-verb, sensory-adjective, or
-transformation structure focus for each batch to reduce repeated sentence
-patterns; the selected focus is included in each generated row's `Notes` and
-in the run manifest. Generation uses temperature 0.9 and frequency penalty
-0.2. If the model returns more non-empty lines than requested, the first
-requested number are kept and a warning is logged; responses with too few
-lines are retried.
+Each generation randomly selects one modifier from the selected category to
+reduce repeated sentence patterns. For `other_figures_of_speech`, this selects
+the rhetorical device (such as simile, hyperbole, or repetition) for the batch.
+The selected modifier is recorded in each generated row's `Notes` and in the
+run manifest. Generation uses temperature 0.9 and frequency penalty 0.2. If the
+model returns more non-empty lines than requested, the first requested number
+are kept and a warning is logged; responses with too few lines are retried.
 
 ```console
 uv run narrative-medicine generate metaphor 10 --model local-model \
   --output data/drafts/synthetic_dataset.csv
 ```
 
-Generate each class and subtype into separate CSV files or append batches to
-one file. The CSV keeps the assignment's four-column schema: `ID`, `Phrase`,
+Generate each class into separate CSV files or append batches to one file. The
+modifier is selected randomly for each batch; repeat generation to build subtype
+coverage. The CSV keeps the assignment's four-column schema: `ID`, `Phrase`,
 `Category`, and `Notes`. Review directly in a spreadsheet or text editor:
 check that the phrase fits its assigned class, edit or delete unsuitable rows,
 and optionally record a verified figure subtype in `Notes`. The generated
-subtype in `Notes` records the prompt used, not an independently verified
-annotation. For `other_figures_of_speech`, `--figure-type` is required.
-Separate batches support simile, hyperbole, rhetorical question, and
-repetition/anaphora; aim for roughly 125 manually accepted examples of each if
-targeting 500 examples in the class. Preserve the original outputs or run
-manifests if you need an audit trail of edits.
+modifier in `Notes` records the prompt used, not an independently verified
+annotation. Preserve the original outputs or run manifests if you need an
+audit trail of edits.
 
 ## Validate and evaluate
 

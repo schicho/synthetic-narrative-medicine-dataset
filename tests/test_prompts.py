@@ -2,9 +2,14 @@ import pytest
 
 from narrative_medicine.generation import _parse_sentences
 from narrative_medicine.prompts import (
-    METAPHOR_STRUCTURE_HINTS,
     build_prompt,
+    choose_modifier,
+    get_modifiers,
 )
+
+METAPHOR_MODIFIERS = get_modifiers("metaphor")
+OTHER_FIGURE_MODIFIERS = get_modifiers("other_figures_of_speech")
+NON_RHETORICAL_MODIFIERS = get_modifiers("non-rhetorical")
 
 
 def test_build_prompt_rejects_unknown_category():
@@ -22,69 +27,79 @@ def test_metaphor_prompt_requests_concrete_direct_images():
     assert "natural, concrete sentences" in prompt
 
 
-@pytest.mark.parametrize("structure_hint", METAPHOR_STRUCTURE_HINTS)
-def test_metaphor_prompt_includes_structure_hint(structure_hint):
-    prompt = build_prompt("metaphor", 3, structure_hint=structure_hint)
+@pytest.mark.parametrize("modifier", METAPHOR_MODIFIERS)
+def test_metaphor_prompt_includes_modifier(modifier):
+    prompt = build_prompt("metaphor", 3, modifier)
 
-    assert f"Structure focus for this batch: {structure_hint}" in prompt
-    assert "vary sentence openings and grammatical constructions" in prompt
+    assert f"Modifier for this batch: {modifier.instruction}" in prompt
 
 
-def test_metaphor_prompt_randomly_selects_structure_hint(monkeypatch):
+@pytest.mark.parametrize(
+    "category",
+    ("metaphor", "other_figures_of_speech", "non-rhetorical"),
+)
+def test_modifier_is_randomly_selected_for_each_category(category, monkeypatch):
     from narrative_medicine import prompts
 
+    expected_modifier = get_modifiers(category)[1]
     monkeypatch.setattr(
         prompts.random,
         "choice",
-        lambda hints: hints[1],
+        lambda modifiers: modifiers[1],
     )
 
-    assert METAPHOR_STRUCTURE_HINTS[1] in build_prompt("metaphor", 3)
+    assert choose_modifier(category) == expected_modifier
+    assert expected_modifier.instruction in build_prompt(category, 3)
+
+
+@pytest.mark.parametrize("modifier", NON_RHETORICAL_MODIFIERS)
+def test_non_rhetorical_prompt_includes_plain_language_modifier(modifier):
+    prompt = build_prompt("non-rhetorical", 3, modifier)
+
+    assert f"Modifier for this batch: {modifier.instruction}" in prompt
 
 
 def test_other_figures_prompt_distinguishes_similes_from_metaphors():
-    prompt = build_prompt("other_figures_of_speech", 3, "simile")
+    simile = next(m for m in OTHER_FIGURE_MODIFIERS if m.name == "simile")
+    prompt = build_prompt("other_figures_of_speech", 3, simile)
 
-    assert "exactly the requested non-metaphorical figure of speech" in prompt
-    assert "My heart beat like a drum while I waited" in prompt
-    assert "Keep the rest of the sentence literal" in prompt
-    assert "Do not include a direct metaphor" in prompt
+    assert "Each sentence must clearly use the requested device" in prompt
+    assert "simile is the only comparison device" in prompt
+    assert "'like', 'as ... as', or 'the way ...'" in prompt
+    assert "My stiff knee moved like a rusted hinge" in prompt
+    assert "My knee locked into iron" in prompt
 
 
 def test_non_rhetorical_prompt_requests_patient_voice_and_literal_reports():
     prompt = build_prompt("non-rhetorical", 3)
 
-    assert "plain, natural sentences in a patient's voice" in prompt
-    assert "I felt pain in my lower back while sitting" in prompt
-    assert "general medical explanations" in prompt
-    assert "idioms (such as 'a lump in my throat')" in prompt
+    assert "plain, literal sentences in a patient's voice" in prompt
+    assert "My left wrist swelled slightly after I lifted the box" in prompt
+    assert "General medical textbook statements" in prompt
+    assert "dead metaphors" in prompt
 
 
-@pytest.mark.parametrize(
-    ("figure_type", "expected"),
-    [
-        ("simile", "'like' or 'as ... as'"),
-        ("hyperbole", "exaggerate only the count or duration"),
-        ("rhetorical-question", "the speaker is not seeking an actual answer"),
-        ("repetition", "at the start of at least three clauses"),
-    ],
-)
-def test_each_other_figure_has_a_specific_prompt(figure_type, expected):
-    prompt = build_prompt("other_figures_of_speech", 2, figure_type)
+@pytest.mark.parametrize("modifier", OTHER_FIGURE_MODIFIERS)
+def test_each_other_figure_modifier_has_examples_and_device_boundaries(modifier):
+    prompt = build_prompt("other_figures_of_speech", 2, modifier)
 
-    assert expected in prompt
+    assert prompt.count("GOOD:") == 3
+    assert 1 <= prompt.count("NOT THIS DEVICE:") <= 2
 
 
-def test_other_figures_requires_an_explicit_device():
-    with pytest.raises(ValueError, match="Choose a figure type"):
-        build_prompt("other_figures_of_speech", 2)
+def test_non_comparison_figure_prompt_separates_device_families():
+    hyperbole = next(m for m in OTHER_FIGURE_MODIFIERS if m.name == "hyperbole")
+    prompt = build_prompt("other_figures_of_speech", 3, hyperbole)
+
+    assert "are non-comparison devices" in prompt
+    assert "do not use 'like' or 'as ... as' comparisons" in prompt
+    assert "Across the batch, vary subjects, verbs, settings, sentence openings" in prompt
+    assert "should be injected outside this static prompt" in prompt
 
 
-def test_figure_type_is_only_valid_for_other_figures():
-    with pytest.raises(ValueError, match="only be used"):
-        build_prompt("metaphor", 2, "simile")
-    with pytest.raises(ValueError, match="Unsupported figure type"):
-        build_prompt("other_figures_of_speech", 2, "personification")
+def test_modifier_must_belong_to_requested_category():
+    with pytest.raises(ValueError, match="Unsupported modifier"):
+        build_prompt("metaphor", 2, OTHER_FIGURE_MODIFIERS[0])
 
 
 def test_prompt_requests_exact_count_of_newline_separated_sentences():
@@ -193,16 +208,3 @@ def test_generate_sentences_trims_extra_lines_without_retry(monkeypatch):
         "key",
     ) == ["First.", "Second."]
     assert len(calls) == 1
-
-
-def test_generate_other_figures_requires_device_before_api_call():
-    from narrative_medicine.generation import generate_sentences
-
-    with pytest.raises(ValueError, match="Choose --figure-type"):
-        generate_sentences(
-            "other_figures_of_speech",
-            2,
-            "local-model",
-            "http://localhost:1234/v1",
-            "key",
-        )

@@ -16,7 +16,7 @@ def test_feature_balance_reports_class_subtype_and_linguistic_features(tmp_path)
                     "ID": "1",
                     "Phrase": "I did not sleep.",
                     "Category": "other_figures_of_speech",
-                    "Notes": "Prompted figure: rhetorical-question",
+                    "Notes": "Prompted modifier: rhetorical-question",
                 },
                 {
                     "ID": "2",

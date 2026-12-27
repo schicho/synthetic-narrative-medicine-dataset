@@ -9,7 +9,9 @@ CATEGORIES = (
     "non-rhetorical",
 )
 CSV_COLUMNS = ("ID", "Phrase", "Category", "Notes")
-_PROMPTED_FIGURE = re.compile(r"(?:^|;\s*)Prompted figure: ([^;]+)")
+_PROMPTED_FIGURE = re.compile(
+    r"(?:^|;\s*)(?:Prompted figure|Prompted modifier): ([^;]+)"
+)
 _TOKEN = re.compile(r"\b[\w'-]+\b", re.UNICODE)
 _FIRST_PERSON = {"i", "me", "my", "mine", "we", "us", "our", "ours"}
 _NEGATION = {

@@ -23,9 +23,8 @@ from narrative_medicine.generation import (
     generate_sentences,
 )
 from narrative_medicine.prompts import (
-    OTHER_FIGURE_TYPES,
     build_prompt,
-    choose_structure_hint,
+    choose_modifier,
 )
 from narrative_medicine.semantic import semantic_audit
 
@@ -40,14 +39,6 @@ def _parser() -> argparse.ArgumentParser:
     generate = commands.add_parser("generate", help="Generate a CSV batch via LM Studio.")
     generate.add_argument("category", choices=CATEGORIES)
     generate.add_argument("count", type=int)
-    generate.add_argument(
-        "--figure-type",
-        choices=OTHER_FIGURE_TYPES,
-        help=(
-            "Required for other_figures_of_speech; identifies the intended "
-            "device and is recorded in Notes."
-        ),
-    )
     generate.add_argument("--model", required=True, help="Model identifier served by LM Studio.")
     generate.add_argument(
         "--base-url",
@@ -123,30 +114,21 @@ def main(argv: list[str] | None = None) -> int:
     try:
         if args.command == "generate":
             run_id = str(uuid.uuid4())
-            structure_hint = choose_structure_hint(args.category)
+            modifier = choose_modifier(args.category)
             sentences = generate_sentences(
                 args.category,
                 args.count,
                 args.model,
                 args.base_url,
                 args.api_key,
-                args.figure_type,
-                structure_hint,
+                modifier,
             )
-            prompt = build_prompt(
-                args.category,
-                args.count,
-                args.figure_type,
-                structure_hint,
-            )
+            prompt = build_prompt(args.category, args.count, modifier)
             note_parts = [
                 f"Run: {run_id}",
                 f"Model: {args.model}",
+                f"Prompted modifier: {modifier.name}",
             ]
-            if args.figure_type:
-                note_parts.insert(1, f"Prompted figure: {args.figure_type}")
-            if structure_hint:
-                note_parts.insert(1, f"Structure focus: {structure_hint}")
             notes = "; ".join(note_parts)
             append_sentences(args.output, args.category, sentences, notes)
             run_record = {
@@ -154,7 +136,12 @@ def main(argv: list[str] | None = None) -> int:
                 "created_at_utc": datetime.now(UTC).isoformat(),
                 "model": args.model,
                 "category": args.category,
-                "figure_type": args.figure_type,
+                "modifier": modifier.name if modifier else None,
+                "figure_type": (
+                    modifier.name
+                    if args.category == "other_figures_of_speech" and modifier
+                    else None
+                ),
                 "count_requested": args.count,
                 "count_returned": len(sentences),
                 "temperature": TEMPERATURE,

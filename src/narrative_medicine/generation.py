@@ -4,11 +4,7 @@ import re
 from openai import OpenAI
 
 from narrative_medicine.dataset import CATEGORIES
-from narrative_medicine.prompts import (
-    OTHER_FIGURE_TYPES,
-    build_prompt,
-    choose_structure_hint,
-)
+from narrative_medicine.prompts import PromptModifier, build_prompt, choose_modifier
 
 logger = logging.getLogger(__name__)
 
@@ -44,8 +40,7 @@ def generate_sentences(
     model: str,
     base_url: str,
     api_key: str,
-    figure_type: str | None = None,
-    structure_hint: str | None = None,
+    modifier: PromptModifier | None = None,
 ) -> list[str]:
     if category not in CATEGORIES:
         raise ValueError(f"Unsupported category: {category}")
@@ -53,18 +48,9 @@ def generate_sentences(
         raise ValueError("Count must be at least 1.")
     if not model.strip():
         raise ValueError("Model name cannot be empty.")
-    if category == "other_figures_of_speech" and figure_type is None:
-        raise ValueError(
-            "Choose --figure-type for other_figures_of_speech: "
-            + ", ".join(OTHER_FIGURE_TYPES)
-        )
-    if category != "other_figures_of_speech" and figure_type is not None:
-        raise ValueError(
-            "--figure-type can only be used with other_figures_of_speech."
-        )
-    if category == "metaphor" and structure_hint is None:
-        structure_hint = choose_structure_hint(category)
-    prompt = build_prompt(category, count, figure_type, structure_hint)
+    if modifier is None:
+        modifier = choose_modifier(category)
+    prompt = build_prompt(category, count, modifier)
 
     client = OpenAI(base_url=base_url, api_key=api_key)
     messages = [
