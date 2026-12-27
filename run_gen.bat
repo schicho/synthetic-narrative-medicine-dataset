@@ -6,8 +6,8 @@ setlocal EnableExtensions EnableDelayedExpansion
 set "MODEL=%~1"
 if "%MODEL%"=="" set "MODEL=llama-3.2-3b-instruct"
 
-set "COUNT=10"
-set "RUNS=50"
+set "COUNT=5"
+set "RUNS=100"
 set "OUT_DIR=data"
 set "CATEGORIES=metaphor other_figures_of_speech non-rhetorical"
 
