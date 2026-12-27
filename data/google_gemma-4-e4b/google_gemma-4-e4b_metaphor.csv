@@ -1,0 +1,501 @@
+ID,Phrase,Category,Notes
+1,Throbbing pain stitched my thigh.,metaphor,Run: 4b53c3c1-4d7e-4e9a-af29-f5c0d8660a73; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+2,Shallow breaths dragged grit through my chest.,metaphor,Run: 4b53c3c1-4d7e-4e9a-af29-f5c0d8660a73; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+3,The sickness dumped lead weight into my gut.,metaphor,Run: 4b53c3c1-4d7e-4e9a-af29-f5c0d8660a73; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+4,Exhaustion pressed a damp blanket over my shoulders.,metaphor,Run: 4b53c3c1-4d7e-4e9a-af29-f5c0d8660a73; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+5,Vertigo spun a cage of copper wire behind my eyes.,metaphor,Run: 4b53c3c1-4d7e-4e9a-af29-f5c0d8660a73; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+6,A frantic rhythm rattled my ribs.,metaphor,Run: 4b53c3c1-4d7e-4e9a-af29-f5c0d8660a73; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+7,Cold pins injected fire into my fingertips.,metaphor,Run: 4b53c3c1-4d7e-4e9a-af29-f5c0d8660a73; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+8,Tightness knotted my neck into a steel cable.,metaphor,Run: 4b53c3c1-4d7e-4e9a-af29-f5c0d8660a73; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+9,Heat painted a copper film across my skin.,metaphor,Run: 4b53c3c1-4d7e-4e9a-af29-f5c0d8660a73; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+10,"Nausea coiled a thick, dark rope around my diaphragm.",metaphor,Run: 4b53c3c1-4d7e-4e9a-af29-f5c0d8660a73; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+11,My legs turned into wet concrete ascending the stairs.,metaphor,Run: 53252dc1-1d94-480a-9c3b-1cb06683aa92; Model: google/gemma-4-e4b; Prompted modifier: transformation
+12,"My breath became a thin, whistling stream through a clogged pipe.",metaphor,Run: 53252dc1-1d94-480a-9c3b-1cb06683aa92; Model: google/gemma-4-e4b; Prompted modifier: transformation
+13,"A deep, sluggish river of ache chewed through my right knee.",metaphor,Run: 53252dc1-1d94-480a-9c3b-1cb06683aa92; Model: google/gemma-4-e4b; Prompted modifier: transformation
+14,"The bile settled, turning my stomach into a slick, acidic basin.",metaphor,Run: 53252dc1-1d94-480a-9c3b-1cb06683aa92; Model: google/gemma-4-e4b; Prompted modifier: transformation
+15,"My eyelids weighed down, becoming two slabs of warm, leaden metal.",metaphor,Run: 53252dc1-1d94-480a-9c3b-1cb06683aa92; Model: google/gemma-4-e4b; Prompted modifier: transformation
+16,The fever pressed a hot sheet of copper against my cheek.,metaphor,Run: 53252dc1-1d94-480a-9c3b-1cb06683aa92; Model: google/gemma-4-e4b; Prompted modifier: transformation
+17,"The room spun, turning the horizon into a smear of watercolor paint.",metaphor,Run: 53252dc1-1d94-480a-9c3b-1cb06683aa92; Model: google/gemma-4-e4b; Prompted modifier: transformation
+18,"A tight, rigid band of anxiety cinched my chest.",metaphor,Run: 53252dc1-1d94-480a-9c3b-1cb06683aa92; Model: google/gemma-4-e4b; Prompted modifier: transformation
+19,"Pressure built behind my temples, turning the space into a hollow drum.",metaphor,Run: 53252dc1-1d94-480a-9c3b-1cb06683aa92; Model: google/gemma-4-e4b; Prompted modifier: transformation
+20,"My quickened pulse became a frantic, muffled tapping inside my wrist.",metaphor,Run: 53252dc1-1d94-480a-9c3b-1cb06683aa92; Model: google/gemma-4-e4b; Prompted modifier: transformation
+21,The dizziness turned my knees into unsteady scaffolding.,metaphor,Run: 6c24e38e-fabf-4883-8979-92c05b86d0d1; Model: google/gemma-4-e4b; Prompted modifier: transformation
+22,"Fatigue drained my limbs, leaving them weights of lead.",metaphor,Run: 6c24e38e-fabf-4883-8979-92c05b86d0d1; Model: google/gemma-4-e4b; Prompted modifier: transformation
+23,"The sharp ache in my back became a tight, burning cable.",metaphor,Run: 6c24e38e-fabf-4883-8979-92c05b86d0d1; Model: google/gemma-4-e4b; Prompted modifier: transformation
+24,My breath tightened into a fragile ribbon of gauze.,metaphor,Run: 6c24e38e-fabf-4883-8979-92c05b86d0d1; Model: google/gemma-4-e4b; Prompted modifier: transformation
+25,"Nausea warped my stomach, making it feel like overturned water.",metaphor,Run: 6c24e38e-fabf-4883-8979-92c05b86d0d1; Model: google/gemma-4-e4b; Prompted modifier: transformation
+26,A sudden fever turned the sweat coating my skin into slick oil.,metaphor,Run: 6c24e38e-fabf-4883-8979-92c05b86d0d1; Model: google/gemma-4-e4b; Prompted modifier: transformation
+27,"My headache gripped my temples, solidifying them into wet clay.",metaphor,Run: 6c24e38e-fabf-4883-8979-92c05b86d0d1; Model: google/gemma-4-e4b; Prompted modifier: transformation
+28,"Anxiety morphed my chest cavity into a narrow, constricting vise.",metaphor,Run: 6c24e38e-fabf-4883-8979-92c05b86d0d1; Model: google/gemma-4-e4b; Prompted modifier: transformation
+29,"My muscles tightened, turning my arms into rigid branches of driftwood.",metaphor,Run: 6c24e38e-fabf-4883-8979-92c05b86d0d1; Model: google/gemma-4-e4b; Prompted modifier: transformation
+30,"The persistent tremor shook my fingers, making them feel like buzzing reeds.",metaphor,Run: 6c24e38e-fabf-4883-8979-92c05b86d0d1; Model: google/gemma-4-e4b; Prompted modifier: transformation
+31,My muscles became heavy driftwood dragging me down.,metaphor,Run: 68b4a7f3-81ea-4419-9534-9599c00ba157; Model: google/gemma-4-e4b; Prompted modifier: transformation
+32,"The breath turned to a thin, brittle thread escaping my chest.",metaphor,Run: 68b4a7f3-81ea-4419-9534-9599c00ba157; Model: google/gemma-4-e4b; Prompted modifier: transformation
+33,"The ache in my ribs tightened, a cold iron band constricting me.",metaphor,Run: 68b4a7f3-81ea-4419-9534-9599c00ba157; Model: google/gemma-4-e4b; Prompted modifier: transformation
+34,"My stomach contents turned to sludge, coating my throat.",metaphor,Run: 68b4a7f3-81ea-4419-9534-9599c00ba157; Model: google/gemma-4-e4b; Prompted modifier: transformation
+35,"The world spun, the dizzying view folding into wet, slick oil.",metaphor,Run: 68b4a7f3-81ea-4419-9534-9599c00ba157; Model: google/gemma-4-e4b; Prompted modifier: transformation
+36,"My rapid pulse became a frantic, muffled drumbeat against my ribs.",metaphor,Run: 68b4a7f3-81ea-4419-9534-9599c00ba157; Model: google/gemma-4-e4b; Prompted modifier: transformation
+37,"The heat pressed over my skin, a thick sheet of humid copper.",metaphor,Run: 68b4a7f3-81ea-4419-9534-9599c00ba157; Model: google/gemma-4-e4b; Prompted modifier: transformation
+38,A sharp twinge in my hip carved itself into splintered wood.,metaphor,Run: 68b4a7f3-81ea-4419-9534-9599c00ba157; Model: google/gemma-4-e4b; Prompted modifier: transformation
+39,"My limbs felt like stuffed, sodden sponges, refusing to lift.",metaphor,Run: 68b4a7f3-81ea-4419-9534-9599c00ba157; Model: google/gemma-4-e4b; Prompted modifier: transformation
+40,"The edges of my vision blurred, dissolving into gray smoke.",metaphor,Run: 68b4a7f3-81ea-4419-9534-9599c00ba157; Model: google/gemma-4-e4b; Prompted modifier: transformation
+41,"The dizziness spun my vision into chipped, uneven glass.",metaphor,Run: 4ce30abc-35fc-4bf5-bc51-9d2958a10419; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+42,"A deep ache dragged through my thigh, a rusted chain pulling taut.",metaphor,Run: 4ce30abc-35fc-4bf5-bc51-9d2958a10419; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+43,"Fatigue settled across my shoulders, a dense wool blanket weighing me down.",metaphor,Run: 4ce30abc-35fc-4bf5-bc51-9d2958a10419; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+44,"My nausea coated my throat, a layer of spoiled metal.",metaphor,Run: 4ce30abc-35fc-4bf5-bc51-9d2958a10419; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+45,"The shallow breathing rattled my ribs, sounding like loose pebbles shifting.",metaphor,Run: 4ce30abc-35fc-4bf5-bc51-9d2958a10419; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+46,"A hot flush crept up my neck, a creeping current of warm dye.",metaphor,Run: 4ce30abc-35fc-4bf5-bc51-9d2958a10419; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+47,My temples pulsed with the insistent drumbeat of a distant machine.,metaphor,Run: 4ce30abc-35fc-4bf5-bc51-9d2958a10419; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+48,The stiffness around my joints felt like old leather pulling tight.,metaphor,Run: 4ce30abc-35fc-4bf5-bc51-9d2958a10419; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+49,"A tremor shook my hands, a tiny, frantic hummingbird trapped inside.",metaphor,Run: 4ce30abc-35fc-4bf5-bc51-9d2958a10419; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+50,"My chest held a pressure, a vise slowly tightening around the bone.",metaphor,Run: 4ce30abc-35fc-4bf5-bc51-9d2958a10419; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+51,Rust scraped the inside of my wrist with every pulse.,metaphor,Run: 6593cec5-c1d5-4b9d-8e9f-df869cfb3817; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+52,"A slick, warm rubber band tightened across my ribs.",metaphor,Run: 6593cec5-c1d5-4b9d-8e9f-df869cfb3817; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+53,Granite chips lodged deep within my tired lungs.,metaphor,Run: 6593cec5-c1d5-4b9d-8e9f-df869cfb3817; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+54,Wet gravel settled heavy in my lower belly.,metaphor,Run: 6593cec5-c1d5-4b9d-8e9f-df869cfb3817; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+55,Fine copper wire hummed beneath my skin's surface.,metaphor,Run: 6593cec5-c1d5-4b9d-8e9f-df869cfb3817; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+56,A film of sticky tar coated the back of my tongue.,metaphor,Run: 6593cec5-c1d5-4b9d-8e9f-df869cfb3817; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+57,"Small, gritty sand filled my empty sinuses.",metaphor,Run: 6593cec5-c1d5-4b9d-8e9f-df869cfb3817; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+58,"Thick, cool oil pooled in the pit of my throat.",metaphor,Run: 6593cec5-c1d5-4b9d-8e9f-df869cfb3817; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+59,A brittle cage clutched my diaphragm during breath.,metaphor,Run: 6593cec5-c1d5-4b9d-8e9f-df869cfb3817; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+60,Deep molasses pooled sluggishly behind my aching eyes.,metaphor,Run: 6593cec5-c1d5-4b9d-8e9f-df869cfb3817; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+61,Fine grit coated my tongue.,metaphor,Run: 4cff1b15-6f11-49d8-97d5-120347120c84; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+62,A tight rope cinched my ribs.,metaphor,Run: 4cff1b15-6f11-49d8-97d5-120347120c84; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+63,Damp gauze filled my airways.,metaphor,Run: 4cff1b15-6f11-49d8-97d5-120347120c84; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+64,A lead weight settled in my gut.,metaphor,Run: 4cff1b15-6f11-49d8-97d5-120347120c84; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+65,A sheet of oil slicked my vision.,metaphor,Run: 4cff1b15-6f11-49d8-97d5-120347120c84; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+66,Cold splinters pierced my joints.,metaphor,Run: 4cff1b15-6f11-49d8-97d5-120347120c84; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+67,A ticking clock hammered my chest wall.,metaphor,Run: 4cff1b15-6f11-49d8-97d5-120347120c84; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+68,The fever wrapped a plastic film around my skin.,metaphor,Run: 4cff1b15-6f11-49d8-97d5-120347120c84; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+69,Fine dust coated my throat lining.,metaphor,Run: 4cff1b15-6f11-49d8-97d5-120347120c84; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+70,Wet clay anchored my lower legs.,metaphor,Run: 4cff1b15-6f11-49d8-97d5-120347120c84; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+71,A sharp ache carved a canyon across my thigh.,metaphor,Run: 71a5a4e4-1ef6-444f-a0de-843bfc675f09; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+72,The sickness dropped a heavy stone into my gut.,metaphor,Run: 71a5a4e4-1ef6-444f-a0de-843bfc675f09; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+73,Anxiety knotted a steel wire inside my chest.,metaphor,Run: 71a5a4e4-1ef6-444f-a0de-843bfc675f09; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+74,A quick flutter tossed tiny pebbles against my ribs.,metaphor,Run: 71a5a4e4-1ef6-444f-a0de-843bfc675f09; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+75,Sleepiness weighed my eyelids into lead.,metaphor,Run: 71a5a4e4-1ef6-444f-a0de-843bfc675f09; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+76,The fever pressed a sheet of molten copper against my skin.,metaphor,Run: 71a5a4e4-1ef6-444f-a0de-843bfc675f09; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+77,"The vertigo spun a tight, brass gyroscope behind my eyes.",metaphor,Run: 71a5a4e4-1ef6-444f-a0de-843bfc675f09; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+78,Coldness seeped a thick resin through my fingers.,metaphor,Run: 71a5a4e4-1ef6-444f-a0de-843bfc675f09; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+79,The air pulled my lungs into damp sponges.,metaphor,Run: 71a5a4e4-1ef6-444f-a0de-843bfc675f09; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+80,A low pressure built a dull drum skin behind my forehead.,metaphor,Run: 71a5a4e4-1ef6-444f-a0de-843bfc675f09; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+81,The wave of vertigo washed over my inner ears.,metaphor,Run: 30391884-37e9-491e-a4c7-6a0fbff68971; Model: google/gemma-4-e4b; Prompted modifier: movement
+82,A current of dull heat tracked down my calf muscle.,metaphor,Run: 30391884-37e9-491e-a4c7-6a0fbff68971; Model: google/gemma-4-e4b; Prompted modifier: movement
+83,"My breath caught, a stone lodged in the trachea.",metaphor,Run: 30391884-37e9-491e-a4c7-6a0fbff68971; Model: google/gemma-4-e4b; Prompted modifier: movement
+84,"Lethargy crept up my limbs, anchoring them to the mattress.",metaphor,Run: 30391884-37e9-491e-a4c7-6a0fbff68971; Model: google/gemma-4-e4b; Prompted modifier: movement
+85,A tide of sourness rolled up from my gut.,metaphor,Run: 30391884-37e9-491e-a4c7-6a0fbff68971; Model: google/gemma-4-e4b; Prompted modifier: movement
+86,"My pulse hammered, a trapped bird against bone.",metaphor,Run: 30391884-37e9-491e-a4c7-6a0fbff68971; Model: google/gemma-4-e4b; Prompted modifier: movement
+87,A jagged lightning bolt traced a path from my shoulder blade.,metaphor,Run: 30391884-37e9-491e-a4c7-6a0fbff68971; Model: google/gemma-4-e4b; Prompted modifier: movement
+88,"The flush of fever burned, spreading across my neck.",metaphor,Run: 30391884-37e9-491e-a4c7-6a0fbff68971; Model: google/gemma-4-e4b; Prompted modifier: movement
+89,A swarm of cold insects danced across my outstretched fingertips.,metaphor,Run: 30391884-37e9-491e-a4c7-6a0fbff68971; Model: google/gemma-4-e4b; Prompted modifier: movement
+90,"Fatigue pulled at my core, a deep, gravitational undertow.",metaphor,Run: 30391884-37e9-491e-a4c7-6a0fbff68971; Model: google/gemma-4-e4b; Prompted modifier: movement
+91,A low tremor shook my bones into a jelly.,metaphor,Run: 4defed8d-3e35-4f0e-b54a-63d38c385115; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+92,The nausea pitched my stomach like a boat caught in open water.,metaphor,Run: 4defed8d-3e35-4f0e-b54a-63d38c385115; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+93,"A dull ache dragged through my thigh, a heavy river current.",metaphor,Run: 4defed8d-3e35-4f0e-b54a-63d38c385115; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+94,"My breath came out ragged and paper-thin, scraping the back of my throat.",metaphor,Run: 4defed8d-3e35-4f0e-b54a-63d38c385115; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+95,"The exhaustion settled on me, a thick coat of wet wool.",metaphor,Run: 4defed8d-3e35-4f0e-b54a-63d38c385115; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+96,A sharp wave of dizziness lifted my inner ear into a spinning carousel.,metaphor,Run: 4defed8d-3e35-4f0e-b54a-63d38c385115; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+97,"The fever pressed a hot palm against my forehead, sealing me in.",metaphor,Run: 4defed8d-3e35-4f0e-b54a-63d38c385115; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+98,"My chest cavity held a static tension, a tightly wound spring.",metaphor,Run: 4defed8d-3e35-4f0e-b54a-63d38c385115; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+99,"A deep fatigue weighted my eyelids, shutters closing against the light.",metaphor,Run: 4defed8d-3e35-4f0e-b54a-63d38c385115; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+100,The persistent throbbing behind my temples felt like grinding millstones.,metaphor,Run: 4defed8d-3e35-4f0e-b54a-63d38c385115; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+101,The skin across my ribs hardened into chitin.,metaphor,Run: e110bc8c-b17c-4a7a-8b8f-3c6791618181; Model: google/gemma-4-e4b; Prompted modifier: body-transformation
+102,"My breath tasted of hot, metallic filings.",metaphor,Run: e110bc8c-b17c-4a7a-8b8f-3c6791618181; Model: google/gemma-4-e4b; Prompted modifier: body-transformation
+103,"A dull ache chewed through my joints, turning them to wet sandstone.",metaphor,Run: e110bc8c-b17c-4a7a-8b8f-3c6791618181; Model: google/gemma-4-e4b; Prompted modifier: body-transformation
+104,My calves solidified into lengths of cold iron wire.,metaphor,Run: e110bc8c-b17c-4a7a-8b8f-3c6791618181; Model: google/gemma-4-e4b; Prompted modifier: body-transformation
+105,The low thrumming behind my eyes thickened to slow-moving honey.,metaphor,Run: e110bc8c-b17c-4a7a-8b8f-3c6791618181; Model: google/gemma-4-e4b; Prompted modifier: body-transformation
+106,"My stomach contents churned into heavy, cooling tar.",metaphor,Run: e110bc8c-b17c-4a7a-8b8f-3c6791618181; Model: google/gemma-4-e4b; Prompted modifier: body-transformation
+107,"The fatigue settled in my bones, a dense coat of wet wool.",metaphor,Run: e110bc8c-b17c-4a7a-8b8f-3c6791618181; Model: google/gemma-4-e4b; Prompted modifier: body-transformation
+108,My eyelids felt weighted with polished river stones.,metaphor,Run: e110bc8c-b17c-4a7a-8b8f-3c6791618181; Model: google/gemma-4-e4b; Prompted modifier: body-transformation
+109,"The flush beneath my cheeks stretched hot and thin, like stretched silk.",metaphor,Run: e110bc8c-b17c-4a7a-8b8f-3c6791618181; Model: google/gemma-4-e4b; Prompted modifier: body-transformation
+110,"My ankles turned brittle, cracking like dessicated twigs.",metaphor,Run: e110bc8c-b17c-4a7a-8b8f-3c6791618181; Model: google/gemma-4-e4b; Prompted modifier: body-transformation
+111,"A thick, resinous nausea coated my throat.",metaphor,Run: 66677878-3955-4351-bc6e-b0256d5cfde3; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+112,"My breath emerged, a ragged ribbon of damp linen.",metaphor,Run: 66677878-3955-4351-bc6e-b0256d5cfde3; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+113,"The persistent ache gnawed through my shin, a dull, rusted gear.",metaphor,Run: 66677878-3955-4351-bc6e-b0256d5cfde3; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+114,"My eyelids felt weighted with dense, cooling clay.",metaphor,Run: 66677878-3955-4351-bc6e-b0256d5cfde3; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+115,"A low, static grit scraped behind my teeth.",metaphor,Run: 66677878-3955-4351-bc6e-b0256d5cfde3; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+116,"The fever pressed a slick, oily film against my scalp.",metaphor,Run: 66677878-3955-4351-bc6e-b0256d5cfde3; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+117,"Dizziness spun through me, a brittle, shattered pane of glass.",metaphor,Run: 66677878-3955-4351-bc6e-b0256d5cfde3; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+118,"A deep, sluggish exhaustion settled, like wet peat moss.",metaphor,Run: 66677878-3955-4351-bc6e-b0256d5cfde3; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+119,"The rapid pulse hammered against me, a frantic bag of loose coins.",metaphor,Run: 66677878-3955-4351-bc6e-b0256d5cfde3; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+120,"My stomach twisted, a coiled length of taut, greasy wire.",metaphor,Run: 66677878-3955-4351-bc6e-b0256d5cfde3; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+121,"A cold syrup coated my throat, descending with each breath.",metaphor,Run: a723213b-6ab5-478b-872e-2fef130bf5ee; Model: google/gemma-4-e4b; Prompted modifier: movement
+122,"Fatigue dragged through my limbs, a heavy tide pulling me under.",metaphor,Run: a723213b-6ab5-478b-872e-2fef130bf5ee; Model: google/gemma-4-e4b; Prompted modifier: movement
+123,"Dizziness spun down my spine, a loose spool of thread unraveling.",metaphor,Run: a723213b-6ab5-478b-872e-2fef130bf5ee; Model: google/gemma-4-e4b; Prompted modifier: movement
+124,"A searing ache traveled from my shoulder, a whip cracking against bone.",metaphor,Run: a723213b-6ab5-478b-872e-2fef130bf5ee; Model: google/gemma-4-e4b; Prompted modifier: movement
+125,"Nausea crawled up my esophagus, a slick drain pipe emptying out.",metaphor,Run: a723213b-6ab5-478b-872e-2fef130bf5ee; Model: google/gemma-4-e4b; Prompted modifier: movement
+126,"The fever pulsed behind my eyes, a steady drumbeat of heat.",metaphor,Run: a723213b-6ab5-478b-872e-2fef130bf5ee; Model: google/gemma-4-e4b; Prompted modifier: movement
+127,"A tremor jittered through my hands, the delicate ringing of wind chimes.",metaphor,Run: a723213b-6ab5-478b-872e-2fef130bf5ee; Model: google/gemma-4-e4b; Prompted modifier: movement
+128,"Sharp pressure squeezed my chest, a vice gripping around my ribs.",metaphor,Run: a723213b-6ab5-478b-872e-2fef130bf5ee; Model: google/gemma-4-e4b; Prompted modifier: movement
+129,"My breath hitched in my chest, a sudden knot of wet rope tightening.",metaphor,Run: a723213b-6ab5-478b-872e-2fef130bf5ee; Model: google/gemma-4-e4b; Prompted modifier: movement
+130,"A persistent throbbing tracked through my temples, a slow, muddy river flow.",metaphor,Run: a723213b-6ab5-478b-872e-2fef130bf5ee; Model: google/gemma-4-e4b; Prompted modifier: movement
+131,"The nausea twisted my bowel into a cold, wet knot.",metaphor,Run: 24aa0bce-35e3-4844-bbd0-fb1e09b9d270; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+132,"A sharp ache chewed through my knee muscle, grinding teeth against bone.",metaphor,Run: 24aa0bce-35e3-4844-bbd0-fb1e09b9d270; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+133,"Exhaustion dragged my steps through deep, wet sand.",metaphor,Run: 24aa0bce-35e3-4844-bbd0-fb1e09b9d270; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+134,"A fever covered my skin, a thin, damp gauze.",metaphor,Run: 24aa0bce-35e3-4844-bbd0-fb1e09b9d270; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+135,The pressure pressed my ribs with the weight of deep water.,metaphor,Run: 24aa0bce-35e3-4844-bbd0-fb1e09b9d270; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+136,The dizziness swirled my vision into a rushing river current.,metaphor,Run: 24aa0bce-35e3-4844-bbd0-fb1e09b9d270; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+137,My frantic heart hammered my chest wall with the rhythm of a loose jackhammer.,metaphor,Run: 24aa0bce-35e3-4844-bbd0-fb1e09b9d270; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+138,Scratchiness ground my throat tissues with the bite of fine gravel.,metaphor,Run: 24aa0bce-35e3-4844-bbd0-fb1e09b9d270; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+139,A heavy tension held my shoulders like anchors weighted with iron.,metaphor,Run: 24aa0bce-35e3-4844-bbd0-fb1e09b9d270; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+140,A steady throb beat my forehead skin with the muffled drum of a distant machine.,metaphor,Run: 24aa0bce-35e3-4844-bbd0-fb1e09b9d270; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+141,A waxed tension tightened my chest muscles.,metaphor,Run: 55e157e7-c40a-432d-a236-19fc9d5483f1; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+142,Brittle static chewed at the edges of my hearing.,metaphor,Run: 55e157e7-c40a-432d-a236-19fc9d5483f1; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+143,Oiled numbness pooled beneath my eyelids.,metaphor,Run: 55e157e7-c40a-432d-a236-19fc9d5483f1; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+144,Tar-dark fatigue pulled my limbs down.,metaphor,Run: 55e157e7-c40a-432d-a236-19fc9d5483f1; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+145,Copper grit scraped down my throat with every swallow.,metaphor,Run: 55e157e7-c40a-432d-a236-19fc9d5483f1; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+146,"A brittle, hollow ache pulsed through my wrist bones.",metaphor,Run: 55e157e7-c40a-432d-a236-19fc9d5483f1; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+147,Waxed dread coated the inside of my cheeks.,metaphor,Run: 55e157e7-c40a-432d-a236-19fc9d5483f1; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+148,Rusted pressure built behind my sinuses.,metaphor,Run: 55e157e7-c40a-432d-a236-19fc9d5483f1; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+149,"The fever pressed a hot, hammered weight onto my skin.",metaphor,Run: 55e157e7-c40a-432d-a236-19fc9d5483f1; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+150,"A frayed, damp ache coiled low in my gut.",metaphor,Run: 55e157e7-c40a-432d-a236-19fc9d5483f1; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+151,My legs turned to wet concrete descending the stairs.,metaphor,Run: 68f9d252-a837-4f91-865a-20ca985bdd38; Model: google/gemma-4-e4b; Prompted modifier: transformation
+152,The sharp ache in my knee chewed through the bone marrow.,metaphor,Run: 68f9d252-a837-4f91-865a-20ca985bdd38; Model: google/gemma-4-e4b; Prompted modifier: transformation
+153,"My stomach churned into a slurry of cold, thick metal.",metaphor,Run: 68f9d252-a837-4f91-865a-20ca985bdd38; Model: google/gemma-4-e4b; Prompted modifier: transformation
+154,My breath became ragged and paper-thin against the ribs.,metaphor,Run: 68f9d252-a837-4f91-865a-20ca985bdd38; Model: google/gemma-4-e4b; Prompted modifier: transformation
+155,"A low static hummed behind my eyes, a frayed electrical wire.",metaphor,Run: 68f9d252-a837-4f91-865a-20ca985bdd38; Model: google/gemma-4-e4b; Prompted modifier: transformation
+156,"The fever pressed my skin into taut, burning wax.",metaphor,Run: 68f9d252-a837-4f91-865a-20ca985bdd38; Model: google/gemma-4-e4b; Prompted modifier: transformation
+157,"The vice grip around my chest tightened, constricting my ability to speak.",metaphor,Run: 68f9d252-a837-4f91-865a-20ca985bdd38; Model: google/gemma-4-e4b; Prompted modifier: transformation
+158,My limbs turned into lead weights dragging me to the floor.,metaphor,Run: 68f9d252-a837-4f91-865a-20ca985bdd38; Model: google/gemma-4-e4b; Prompted modifier: transformation
+159,My head became a rapidly spinning centrifuge of nausea.,metaphor,Run: 68f9d252-a837-4f91-865a-20ca985bdd38; Model: google/gemma-4-e4b; Prompted modifier: transformation
+160,The rhythm of my pulse turned into a skipping vinyl record.,metaphor,Run: 68f9d252-a837-4f91-865a-20ca985bdd38; Model: google/gemma-4-e4b; Prompted modifier: transformation
+161,"Nausea curled my gut into a wet, tightening knot.",metaphor,Run: 9a6865cc-977d-4881-85e5-a60e3c5eca9f; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+162,The deep ache sawed through my thigh bone with every step.,metaphor,Run: 9a6865cc-977d-4881-85e5-a60e3c5eca9f; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+163,My breath pulled itself through a stack of wet sandpaper.,metaphor,Run: 9a6865cc-977d-4881-85e5-a60e3c5eca9f; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+164,"A low pressure thrummed behind my eyeballs, vibrating the world.",metaphor,Run: 9a6865cc-977d-4881-85e5-a60e3c5eca9f; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+165,"My chest cramped with a sudden, rigid weight, like a fallen beam.",metaphor,Run: 9a6865cc-977d-4881-85e5-a60e3c5eca9f; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+166,"The rash raised itself into tight, burning ridges across my forearm.",metaphor,Run: 9a6865cc-977d-4881-85e5-a60e3c5eca9f; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+167,My fingers felt like petrified sticks against the sheets.,metaphor,Run: 9a6865cc-977d-4881-85e5-a60e3c5eca9f; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+168,A dull throbbing hammered against the inside of my skull.,metaphor,Run: 9a6865cc-977d-4881-85e5-a60e3c5eca9f; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+169,"My digestive tract twisted itself into a tight, burning coil.",metaphor,Run: 9a6865cc-977d-4881-85e5-a60e3c5eca9f; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+170,"My ankle swelled into a hot, unfamiliar drumhead.",metaphor,Run: 9a6865cc-977d-4881-85e5-a60e3c5eca9f; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+171,My limbs turned to lead weights descending the stairs.,metaphor,Run: 760ef53c-da9d-443d-9c97-005a62687edb; Model: google/gemma-4-e4b; Prompted modifier: transformation
+172,The ache in my side became a rusted hinge resisting movement.,metaphor,Run: 760ef53c-da9d-443d-9c97-005a62687edb; Model: google/gemma-4-e4b; Prompted modifier: transformation
+173,My breath narrowed to the scraping sound of sandpaper.,metaphor,Run: 760ef53c-da9d-443d-9c97-005a62687edb; Model: google/gemma-4-e4b; Prompted modifier: transformation
+174,"The pit in my stomach swelled into cold, stagnant water.",metaphor,Run: 760ef53c-da9d-443d-9c97-005a62687edb; Model: google/gemma-4-e4b; Prompted modifier: transformation
+175,"My vision dissolved, the floor becoming a spinning watercolor wash.",metaphor,Run: 760ef53c-da9d-443d-9c97-005a62687edb; Model: google/gemma-4-e4b; Prompted modifier: transformation
+176,"Anxiety coiled itself into a thick, metallic wire in my chest.",metaphor,Run: 760ef53c-da9d-443d-9c97-005a62687edb; Model: google/gemma-4-e4b; Prompted modifier: transformation
+177,"The fever pressed a heavy, molten blanket against my bones.",metaphor,Run: 760ef53c-da9d-443d-9c97-005a62687edb; Model: google/gemma-4-e4b; Prompted modifier: transformation
+178,"My head pitched, the horizon twisting into a chaotic spiral.",metaphor,Run: 760ef53c-da9d-443d-9c97-005a62687edb; Model: google/gemma-4-e4b; Prompted modifier: transformation
+179,"My chest rhythm tightened, the beat solidifying into a drum of wood.",metaphor,Run: 760ef53c-da9d-443d-9c97-005a62687edb; Model: google/gemma-4-e4b; Prompted modifier: transformation
+180,"The throbbing pain in my temple hardened, becoming a continuous, dull ache against my skull.",metaphor,Run: 760ef53c-da9d-443d-9c97-005a62687edb; Model: google/gemma-4-e4b; Prompted modifier: transformation
+181,"My eyelids dropped, thick velvet curtains against the bright afternoon light.",metaphor,Run: 0fa65ff9-96e3-47c8-8d08-b64f0c443e21; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+182,A dull wire scraped along the edge of my ribs.,metaphor,Run: 0fa65ff9-96e3-47c8-8d08-b64f0c443e21; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+183,My inhale pulled through a constricted chimney flue.,metaphor,Run: 0fa65ff9-96e3-47c8-8d08-b64f0c443e21; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+184,"The pit of my stomach contained sludge, cold and viscous.",metaphor,Run: 0fa65ff9-96e3-47c8-8d08-b64f0c443e21; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+185,"Gravity tugged at my inner ear, a loose fishing lure.",metaphor,Run: 0fa65ff9-96e3-47c8-8d08-b64f0c443e21; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+186,"The skin felt coated in mica dust, radiating sudden heat.",metaphor,Run: 0fa65ff9-96e3-47c8-8d08-b64f0c443e21; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+187,"My pulse hammered the deep, steady rhythm of a distant loom.",metaphor,Run: 0fa65ff9-96e3-47c8-8d08-b64f0c443e21; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+188,A thick syrup pulsed behind my temples.,metaphor,Run: 0fa65ff9-96e3-47c8-8d08-b64f0c443e21; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+189,"My fingers gathered a faint, electric tremor.",metaphor,Run: 0fa65ff9-96e3-47c8-8d08-b64f0c443e21; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+190,"The inside of my throat tasted of dry, brittle autumn leaves.",metaphor,Run: 0fa65ff9-96e3-47c8-8d08-b64f0c443e21; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+191,"Thick cotton wool packed my nasal passages, restricting every breath.",metaphor,Run: 05a75467-a1fa-46bf-8ecd-877e4311a315; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+192,A sliver of cold glass lodged itself deep within my forearm.,metaphor,Run: 05a75467-a1fa-46bf-8ecd-877e4311a315; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+193,Damp sandpaper scraped the inside lining of my throat.,metaphor,Run: 05a75467-a1fa-46bf-8ecd-877e4311a315; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+194,"A slow, heavy syrup coated my tongue.",metaphor,Run: 05a75467-a1fa-46bf-8ecd-877e4311a315; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+195,Invisible fishing line snagged around my wrist bones.,metaphor,Run: 05a75467-a1fa-46bf-8ecd-877e4311a315; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+196,Brittle gravel piled up at the base of my spine.,metaphor,Run: 05a75467-a1fa-46bf-8ecd-877e4311a315; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+197,Tangled wire pulled against the soft tissues of my inner thigh.,metaphor,Run: 05a75467-a1fa-46bf-8ecd-877e4311a315; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+198,Sticky resin dripped down the back of my gullet.,metaphor,Run: 05a75467-a1fa-46bf-8ecd-877e4311a315; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+199,A handful of grit settled heavily in the hollow of my abdomen.,metaphor,Run: 05a75467-a1fa-46bf-8ecd-877e4311a315; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+200,"Minute, burning splinters peppered the soft skin beneath my collarbone.",metaphor,Run: 05a75467-a1fa-46bf-8ecd-877e4311a315; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+201,"A low, humming static filled my temples.",metaphor,Run: 0fec8fd0-0803-4bb1-8f22-2db944297c9e; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+202,My breath came out thick with humid fog.,metaphor,Run: 0fec8fd0-0803-4bb1-8f22-2db944297c9e; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+203,The deep ache in my side pulsed with a subterranean drum beat.,metaphor,Run: 0fec8fd0-0803-4bb1-8f22-2db944297c9e; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+204,A rush of cool wind snagged in my throat.,metaphor,Run: 0fec8fd0-0803-4bb1-8f22-2db944297c9e; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+205,"Fatigue pressed a chilling, coastal drizzle across my skin.",metaphor,Run: 0fec8fd0-0803-4bb1-8f22-2db944297c9e; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+206,"I felt a deep, hollow echo bouncing off my inner ribs.",metaphor,Run: 0fec8fd0-0803-4bb1-8f22-2db944297c9e; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+207,My vision collected the metallic scent of distant thunder.,metaphor,Run: 0fec8fd0-0803-4bb1-8f22-2db944297c9e; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+208,The nauseous weight of my stomach became a sudden downpour.,metaphor,Run: 0fec8fd0-0803-4bb1-8f22-2db944297c9e; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+209,"A sharp, scraping whine grated through the base of my skull.",metaphor,Run: 0fec8fd0-0803-4bb1-8f22-2db944297c9e; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+210,"My knees turned to soft, muddy ground with each step.",metaphor,Run: 0fec8fd0-0803-4bb1-8f22-2db944297c9e; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+211,The pit in my stomach felt a wet anchor.,metaphor,Run: 01083e18-290a-4849-9f7e-1196c7f40dd9; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+212,"My breath dragged through my chest, a ribbon of thick glass.",metaphor,Run: 01083e18-290a-4849-9f7e-1196c7f40dd9; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+213,"My eyelids weighed down, soft bricks against my orbital bones.",metaphor,Run: 01083e18-290a-4849-9f7e-1196c7f40dd9; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+214,"A sudden ache sliced through my shin, a hot wire pulled taut.",metaphor,Run: 01083e18-290a-4849-9f7e-1196c7f40dd9; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+215,"My pulse hammered against my ribs, a frantic set of castanets.",metaphor,Run: 01083e18-290a-4849-9f7e-1196c7f40dd9; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+216,The flush on my neck coated me with copper dust.,metaphor,Run: 01083e18-290a-4849-9f7e-1196c7f40dd9; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+217,A low static hum threaded itself through the back of my temples.,metaphor,Run: 01083e18-290a-4849-9f7e-1196c7f40dd9; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+218,"My calf muscle seized, a rigid length of braided rope.",metaphor,Run: 01083e18-290a-4849-9f7e-1196c7f40dd9; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+219,"My vision settled, a pool of smoky, lukewarm oil.",metaphor,Run: 01083e18-290a-4849-9f7e-1196c7f40dd9; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+220,"Anxiety knotted my gut, a coil of cold, wet steel.",metaphor,Run: 01083e18-290a-4849-9f7e-1196c7f40dd9; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+221,"Anxiety knotted my stomach into a hard, wet ball.",metaphor,Run: 983400a5-a044-4623-a56f-ffc93588887a; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+222,"My ribs compressed the air, a sheet of heavy glass.",metaphor,Run: 983400a5-a044-4623-a56f-ffc93588887a; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+223,"The weakness through my calves poured out, a slurry of sludge.",metaphor,Run: 983400a5-a044-4623-a56f-ffc93588887a; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+224,"A dull ache gnawed at my knee, grinding gears of bone.",metaphor,Run: 983400a5-a044-4623-a56f-ffc93588887a; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+225,The dizziness spun my inner ear into a runaway carousel.,metaphor,Run: 983400a5-a044-4623-a56f-ffc93588887a; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+226,My chest muscles pushed a panicked rhythm against my sternum.,metaphor,Run: 983400a5-a044-4623-a56f-ffc93588887a; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+227,"The fever pressed a hot, slick palm against my forehead.",metaphor,Run: 983400a5-a044-4623-a56f-ffc93588887a; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+228,"My throat felt coated with damp, gritty sandpaper dust.",metaphor,Run: 983400a5-a044-4623-a56f-ffc93588887a; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+229,"A low current pulsed through my abdomen, jolting my nerves.",metaphor,Run: 983400a5-a044-4623-a56f-ffc93588887a; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+230,"My reserves of energy bled out, thinning the light in my bones.",metaphor,Run: 983400a5-a044-4623-a56f-ffc93588887a; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+231,Thick tar coated my lower intestines.,metaphor,Run: ea60d6af-c55b-4137-bee8-335110689732; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+232,A knot of wet rope cinched my solar plexus.,metaphor,Run: ea60d6af-c55b-4137-bee8-335110689732; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+233,Shards of broken glass lined the inside of my cheek.,metaphor,Run: ea60d6af-c55b-4137-bee8-335110689732; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+234,Invisible static draped across my fingertips.,metaphor,Run: ea60d6af-c55b-4137-bee8-335110689732; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+235,Damp gravel collected deep within my wrist.,metaphor,Run: ea60d6af-c55b-4137-bee8-335110689732; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+236,A belt of stiff leather girdled my waist.,metaphor,Run: ea60d6af-c55b-4137-bee8-335110689732; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+237,Sticky honey filled my nasal passages.,metaphor,Run: ea60d6af-c55b-4137-bee8-335110689732; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+238,Fine grit coated the back of my tongue.,metaphor,Run: ea60d6af-c55b-4137-bee8-335110689732; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+239,"Cold, heavy syrup pooled behind my sternum.",metaphor,Run: ea60d6af-c55b-4137-bee8-335110689732; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+240,Rough burlap stuffed my inner thighs.,metaphor,Run: ea60d6af-c55b-4137-bee8-335110689732; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+241,A viscous tide pulled at my ankles with every step.,metaphor,Run: cf754dd0-8f75-4542-b0d9-7fadb8f6731d; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+242,"My breathing emerged brittle, catching on a thread of dust.",metaphor,Run: cf754dd0-8f75-4542-b0d9-7fadb8f6731d; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+243,"The dull ache settled, a pocket of damp sand in my hip.",metaphor,Run: cf754dd0-8f75-4542-b0d9-7fadb8f6731d; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+244,"A fine, gritty static scraped deep within my jawbone.",metaphor,Run: cf754dd0-8f75-4542-b0d9-7fadb8f6731d; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+245,"Fatigue spread, a sheet of cool, heavy lead across my limbs.",metaphor,Run: cf754dd0-8f75-4542-b0d9-7fadb8f6731d; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+246,"The low hum behind my eyes pulsed with thick, spun copper wire.",metaphor,Run: cf754dd0-8f75-4542-b0d9-7fadb8f6731d; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+247,"Nausea gripped the back of my throat like stiff, soiled canvas.",metaphor,Run: cf754dd0-8f75-4542-b0d9-7fadb8f6731d; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+248,"Dizziness spun out from my stomach, a coil of damp rope.",metaphor,Run: cf754dd0-8f75-4542-b0d9-7fadb8f6731d; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+249,"A sharp thrumming vibration rattled my teeth with dry, brittle glass.",metaphor,Run: cf754dd0-8f75-4542-b0d9-7fadb8f6731d; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+250,"The fever pressed a slick, hot varnish against my forehead.",metaphor,Run: cf754dd0-8f75-4542-b0d9-7fadb8f6731d; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+251,Gravel lined my stomach on the way down.,metaphor,Run: f92b551c-5152-4bc6-a932-9918965a832b; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+252,Lead weighted my calves as I stood up.,metaphor,Run: f92b551c-5152-4bc6-a932-9918965a832b; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+253,The throat felt like coarse sandpaper resisting speech.,metaphor,Run: f92b551c-5152-4bc6-a932-9918965a832b; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+254,A low static wire hummed behind my eyes.,metaphor,Run: f92b551c-5152-4bc6-a932-9918965a832b; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+255,"Deep within my chest, a heavy book rested.",metaphor,Run: f92b551c-5152-4bc6-a932-9918965a832b; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+256,Steel rods gripped my knees with every step.,metaphor,Run: f92b551c-5152-4bc6-a932-9918965a832b; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+257,Hot wax pressed against my fevered skin.,metaphor,Run: f92b551c-5152-4bc6-a932-9918965a832b; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+258,A swirling whirlpool tugged at the corners of my vision.,metaphor,Run: f92b551c-5152-4bc6-a932-9918965a832b; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+259,"A dull, copper band cinched around my wrist bone.",metaphor,Run: f92b551c-5152-4bc6-a932-9918965a832b; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+260,"The ribs housed an insistent, rhythmic bellows.",metaphor,Run: f92b551c-5152-4bc6-a932-9918965a832b; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+261,"A greasy, heavy nausea coated my throat.",metaphor,Run: 80426052-4a4d-4fc4-899a-4670b5f378e9; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+262,"Sharp, splintered pain gripped my lower back.",metaphor,Run: 80426052-4a4d-4fc4-899a-4670b5f378e9; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+263,"My breathing hitched, a sputtering candle flame.",metaphor,Run: 80426052-4a4d-4fc4-899a-4670b5f378e9; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+264,"Fatigue settled deep, a cold layer of wet slate.",metaphor,Run: 80426052-4a4d-4fc4-899a-4670b5f378e9; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+265,"A dull, persistent ache chewed through my calf muscle.",metaphor,Run: 80426052-4a4d-4fc4-899a-4670b5f378e9; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+266,"My dizziness felt like floating through thick, warm oil.",metaphor,Run: 80426052-4a4d-4fc4-899a-4670b5f378e9; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+267,"The fever pressed a hot, slick sheet against my skin.",metaphor,Run: 80426052-4a4d-4fc4-899a-4670b5f378e9; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+268,"A low, gritty hum vibrated behind my molars.",metaphor,Run: 80426052-4a4d-4fc4-899a-4670b5f378e9; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+269,"My knees buckled, turning to stiff, brittle timber.",metaphor,Run: 80426052-4a4d-4fc4-899a-4670b5f378e9; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+270,"Anxiety knotted my abdomen, a coil of frayed rope.",metaphor,Run: 80426052-4a4d-4fc4-899a-4670b5f378e9; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+271,A hot coal slid down my esophagus.,metaphor,Run: 6ee564df-e321-4289-b520-0e47c5746fab; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+272,My knees felt like ropes of wet fishing net.,metaphor,Run: 6ee564df-e321-4289-b520-0e47c5746fab; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+273,Fatigue pressed a heavy wool blanket over my limbs.,metaphor,Run: 6ee564df-e321-4289-b520-0e47c5746fab; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+274,A low grit scored the inside of my cheekbones.,metaphor,Run: 6ee564df-e321-4289-b520-0e47c5746fab; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+275,"My breath arrived in ragged bursts, like escaping steam.",metaphor,Run: 6ee564df-e321-4289-b520-0e47c5746fab; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+276,The persistent ache knitted itself into my calf muscle.,metaphor,Run: 6ee564df-e321-4289-b520-0e47c5746fab; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+277,"A sticky film coated my tongue, resisting my efforts to speak.",metaphor,Run: 6ee564df-e321-4289-b520-0e47c5746fab; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+278,"Nausea pooled in my stomach, a dark, viscous liquid.",metaphor,Run: 6ee564df-e321-4289-b520-0e47c5746fab; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+279,Dizziness spun my inner ear into a disconnected gyroscope.,metaphor,Run: 6ee564df-e321-4289-b520-0e47c5746fab; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+280,A sharp tension wired itself along the ridge of my spine.,metaphor,Run: 6ee564df-e321-4289-b520-0e47c5746fab; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+281,A sharp ache sawed at my sternum.,metaphor,Run: 9525b44b-26dc-4ffe-9a77-5abd7a44d18d; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+282,My legs turned to wet concrete on the stairs.,metaphor,Run: 9525b44b-26dc-4ffe-9a77-5abd7a44d18d; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+283,Low static hummed behind my eyes.,metaphor,Run: 9525b44b-26dc-4ffe-9a77-5abd7a44d18d; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+284,Breath came out ragged and paper-thin.,metaphor,Run: 9525b44b-26dc-4ffe-9a77-5abd7a44d18d; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+285,The fever pressed a hot palm against my forehead.,metaphor,Run: 9525b44b-26dc-4ffe-9a77-5abd7a44d18d; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+286,Lungs fought to pull air through a narrow straw.,metaphor,Run: 9525b44b-26dc-4ffe-9a77-5abd7a44d18d; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+287,"Nausea coated my throat with thick, bitter tar.",metaphor,Run: 9525b44b-26dc-4ffe-9a77-5abd7a44d18d; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+288,Dizzy spots spun across my field of vision.,metaphor,Run: 9525b44b-26dc-4ffe-9a77-5abd7a44d18d; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+289,"My stomach seized, a cold vise tightening around my ribs.",metaphor,Run: 9525b44b-26dc-4ffe-9a77-5abd7a44d18d; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+290,A deep throb pounded through my wrist bones.,metaphor,Run: 9525b44b-26dc-4ffe-9a77-5abd7a44d18d; Model: google/gemma-4-e4b; Prompted modifier: physical-force
+291,A cold seep dripped through my ribs with every inhale.,metaphor,Run: 3d5ecaf7-0a6d-4ba4-9754-e3cd6492ccdb; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+292,Deep pressure ground my thighs down to stone dust.,metaphor,Run: 3d5ecaf7-0a6d-4ba4-9754-e3cd6492ccdb; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+293,"A dense, humid fog wrapped my inner ears.",metaphor,Run: 3d5ecaf7-0a6d-4ba4-9754-e3cd6492ccdb; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+294,The crushing silence settled over my throat's muscles.,metaphor,Run: 3d5ecaf7-0a6d-4ba4-9754-e3cd6492ccdb; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+295,"A rapid, distant rumble vibrated beneath my ribs.",metaphor,Run: 3d5ecaf7-0a6d-4ba4-9754-e3cd6492ccdb; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+296,"Hot, thick air pressed against my temples.",metaphor,Run: 3d5ecaf7-0a6d-4ba4-9754-e3cd6492ccdb; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+297,"A sudden, wet wind tore through my gut.",metaphor,Run: 3d5ecaf7-0a6d-4ba4-9754-e3cd6492ccdb; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+298,"Tiny, electric static sparked across my fingertips.",metaphor,Run: 3d5ecaf7-0a6d-4ba4-9754-e3cd6492ccdb; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+299,My shallow breaths pulled vacuum through my nasal passages.,metaphor,Run: 3d5ecaf7-0a6d-4ba4-9754-e3cd6492ccdb; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+300,"A low, subterranean echo pulsed in the deep hollow of my back.",metaphor,Run: 3d5ecaf7-0a6d-4ba4-9754-e3cd6492ccdb; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+301,A river of thick oil coated my tongue.,metaphor,Run: 6ce7a44f-3848-416b-bbbc-78ce7f2f95a6; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+302,"Taut, brittle wire strung across my ribs.",metaphor,Run: 6ce7a44f-3848-416b-bbbc-78ce7f2f95a6; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+303,"The fatigue settled in my bones, a deep, wet loam.",metaphor,Run: 6ce7a44f-3848-416b-bbbc-78ce7f2f95a6; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+304,"A constant, dull gravel filled my inner ear.",metaphor,Run: 6ce7a44f-3848-416b-bbbc-78ce7f2f95a6; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+305,"Cold, damp cotton stuffed my nasal passages.",metaphor,Run: 6ce7a44f-3848-416b-bbbc-78ce7f2f95a6; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+306,A band of hot copper tightened around my wrist.,metaphor,Run: 6ce7a44f-3848-416b-bbbc-78ce7f2f95a6; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+307,The nausea felt like grit coating my throat.,metaphor,Run: 6ce7a44f-3848-416b-bbbc-78ce7f2f95a6; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+308,Sticky cellophane plastered itself over my eyelids.,metaphor,Run: 6ce7a44f-3848-416b-bbbc-78ce7f2f95a6; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+309,My chest held the dense weight of wet slate.,metaphor,Run: 6ce7a44f-3848-416b-bbbc-78ce7f2f95a6; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+310,"Small, sharp splinters lined the inside of my cheek.",metaphor,Run: 6ce7a44f-3848-416b-bbbc-78ce7f2f95a6; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+311,Dizziness spiraled down my spine.,metaphor,Run: 3b862afe-dee1-469f-8f8e-2f6de718053e; Model: google/gemma-4-e4b; Prompted modifier: movement
+312,A dull ache dragged across my left thigh.,metaphor,Run: 3b862afe-dee1-469f-8f8e-2f6de718053e; Model: google/gemma-4-e4b; Prompted modifier: movement
+313,"My lungs pulled air through a dusty, narrow tube.",metaphor,Run: 3b862afe-dee1-469f-8f8e-2f6de718053e; Model: google/gemma-4-e4b; Prompted modifier: movement
+314,The tremor raced up my forearm bone.,metaphor,Run: 3b862afe-dee1-469f-8f8e-2f6de718053e; Model: google/gemma-4-e4b; Prompted modifier: movement
+315,Nausea coiled up into my throat’s deepest valley.,metaphor,Run: 3b862afe-dee1-469f-8f8e-2f6de718053e; Model: google/gemma-4-e4b; Prompted modifier: movement
+316,"Fatigue settled through my joints, cold river sludge.",metaphor,Run: 3b862afe-dee1-469f-8f8e-2f6de718053e; Model: google/gemma-4-e4b; Prompted modifier: movement
+317,My scalp felt a low static hum vibrating through bone.,metaphor,Run: 3b862afe-dee1-469f-8f8e-2f6de718053e; Model: google/gemma-4-e4b; Prompted modifier: movement
+318,A burning tide washed over my wrist skin.,metaphor,Run: 3b862afe-dee1-469f-8f8e-2f6de718053e; Model: google/gemma-4-e4b; Prompted modifier: movement
+319,The rapid pulse hammered outward from my sternum cage.,metaphor,Run: 3b862afe-dee1-469f-8f8e-2f6de718053e; Model: google/gemma-4-e4b; Prompted modifier: movement
+320,A heavy blanket of exhaustion pressed against my eyelids.,metaphor,Run: 3b862afe-dee1-469f-8f8e-2f6de718053e; Model: google/gemma-4-e4b; Prompted modifier: movement
+321,A cold river of nausea rose up my esophagus.,metaphor,Run: 630d3d4d-fcf6-4da7-91fc-29071e30b39f; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+322,A knot of wet rope cinched my diaphragm.,metaphor,Run: 630d3d4d-fcf6-4da7-91fc-29071e30b39f; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+323,"My fatigued limbs dragged through thick, cooling tar.",metaphor,Run: 630d3d4d-fcf6-4da7-91fc-29071e30b39f; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+324,A low static electricity buzzed beneath my collarbones.,metaphor,Run: 630d3d4d-fcf6-4da7-91fc-29071e30b39f; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+325,"The ache in my joint settled, a pile of gritty sand.",metaphor,Run: 630d3d4d-fcf6-4da7-91fc-29071e30b39f; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+326,A thick velvet curtain draped over my eyelids.,metaphor,Run: 630d3d4d-fcf6-4da7-91fc-29071e30b39f; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+327,"My breath arrived, smelling of burnt iron.",metaphor,Run: 630d3d4d-fcf6-4da7-91fc-29071e30b39f; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+328,The fever built a hot film across my skin.,metaphor,Run: 630d3d4d-fcf6-4da7-91fc-29071e30b39f; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+329,"A sluggish, heavy lead filled my stomach.",metaphor,Run: 630d3d4d-fcf6-4da7-91fc-29071e30b39f; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+330,A brittle sheet of glass fractured across my inner ear.,metaphor,Run: 630d3d4d-fcf6-4da7-91fc-29071e30b39f; Model: google/gemma-4-e4b; Prompted modifier: occupying-object
+331,"The dizziness tunneled down my spine, a cold river of lead.",metaphor,Run: cf0082b9-f059-4090-aeba-d57935b78d42; Model: google/gemma-4-e4b; Prompted modifier: movement
+332,"A creeping wave of nausea rolled through my gut, smelling of old brine.",metaphor,Run: cf0082b9-f059-4090-aeba-d57935b78d42; Model: google/gemma-4-e4b; Prompted modifier: movement
+333,"A dull ache migrated up my thigh, a slow, hot coal being carried.",metaphor,Run: cf0082b9-f059-4090-aeba-d57935b78d42; Model: google/gemma-4-e4b; Prompted modifier: movement
+334,"My breath hitched in my throat, a trapped, brittle wingbeat.",metaphor,Run: cf0082b9-f059-4090-aeba-d57935b78d42; Model: google/gemma-4-e4b; Prompted modifier: movement
+335,"Fatigue settled over my shoulders, a thick, woolen shroud.",metaphor,Run: cf0082b9-f059-4090-aeba-d57935b78d42; Model: google/gemma-4-e4b; Prompted modifier: movement
+336,"A sharp throbbing pulsed behind my eyes, a trapped, frantic insect.",metaphor,Run: cf0082b9-f059-4090-aeba-d57935b78d42; Model: google/gemma-4-e4b; Prompted modifier: movement
+337,"The heat built under my skin, a creeping wildfire starting at the core.",metaphor,Run: cf0082b9-f059-4090-aeba-d57935b78d42; Model: google/gemma-4-e4b; Prompted modifier: movement
+338,"My restless energy slid through my limbs, a handful of skipping stones.",metaphor,Run: cf0082b9-f059-4090-aeba-d57935b78d42; Model: google/gemma-4-e4b; Prompted modifier: movement
+339,"A faint vibration resonated through my chest, a distant, muted gong.",metaphor,Run: cf0082b9-f059-4090-aeba-d57935b78d42; Model: google/gemma-4-e4b; Prompted modifier: movement
+340,"The tightness in my chest gripped me, a constricting band of wet rope.",metaphor,Run: cf0082b9-f059-4090-aeba-d57935b78d42; Model: google/gemma-4-e4b; Prompted modifier: movement
+341,"The cramp gripping my lower abdomen pulled taut, a set of heavy ropes.",metaphor,Run: b2efacf9-1603-4918-909b-26f7fcb4ddb7; Model: google/gemma-4-e4b; Prompted modifier: movement
+342,"Fatigue dragged through my bones, thick like wet mud.",metaphor,Run: b2efacf9-1603-4918-909b-26f7fcb4ddb7; Model: google/gemma-4-e4b; Prompted modifier: movement
+343,"Dizziness slithering down my spine, a cold current.",metaphor,Run: b2efacf9-1603-4918-909b-26f7fcb4ddb7; Model: google/gemma-4-e4b; Prompted modifier: movement
+344,"A burning pressure climbing my throat, hot ash.",metaphor,Run: b2efacf9-1603-4918-909b-26f7fcb4ddb7; Model: google/gemma-4-e4b; Prompted modifier: movement
+345,"The nausea rolling up my esophagus, a tide of grit.",metaphor,Run: b2efacf9-1603-4918-909b-26f7fcb4ddb7; Model: google/gemma-4-e4b; Prompted modifier: movement
+346,"A deep, electric thrumming buzzing through my fingertips.",metaphor,Run: b2efacf9-1603-4918-909b-26f7fcb4ddb7; Model: google/gemma-4-e4b; Prompted modifier: movement
+347,"My breath catching in my chest, a snapped rubber band.",metaphor,Run: b2efacf9-1603-4918-909b-26f7fcb4ddb7; Model: google/gemma-4-e4b; Prompted modifier: movement
+348,"The phantom ache radiating outward from my hip, a cold wire.",metaphor,Run: b2efacf9-1603-4918-909b-26f7fcb4ddb7; Model: google/gemma-4-e4b; Prompted modifier: movement
+349,"Panic spiking through my veins, a sudden rush of cold water.",metaphor,Run: b2efacf9-1603-4918-909b-26f7fcb4ddb7; Model: google/gemma-4-e4b; Prompted modifier: movement
+350,"My vision blurring at the edges, a curtain drawing shut.",metaphor,Run: b2efacf9-1603-4918-909b-26f7fcb4ddb7; Model: google/gemma-4-e4b; Prompted modifier: movement
+351,A low static hum vibrated within my temples.,metaphor,Run: cba0f8b9-3af5-4741-85f0-c2539b2fd5b1; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+352,"Cold seeped through my joints, a tide receding at dawn.",metaphor,Run: cba0f8b9-3af5-4741-85f0-c2539b2fd5b1; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+353,"The fatigue weighted my limbs, turning them to river stones.",metaphor,Run: cba0f8b9-3af5-4741-85f0-c2539b2fd5b1; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+354,"Dizziness pulled at my inner ear, a rushing river in spate.",metaphor,Run: cba0f8b9-3af5-4741-85f0-c2539b2fd5b1; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+355,"A dense fog gathered behind my eyes, obscuring the room's edges.",metaphor,Run: cba0f8b9-3af5-4741-85f0-c2539b2fd5b1; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+356,"My breath caught in my chest, a sudden drop in atmospheric pressure.",metaphor,Run: cba0f8b9-3af5-4741-85f0-c2539b2fd5b1; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+357,"Sharp ache chewed through my ribs, a persistent grinding of gears.",metaphor,Run: cba0f8b9-3af5-4741-85f0-c2539b2fd5b1; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+358,"A heavy pressure settled in my gut, a deep pocket of midnight rain.",metaphor,Run: cba0f8b9-3af5-4741-85f0-c2539b2fd5b1; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+359,My eyelids felt like velvet sheets dragged over my vision.,metaphor,Run: cba0f8b9-3af5-4741-85f0-c2539b2fd5b1; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+360,A dull thrum of distant thunder echoed through my bone marrow.,metaphor,Run: cba0f8b9-3af5-4741-85f0-c2539b2fd5b1; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+361,Nausea churned my gut into cold gravel.,metaphor,Run: 5e918160-15c9-40ac-9138-c778c8a05157; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+362,"My breath scraped against my ribs, ragged and shallow.",metaphor,Run: 5e918160-15c9-40ac-9138-c778c8a05157; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+363,A sharp ache chewed through my knee joint.,metaphor,Run: 5e918160-15c9-40ac-9138-c778c8a05157; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+364,Vertigo spun the room into a washing machine cycle.,metaphor,Run: 5e918160-15c9-40ac-9138-c778c8a05157; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+365,"A heavy pressure pressed down on my sternum, solid as granite.",metaphor,Run: 5e918160-15c9-40ac-9138-c778c8a05157; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+366,"My legs dragged through the hallway, filled with wet sand.",metaphor,Run: 5e918160-15c9-40ac-9138-c778c8a05157; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+367,"My pulse tapped against my ribs, a rapid metronome beat.",metaphor,Run: 5e918160-15c9-40ac-9138-c778c8a05157; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+368,"Low static buzzed behind my eyes, a thousand tiny needles.",metaphor,Run: 5e918160-15c9-40ac-9138-c778c8a05157; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+369,The fever cooked my skin to the feel of hot tin foil.,metaphor,Run: 5e918160-15c9-40ac-9138-c778c8a05157; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+370,"A tightness snagged my throat, a wool scarf too small.",metaphor,Run: 5e918160-15c9-40ac-9138-c778c8a05157; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+371,"Pressure dropped in my inner ear, a sudden vacuum.",metaphor,Run: a05dd05a-05e8-4d60-ab29-9afa9f37c6ad; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+372,"The tightness caught my chest, a dull, deep rumble.",metaphor,Run: a05dd05a-05e8-4d60-ab29-9afa9f37c6ad; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+373,"Exhaustion draped my limbs, a sheet of damp river mist.",metaphor,Run: a05dd05a-05e8-4d60-ab29-9afa9f37c6ad; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+374,A cold rain pattered the lining of my gut.,metaphor,Run: a05dd05a-05e8-4d60-ab29-9afa9f37c6ad; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+375,Sharp static hummed along the bones of my forearms.,metaphor,Run: a05dd05a-05e8-4d60-ab29-9afa9f37c6ad; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+376,"My pulse thrummed through my temples, a narrow creek.",metaphor,Run: a05dd05a-05e8-4d60-ab29-9afa9f37c6ad; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+377,"The rising heat pressed against my skin, a humid coastal fog.",metaphor,Run: a05dd05a-05e8-4d60-ab29-9afa9f37c6ad; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+378,A buzzing tension vibrated deep within my lower back.,metaphor,Run: a05dd05a-05e8-4d60-ab29-9afa9f37c6ad; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+379,"My diaphragm struggled, pulling air through a muddy sluice gate.",metaphor,Run: a05dd05a-05e8-4d60-ab29-9afa9f37c6ad; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+380,"The world swam around me, a sudden bank of thick gray cloud.",metaphor,Run: a05dd05a-05e8-4d60-ab29-9afa9f37c6ad; Model: google/gemma-4-e4b; Prompted modifier: embedded-phenomenon
+381,A sharp cramp cinched my abdomen tight.,metaphor,Run: 92c7b1db-fa66-468a-87dd-def3709acf4d; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+382,My lungs scraped the air through brittle reeds.,metaphor,Run: 92c7b1db-fa66-468a-87dd-def3709acf4d; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+383,"The floor tilted, a sudden wave pulling my balance off.",metaphor,Run: 92c7b1db-fa66-468a-87dd-def3709acf4d; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+384,"My limbs sagged, heavy ropes dragging me to the chair.",metaphor,Run: 92c7b1db-fa66-468a-87dd-def3709acf4d; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+385,"The bile burned, a hot syrup coating my throat.",metaphor,Run: 92c7b1db-fa66-468a-87dd-def3709acf4d; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+386,"A slick heat pressed my skin, a humid curtain drawing over me.",metaphor,Run: 92c7b1db-fa66-468a-87dd-def3709acf4d; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+387,"My ribs pulsed, small hammers tapping a frantic rhythm.",metaphor,Run: 92c7b1db-fa66-468a-87dd-def3709acf4d; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+388,A pressure knotting my temples tightened with every beat.,metaphor,Run: 92c7b1db-fa66-468a-87dd-def3709acf4d; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+389,My fingers felt brittle wood against my palm.,metaphor,Run: 92c7b1db-fa66-468a-87dd-def3709acf4d; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+390,"A faint vibration crawled up my spine, a beetle traversing bone.",metaphor,Run: 92c7b1db-fa66-468a-87dd-def3709acf4d; Model: google/gemma-4-e4b; Prompted modifier: action-verb
+391,My limbs became sacks of damp sand by midday.,metaphor,Run: 6c2a7f8d-5754-483e-a6b2-7f7bac468c7e; Model: google/gemma-4-e4b; Prompted modifier: transformation
+392,"Each breath turned into a slow, rasping drag across dry gravel.",metaphor,Run: 6c2a7f8d-5754-483e-a6b2-7f7bac468c7e; Model: google/gemma-4-e4b; Prompted modifier: transformation
+393,"A dull, heavy vise clamped around my ribs.",metaphor,Run: 6c2a7f8d-5754-483e-a6b2-7f7bac468c7e; Model: google/gemma-4-e4b; Prompted modifier: transformation
+394,"Stomach churning turned the air into sour, slick oil.",metaphor,Run: 6c2a7f8d-5754-483e-a6b2-7f7bac468c7e; Model: google/gemma-4-e4b; Prompted modifier: transformation
+395,The ground under my feet dissolved into spinning syrup.,metaphor,Run: 6c2a7f8d-5754-483e-a6b2-7f7bac468c7e; Model: google/gemma-4-e4b; Prompted modifier: transformation
+396,"My pulse became a frantic, tinny rattle against my wrist.",metaphor,Run: 6c2a7f8d-5754-483e-a6b2-7f7bac468c7e; Model: google/gemma-4-e4b; Prompted modifier: transformation
+397,The heat pressed my skin into stretched parchment.,metaphor,Run: 6c2a7f8d-5754-483e-a6b2-7f7bac468c7e; Model: google/gemma-4-e4b; Prompted modifier: transformation
+398,A sharp electric wire zipped through the back of my knee.,metaphor,Run: 6c2a7f8d-5754-483e-a6b2-7f7bac468c7e; Model: google/gemma-4-e4b; Prompted modifier: transformation
+399,"My vision turned to fractured stained glass, refusing to focus.",metaphor,Run: 6c2a7f8d-5754-483e-a6b2-7f7bac468c7e; Model: google/gemma-4-e4b; Prompted modifier: transformation
+400,"Sluggishness coated my thoughts, solidifying them into river mud.",metaphor,Run: 6c2a7f8d-5754-483e-a6b2-7f7bac468c7e; Model: google/gemma-4-e4b; Prompted modifier: transformation
+401,"Breath tore through my chest, scraping on brittle glass.",metaphor,Run: c8927586-50d8-4b19-8448-bd03a3851d5e; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+402,A dull ache dragged the energy from my core.,metaphor,Run: c8927586-50d8-4b19-8448-bd03a3851d5e; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+403,Nausea dumped a cold weight into my throat.,metaphor,Run: c8927586-50d8-4b19-8448-bd03a3851d5e; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+404,A frantic rhythm hammered the cage of my ribs.,metaphor,Run: c8927586-50d8-4b19-8448-bd03a3851d5e; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+405,Vertigo spilled a syrup of black water behind my eyes.,metaphor,Run: c8927586-50d8-4b19-8448-bd03a3851d5e; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+406,The heat pressed a damp blanket across my forehead.,metaphor,Run: c8927586-50d8-4b19-8448-bd03a3851d5e; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+407,"Tension gripped my shoulders, cinching them like a tight corset.",metaphor,Run: c8927586-50d8-4b19-8448-bd03a3851d5e; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+408,A sharp tremor chewed through the soft meat of my calf.,metaphor,Run: c8927586-50d8-4b19-8448-bd03a3851d5e; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+409,"Anxiety packed a wet, dense cloth into my chest.",metaphor,Run: c8927586-50d8-4b19-8448-bd03a3851d5e; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+410,"Fatigue draped my limbs in leaden, motionless curtains.",metaphor,Run: c8927586-50d8-4b19-8448-bd03a3851d5e; Model: google/gemma-4-e4b; Prompted modifier: transitive-action
+411,"A copper, pulsing rhythm hammered against my ribs.",metaphor,Run: dc7f43e9-f915-4fc0-9b04-8b53e59fb49e; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+412,"Sticky, oiled air dragged my breath from my chest.",metaphor,Run: dc7f43e9-f915-4fc0-9b04-8b53e59fb49e; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+413,A razor-wire ache chewed through the joints of my ankles.,metaphor,Run: dc7f43e9-f915-4fc0-9b04-8b53e59fb49e; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+414,"My limbs felt weighted with saturated, cold lead.",metaphor,Run: dc7f43e9-f915-4fc0-9b04-8b53e59fb49e; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+415,"A sour, metallic wave swelled up through my gut.",metaphor,Run: dc7f43e9-f915-4fc0-9b04-8b53e59fb49e; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+416,"The fever pressed a damp, hot sheet across my skin.",metaphor,Run: dc7f43e9-f915-4fc0-9b04-8b53e59fb49e; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+417,"My inner ear spun with a fluid, dizzying gyroscope.",metaphor,Run: dc7f43e9-f915-4fc0-9b04-8b53e59fb49e; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+418,"Taut, brittle nerves sparked beneath my collarbone.",metaphor,Run: dc7f43e9-f915-4fc0-9b04-8b53e59fb49e; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+419,"A coarse, fibrous pressure built behind my temples.",metaphor,Run: dc7f43e9-f915-4fc0-9b04-8b53e59fb49e; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+420,"Frayed, electrical jolts shot through the tips of my fingers.",metaphor,Run: dc7f43e9-f915-4fc0-9b04-8b53e59fb49e; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+421,Dizziness spiraled down my spine like a dropped plumb line.,metaphor,Run: 220a5bae-2e1a-4651-bd80-f58c7895fc29; Model: google/gemma-4-e4b; Prompted modifier: movement
+422,"A dull weight slid across my shoulders, anchoring me to the chair.",metaphor,Run: 220a5bae-2e1a-4651-bd80-f58c7895fc29; Model: google/gemma-4-e4b; Prompted modifier: movement
+423,"Nausea bubbled up my throat, a muddy, rising tide.",metaphor,Run: 220a5bae-2e1a-4651-bd80-f58c7895fc29; Model: google/gemma-4-e4b; Prompted modifier: movement
+424,"My chest held a cage of cold, shallow breaths.",metaphor,Run: 220a5bae-2e1a-4651-bd80-f58c7895fc29; Model: google/gemma-4-e4b; Prompted modifier: movement
+425,"Fatigue dragged my limbs through thick, dark syrup.",metaphor,Run: 220a5bae-2e1a-4651-bd80-f58c7895fc29; Model: google/gemma-4-e4b; Prompted modifier: movement
+426,My pulse thumped a heavy metronome beneath my ribs.,metaphor,Run: 220a5bae-2e1a-4651-bd80-f58c7895fc29; Model: google/gemma-4-e4b; Prompted modifier: movement
+427,A burning wire crept up my forearm to my elbow joint.,metaphor,Run: 220a5bae-2e1a-4651-bd80-f58c7895fc29; Model: google/gemma-4-e4b; Prompted modifier: movement
+428,"The rising fever pressed a hot, velvet blanket across my skin.",metaphor,Run: 220a5bae-2e1a-4651-bd80-f58c7895fc29; Model: google/gemma-4-e4b; Prompted modifier: movement
+429,A low static hummed through the hollow space behind my eyes.,metaphor,Run: 220a5bae-2e1a-4651-bd80-f58c7895fc29; Model: google/gemma-4-e4b; Prompted modifier: movement
+430,My vision scattered into shards of fractured light before me.,metaphor,Run: 220a5bae-2e1a-4651-bd80-f58c7895fc29; Model: google/gemma-4-e4b; Prompted modifier: movement
+431,"Viscous, oily nausea coated the back of my throat.",metaphor,Run: 1b566abc-1379-4846-bd8b-44e1db4dda94; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+432,"Shredded, papery breath escaped through my nostrils.",metaphor,Run: 1b566abc-1379-4846-bd8b-44e1db4dda94; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+433,"A grinding, rusty ache chewed deep into my lower back.",metaphor,Run: 1b566abc-1379-4846-bd8b-44e1db4dda94; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+434,"Fluorescent, buzzing dizziness shimmered just behind my eyes.",metaphor,Run: 1b566abc-1379-4846-bd8b-44e1db4dda94; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+435,"My legs felt sludge-heavy, wet concrete descending the steps.",metaphor,Run: 1b566abc-1379-4846-bd8b-44e1db4dda94; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+436,"The fever pressed a brittle, cold glass weight against my forehead.",metaphor,Run: 1b566abc-1379-4846-bd8b-44e1db4dda94; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+437,"A steady, metallic ticking echoed in the hollow space of my chest.",metaphor,Run: 1b566abc-1379-4846-bd8b-44e1db4dda94; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+438,"My lungs pulled air through a saturated, damp sponge.",metaphor,Run: 1b566abc-1379-4846-bd8b-44e1db4dda94; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+439,"Static, frayed film clung to my skin like old cellophane.",metaphor,Run: 1b566abc-1379-4846-bd8b-44e1db4dda94; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+440,"A low, splintered wood ache settled into my knees.",metaphor,Run: 1b566abc-1379-4846-bd8b-44e1db4dda94; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+441,"A deep, grainy silt coated my throat.",metaphor,Run: 12bd0e40-504b-4778-94cf-3a8e9aedc3ee; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+442,My dizziness spun the room a carousel of melting colors.,metaphor,Run: 12bd0e40-504b-4778-94cf-3a8e9aedc3ee; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+443,Fatigue dragged my limbs into lead weights.,metaphor,Run: 12bd0e40-504b-4778-94cf-3a8e9aedc3ee; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+444,"A sudden, sharp ache stitched itself across my ribs.",metaphor,Run: 12bd0e40-504b-4778-94cf-3a8e9aedc3ee; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+445,"The nausea pooled in my stomach a viscous, black tar.",metaphor,Run: 12bd0e40-504b-4778-94cf-3a8e9aedc3ee; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+446,"A low, electric hum buzzed beneath my skin.",metaphor,Run: 12bd0e40-504b-4778-94cf-3a8e9aedc3ee; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+447,"My breath arrived in shallow, sandpaper bursts.",metaphor,Run: 12bd0e40-504b-4778-94cf-3a8e9aedc3ee; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+448,"The fever pressed a hot, wet cloth against my temples.",metaphor,Run: 12bd0e40-504b-4778-94cf-3a8e9aedc3ee; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+449,Dizziness felt like climbing a steep incline made of glass.,metaphor,Run: 12bd0e40-504b-4778-94cf-3a8e9aedc3ee; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+450,"A tremor jittered through my knees, a loose stack of dry cards.",metaphor,Run: 12bd0e40-504b-4778-94cf-3a8e9aedc3ee; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+451,"Viscous, heavy pressure settled across my ribs.",metaphor,Run: 75ed33d3-8a63-46e6-9a55-39fe4a8c654a; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+452,"My legs turned damp, leaden weights on the stairs.",metaphor,Run: 75ed33d3-8a63-46e6-9a55-39fe4a8c654a; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+453,"Tarry, sludge-like bile coated the back of my throat.",metaphor,Run: 75ed33d3-8a63-46e6-9a55-39fe4a8c654a; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+454,"A brittle, razor-sharp ache sliced through my shinbone.",metaphor,Run: 75ed33d3-8a63-46e6-9a55-39fe4a8c654a; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+455,"The pulse hammered a dull, rhythmic tin can sound.",metaphor,Run: 75ed33d3-8a63-46e6-9a55-39fe4a8c654a; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+456,"A shaky, mercury fog drifted behind my eyelids.",metaphor,Run: 75ed33d3-8a63-46e6-9a55-39fe4a8c654a; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+457,"The fever pressed a hot, iron palm against my forehead.",metaphor,Run: 75ed33d3-8a63-46e6-9a55-39fe4a8c654a; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+458,"An electric, frayed static buzzed deep within my temples.",metaphor,Run: 75ed33d3-8a63-46e6-9a55-39fe4a8c654a; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+459,"Gravelly, rough dryness scraped the lining of my mouth.",metaphor,Run: 75ed33d3-8a63-46e6-9a55-39fe4a8c654a; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+460,"A knotty, wet tension coiled in my lower back.",metaphor,Run: 75ed33d3-8a63-46e6-9a55-39fe4a8c654a; Model: google/gemma-4-e4b; Prompted modifier: material-adjectives
+461,"The nausea coated my throat, thick and greasy as old oil.",metaphor,Run: 2a385b00-3688-4b48-a5b5-a59f4a96a572; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+462,A sudden fatigue dragged my limbs down into lead weights.,metaphor,Run: 2a385b00-3688-4b48-a5b5-a59f4a96a572; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+463,"My breath hitched, a ragged, splintered piece of cloth in my chest.",metaphor,Run: 2a385b00-3688-4b48-a5b5-a59f4a96a572; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+464,The dull ache in my hip felt like a river stone dragged across gravel.,metaphor,Run: 2a385b00-3688-4b48-a5b5-a59f4a96a572; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+465,"My skin registered a prickly, electric hum just beneath the surface.",metaphor,Run: 2a385b00-3688-4b48-a5b5-a59f4a96a572; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+466,A deep dizziness spun my inner ear into a spinning gyroscope.,metaphor,Run: 2a385b00-3688-4b48-a5b5-a59f4a96a572; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+467,"The fever pressed a heavy, wet blanket against my temples.",metaphor,Run: 2a385b00-3688-4b48-a5b5-a59f4a96a572; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+468,"A low static tremor jittered up my spine, cold and fine.",metaphor,Run: 2a385b00-3688-4b48-a5b5-a59f4a96a572; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+469,"My stomach tension pulled, tight and metallic, around my core.",metaphor,Run: 2a385b00-3688-4b48-a5b5-a59f4a96a572; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+470,"The dull pounding in my forehead hammered rhythmically, like a distant blacksmith's anvil.",metaphor,Run: 2a385b00-3688-4b48-a5b5-a59f4a96a572; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+471,"A deep, dull ache threaded my shinbone like a tight wire.",metaphor,Run: 95cda135-5251-4e7f-8f7d-448f77b75f1e; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+472,My stomach nausea churned a slurry of cold metal.,metaphor,Run: 95cda135-5251-4e7f-8f7d-448f77b75f1e; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+473,"A ragged breathing pulled air through my throat, grit on a zipper.",metaphor,Run: 95cda135-5251-4e7f-8f7d-448f77b75f1e; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+474,"The throbbing fatigue weighed my eyelids down, heavy slate.",metaphor,Run: 95cda135-5251-4e7f-8f7d-448f77b75f1e; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+475,Sharp dizziness spun my inner ears into a skipping stone.,metaphor,Run: 95cda135-5251-4e7f-8f7d-448f77b75f1e; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+476,"A low, static hum pressed against the delicate membranes behind my eyes.",metaphor,Run: 95cda135-5251-4e7f-8f7d-448f77b75f1e; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+477,"My lungs fought the air, squeezing through a stiff, worn straw.",metaphor,Run: 95cda135-5251-4e7f-8f7d-448f77b75f1e; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+478,"The fever pressed a hot, oiled palm against my forehead.",metaphor,Run: 95cda135-5251-4e7f-8f7d-448f77b75f1e; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+479,"Tingling numbness crept across my fingertips, a slow river of ink.",metaphor,Run: 95cda135-5251-4e7f-8f7d-448f77b75f1e; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+480,"A wave of sudden dizziness pitched my vision into a dark, empty well.",metaphor,Run: 95cda135-5251-4e7f-8f7d-448f77b75f1e; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+481,"The nausea curdled my gut into thick, oily sludge.",metaphor,Run: 3f169333-120b-4510-b0aa-d0ebaef84466; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+482,"My breath dragged through my chest, a sheet of wet sandpaper.",metaphor,Run: 3f169333-120b-4510-b0aa-d0ebaef84466; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+483,"A sudden ache chewed through my knee, grit against bone.",metaphor,Run: 3f169333-120b-4510-b0aa-d0ebaef84466; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+484,"Weariness settled into my legs, a deep, leaden weight.",metaphor,Run: 3f169333-120b-4510-b0aa-d0ebaef84466; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+485,"The fever painted my skin hot, taut brass.",metaphor,Run: 3f169333-120b-4510-b0aa-d0ebaef84466; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+486,"A low static hummed behind my eyes, a buzzing curtain.",metaphor,Run: 3f169333-120b-4510-b0aa-d0ebaef84466; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+487,"Anxiety braided my chest muscles into tight, knotted rope.",metaphor,Run: 3f169333-120b-4510-b0aa-d0ebaef84466; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+488,"My heartbeat pushed against my ribs, a steady, rhythmic bellows.",metaphor,Run: 3f169333-120b-4510-b0aa-d0ebaef84466; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+489,"A sharp twinge shot down my spine, cold wire snagging flesh.",metaphor,Run: 3f169333-120b-4510-b0aa-d0ebaef84466; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+490,My throat felt coated with dry velvet dust.,metaphor,Run: 3f169333-120b-4510-b0aa-d0ebaef84466; Model: google/gemma-4-e4b; Prompted modifier: sensory-adjective
+491,My breath tightened into a rusted chain around the ribs.,metaphor,Run: 62223620-e7d8-44ea-b312-f89b80b4424c; Model: google/gemma-4-e4b; Prompted modifier: transformation
+492,The churning stomach became a washing machine on low spin.,metaphor,Run: 62223620-e7d8-44ea-b312-f89b80b4424c; Model: google/gemma-4-e4b; Prompted modifier: transformation
+493,Legs turned to wet concrete on the stairs' ascent.,metaphor,Run: 62223620-e7d8-44ea-b312-f89b80b4424c; Model: google/gemma-4-e4b; Prompted modifier: transformation
+494,A dull ache transformed the calf muscle into knotted rope.,metaphor,Run: 62223620-e7d8-44ea-b312-f89b80b4424c; Model: google/gemma-4-e4b; Prompted modifier: transformation
+495,The room seemed to melt into spilled watercolor across the floor.,metaphor,Run: 62223620-e7d8-44ea-b312-f89b80b4424c; Model: google/gemma-4-e4b; Prompted modifier: transformation
+496,Anxiety coiled the lower gut into a fist of cold steel.,metaphor,Run: 62223620-e7d8-44ea-b312-f89b80b4424c; Model: google/gemma-4-e4b; Prompted modifier: transformation
+497,The pulsing blood hammered the ribs into a cage of brittle wood.,metaphor,Run: 62223620-e7d8-44ea-b312-f89b80b4424c; Model: google/gemma-4-e4b; Prompted modifier: transformation
+498,"Heat pressed the forehead into hot, slick polished stone.",metaphor,Run: 62223620-e7d8-44ea-b312-f89b80b4424c; Model: google/gemma-4-e4b; Prompted modifier: transformation
+499,"My skin pulled taut across the bones, parchment thin and brittle.",metaphor,Run: 62223620-e7d8-44ea-b312-f89b80b4424c; Model: google/gemma-4-e4b; Prompted modifier: transformation
+500,The wave of nausea washed the throat down a river of gravel.,metaphor,Run: 62223620-e7d8-44ea-b312-f89b80b4424c; Model: google/gemma-4-e4b; Prompted modifier: transformation

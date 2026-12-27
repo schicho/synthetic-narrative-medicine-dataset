@@ -1,0 +1,501 @@
+ID,Phrase,Category,Notes
+1,"After climbing the stairs, my knees felt a dull ache that lasted until I sat down.",non-rhetorical,Run: 30f5adbd-dca2-46fb-b0d0-00f263851e3c; Model: google/gemma-4-e4b; Prompted modifier: time-opening
+2,"Before the nurse checked me, my skin on my forearm was blotchy and warm to the touch.",non-rhetorical,Run: 30f5adbd-dca2-46fb-b0d0-00f263851e3c; Model: google/gemma-4-e4b; Prompted modifier: time-opening
+3,"When I pressed the scale, the number displayed 145 pounds this morning.",non-rhetorical,Run: 30f5adbd-dca2-46fb-b0d0-00f263851e3c; Model: google/gemma-4-e4b; Prompted modifier: time-opening
+4,"Twenty minutes after drinking the liquid, I noticed a slight burning sensation in my throat.",non-rhetorical,Run: 30f5adbd-dca2-46fb-b0d0-00f263851e3c; Model: google/gemma-4-e4b; Prompted modifier: time-opening
+5,"Following the doctor's instructions, I wrapped the bandage tightly around my ankle joint.",non-rhetorical,Run: 30f5adbd-dca2-46fb-b0d0-00f263851e3c; Model: google/gemma-4-e4b; Prompted modifier: time-opening
+6,"Just before the appointment, I recorded my blood pressure as 120 over 80.",non-rhetorical,Run: 30f5adbd-dca2-46fb-b0d0-00f263851e3c; Model: google/gemma-4-e4b; Prompted modifier: time-opening
+7,"After the rain stopped, the patch of skin on my elbow felt unusually dry.",non-rhetorical,Run: 30f5adbd-dca2-46fb-b0d0-00f263851e3c; Model: google/gemma-4-e4b; Prompted modifier: time-opening
+8,"While standing up quickly, a wave of lightheadedness passed through me for about five seconds.",non-rhetorical,Run: 30f5adbd-dca2-46fb-b0d0-00f263851e3c; Model: google/gemma-4-e4b; Prompted modifier: time-opening
+9,"Three hours into the procedure, I observed that the IV drip slowed to a steady drip every ten seconds.",non-rhetorical,Run: 30f5adbd-dca2-46fb-b0d0-00f263851e3c; Model: google/gemma-4-e4b; Prompted modifier: time-opening
+10,"When I took the pain medication, the initial sharp pain level dropped from a nine to a three.",non-rhetorical,Run: 30f5adbd-dca2-46fb-b0d0-00f263851e3c; Model: google/gemma-4-e4b; Prompted modifier: time-opening
+11,The stinging sensation began on my right knee for approximately ten minutes.,non-rhetorical,Run: 09c078ff-4493-4ec7-9d43-e0a98d5bb6c2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+12,I observed the redness on my ankle increased slightly after the physical therapy session.,non-rhetorical,Run: 09c078ff-4493-4ec7-9d43-e0a98d5bb6c2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+13,The nurse reminded me to flush the wound twice within the next hour.,non-rhetorical,Run: 09c078ff-4493-4ec7-9d43-e0a98d5bb6c2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+14,My heart rate monitor recorded a reading of 88 beats per minute three times this morning.,non-rhetorical,Run: 09c078ff-4493-4ec7-9d43-e0a98d5bb6c2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+15,The doctor showed me the patch applied to my forearm for three days.,non-rhetorical,Run: 09c078ff-4493-4ec7-9d43-e0a98d5bb6c2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+16,A dull ache persisted in my lower back for about forty-five minutes after I stood up.,non-rhetorical,Run: 09c078ff-4493-4ec7-9d43-e0a98d5bb6c2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+17,I swallowed the anti-acid tablet every three hours as instructed.,non-rhetorical,Run: 09c078ff-4493-4ec7-9d43-e0a98d5bb6c2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+18,The swelling around my finger noticeably diminished over the course of one afternoon.,non-rhetorical,Run: 09c078ff-4493-4ec7-9d43-e0a98d5bb6c2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+19,I counted three specific instances of coughing since I woke up.,non-rhetorical,Run: 09c078ff-4493-4ec7-9d43-e0a98d5bb6c2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+20,The clinic aide measured my blood pressure at 120 over 80 today.,non-rhetorical,Run: 09c078ff-4493-4ec7-9d43-e0a98d5bb6c2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+21,The site on my inner elbow felt a quick pinch when the needle went in.,non-rhetorical,Run: 9f65adbc-738a-4627-873e-9e300b921087; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+22,The phlebotomist checked my blood pressure gauge before starting the draw.,non-rhetorical,Run: 9f65adbc-738a-4627-873e-9e300b921087; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+23,The pressure in my vein decreased noticeably after the initial few milliliters were drawn.,non-rhetorical,Run: 9f65adbc-738a-4627-873e-9e300b921087; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+24,I watched the tube fill with blood until the label was affixed to it.,non-rhetorical,Run: 9f65adbc-738a-4627-873e-9e300b921087; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+25,A mild tingling sensation started at my fingertip after the draw was complete.,non-rhetorical,Run: 9f65adbc-738a-4627-873e-9e300b921087; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+26,It took about two minutes for the tourniquet to become loose enough to remove it.,non-rhetorical,Run: 9f65adbc-738a-4627-873e-9e300b921087; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+27,The nurse taped a gauze pad over the puncture point immediately after collection.,non-rhetorical,Run: 9f65adbc-738a-4627-873e-9e300b921087; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+28,I noted that the bandage felt cool against my skin for several moments.,non-rhetorical,Run: 9f65adbc-738a-4627-873e-9e300b921087; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+29,My elbow started to ache slightly when I gripped the armrest after sitting still.,non-rhetorical,Run: 9f65adbc-738a-4627-873e-9e300b921087; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+30,The mild pressure on my arm lessened completely once the staff members removed the equipment.,non-rhetorical,Run: 9f65adbc-738a-4627-873e-9e300b921087; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+31,The needle pricked my inner elbow skin.,non-rhetorical,Run: 441976ca-651f-41a0-8f1e-933a6ee1c7b6; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+32,The nurse applied pressure to my forearm for three minutes.,non-rhetorical,Run: 441976ca-651f-41a0-8f1e-933a6ee1c7b6; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+33,A small drop of blood beaded on the gauze pad.,non-rhetorical,Run: 441976ca-651f-41a0-8f1e-933a6ee1c7b6; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+34,I watched the blood collection tube fill slowly.,non-rhetorical,Run: 441976ca-651f-41a0-8f1e-933a6ee1c7b6; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+35,My skin felt cool where the tourniquet was placed.,non-rhetorical,Run: 441976ca-651f-41a0-8f1e-933a6ee1c7b6; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+36,The drawing machine whirred for about twenty seconds.,non-rhetorical,Run: 441976ca-651f-41a0-8f1e-933a6ee1c7b6; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+37,A slight sting registered in the crook of my arm.,non-rhetorical,Run: 441976ca-651f-41a0-8f1e-933a6ee1c7b6; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+38,I noticed the faint purple mark on my antecubital fossa.,non-rhetorical,Run: 441976ca-651f-41a0-8f1e-933a6ee1c7b6; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+39,They wrapped a clean bandage around my arm afterwards.,non-rhetorical,Run: 441976ca-651f-41a0-8f1e-933a6ee1c7b6; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+40,I saw the waste disposal container filled with sharps.,non-rhetorical,Run: 441976ca-651f-41a0-8f1e-933a6ee1c7b6; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+41,The tourniquet tightened around my upper arm.,non-rhetorical,Run: 709014c1-3527-4603-82f4-5404b0360842; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+42,A small pinprick stung the soft tissue of my elbow.,non-rhetorical,Run: 709014c1-3527-4603-82f4-5404b0360842; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+43,I watched the blood fill the clear plastic tube slowly.,non-rhetorical,Run: 709014c1-3527-4603-82f4-5404b0360842; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+44,The venipuncture lasted for about two minutes.,non-rhetorical,Run: 709014c1-3527-4603-82f4-5404b0360842; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+45,My arm felt slightly cool after the needle was removed.,non-rhetorical,Run: 709014c1-3527-4603-82f4-5404b0360842; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+46,A medic bandaged the spot with gauze and tape.,non-rhetorical,Run: 709014c1-3527-4603-82f4-5404b0360842; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+47,I noticed a faint red stain on my sheet.,non-rhetorical,Run: 709014c1-3527-4603-82f4-5404b0360842; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+48,The phlebotomist asked me to press on the site.,non-rhetorical,Run: 709014c1-3527-4603-82f4-5404b0360842; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+49,The blood draw completed when the tube was full.,non-rhetorical,Run: 709014c1-3527-4603-82f4-5404b0360842; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+50,My skin felt slightly tender over the puncture site.,non-rhetorical,Run: 709014c1-3527-4603-82f4-5404b0360842; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+51,The tourniquet tightened around my upper arm.,non-rhetorical,Run: d6e3aeb4-3170-4b7a-bbf9-6147d7b6cd34; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+52,I felt a brief pinch at the inner crook of my elbow.,non-rhetorical,Run: d6e3aeb4-3170-4b7a-bbf9-6147d7b6cd34; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+53,"The technician placed a small, cold piece of gauze on my skin.",non-rhetorical,Run: d6e3aeb4-3170-4b7a-bbf9-6147d7b6cd34; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+54,I watched the vacuum tube fill completely with blood.,non-rhetorical,Run: d6e3aeb4-3170-4b7a-bbf9-6147d7b6cd34; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+55,The site bled a single drop onto the paper towel.,non-rhetorical,Run: d6e3aeb4-3170-4b7a-bbf9-6147d7b6cd34; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+56,The needle was inserted into the vein with a quick push.,non-rhetorical,Run: d6e3aeb4-3170-4b7a-bbf9-6147d7b6cd34; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+57,My arm stayed still for about five minutes during the draw.,non-rhetorical,Run: d6e3aeb4-3170-4b7a-bbf9-6147d7b6cd34; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+58,I noticed the blood color was darker than usual.,non-rhetorical,Run: d6e3aeb4-3170-4b7a-bbf9-6147d7b6cd34; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+59,The bandage wrapped around my forearm felt firm and tight.,non-rhetorical,Run: d6e3aeb4-3170-4b7a-bbf9-6147d7b6cd34; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+60,I saw the technician remove the needle and apply pressure.,non-rhetorical,Run: d6e3aeb4-3170-4b7a-bbf9-6147d7b6cd34; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+61,"When I coughed, the tightness in my chest increased immediately.",non-rhetorical,Run: d22b69fb-cc99-462f-a9d1-f37d8672a141; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+62,Swallowing caused a noticeable scratching sensation down my throat.,non-rhetorical,Run: d22b69fb-cc99-462f-a9d1-f37d8672a141; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+63,My right knee clicked when I turned my head to the left.,non-rhetorical,Run: d22b69fb-cc99-462f-a9d1-f37d8672a141; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+64,"After standing up quickly, my vision blurred for several seconds.",non-rhetorical,Run: d22b69fb-cc99-462f-a9d1-f37d8672a141; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+65,The numbness in my lower leg started about an hour after the procedure.,non-rhetorical,Run: d22b69fb-cc99-462f-a9d1-f37d8672a141; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+66,"When I lifted the heavy pot, my elbow burned with sharp pain.",non-rhetorical,Run: d22b69fb-cc99-462f-a9d1-f37d8672a141; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+67,Turning my neck sharply caused a dull ache behind my eye.,non-rhetorical,Run: d22b69fb-cc99-462f-a9d1-f37d8672a141; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+68,My skin became warm and red after I walked for fifteen minutes.,non-rhetorical,Run: d22b69fb-cc99-462f-a9d1-f37d8672a141; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+69,The tingling in my fingers began exactly ten minutes after the IV drip started.,non-rhetorical,Run: d22b69fb-cc99-462f-a9d1-f37d8672a141; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+70,I felt a pull in my back muscles when I leaned over the sink.,non-rhetorical,Run: d22b69fb-cc99-462f-a9d1-f37d8672a141; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+71,I saw the nurse adjust the IV drip rate when I spoke to her.,non-rhetorical,Run: 73bde02a-ead2-4c5b-8c7e-dba329a17199; Model: google/gemma-4-e4b; Prompted modifier: information-exchange
+72,The pain in my right knee increased when I walked down the stairs.,non-rhetorical,Run: 73bde02a-ead2-4c5b-8c7e-dba329a17199; Model: google/gemma-4-e4b; Prompted modifier: information-exchange
+73,The technician checked the machine and reset the monitoring screen.,non-rhetorical,Run: 73bde02a-ead2-4c5b-8c7e-dba329a17199; Model: google/gemma-4-e4b; Prompted modifier: information-exchange
+74,I noted that the bruising on my elbow was darker this morning.,non-rhetorical,Run: 73bde02a-ead2-4c5b-8c7e-dba329a17199; Model: google/gemma-4-e4b; Prompted modifier: information-exchange
+75,The doctor wrote the dosage instructions on a sheet of paper.,non-rhetorical,Run: 73bde02a-ead2-4c5b-8c7e-dba329a17199; Model: google/gemma-4-e4b; Prompted modifier: information-exchange
+76,My stomach felt tight right after I ate the meal in the cafeteria.,non-rhetorical,Run: 73bde02a-ead2-4c5b-8c7e-dba329a17199; Model: google/gemma-4-e4b; Prompted modifier: information-exchange
+77,I told the staff that the pillow on my bed was too hard for me.,non-rhetorical,Run: 73bde02a-ead2-4c5b-8c7e-dba329a17199; Model: google/gemma-4-e4b; Prompted modifier: information-exchange
+78,The blood pressure cuff recorded a reading of 120/80 mmHg.,non-rhetorical,Run: 73bde02a-ead2-4c5b-8c7e-dba329a17199; Model: google/gemma-4-e4b; Prompted modifier: information-exchange
+79,I watched the orderly pull the curtain aside at exactly ten o'clock.,non-rhetorical,Run: 73bde02a-ead2-4c5b-8c7e-dba329a17199; Model: google/gemma-4-e4b; Prompted modifier: information-exchange
+80,The nurse reminded me to take the medication with a glass of water.,non-rhetorical,Run: 73bde02a-ead2-4c5b-8c7e-dba329a17199; Model: google/gemma-4-e4b; Prompted modifier: information-exchange
+81,The technician counted out three blister packs for me.,non-rhetorical,Run: a0877aba-0f01-4cbd-b3c2-a7a5bbfaa61d; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+82,The screen displayed a waiting time of eight minutes.,non-rhetorical,Run: a0877aba-0f01-4cbd-b3c2-a7a5bbfaa61d; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+83,My fingers tingled slightly when I reached across the counter.,non-rhetorical,Run: a0877aba-0f01-4cbd-b3c2-a7a5bbfaa61d; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+84,The pharmacist placed the leaflet near the label.,non-rhetorical,Run: a0877aba-0f01-4cbd-b3c2-a7a5bbfaa61d; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+85,I waited nearly five minutes before calling my name.,non-rhetorical,Run: a0877aba-0f01-4cbd-b3c2-a7a5bbfaa61d; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+86,My throat felt dry after talking to the staff member.,non-rhetorical,Run: a0877aba-0f01-4cbd-b3c2-a7a5bbfaa61d; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+87,The worker handed me the bag and a small paper receipt.,non-rhetorical,Run: a0877aba-0f01-4cbd-b3c2-a7a5bbfaa61d; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+88,The box weighed noticeably less than I expected it to.,non-rhetorical,Run: a0877aba-0f01-4cbd-b3c2-a7a5bbfaa61d; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+89,A slight itch developed on my forearm while I stood there.,non-rhetorical,Run: a0877aba-0f01-4cbd-b3c2-a7a5bbfaa61d; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+90,I waited until the employee finished ringing up the previous customer.,non-rhetorical,Run: a0877aba-0f01-4cbd-b3c2-a7a5bbfaa61d; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+91,The pain in my lower back increased noticeably for about fifteen minutes after I walked up the stairs.,non-rhetorical,Run: 49222376-b16d-49dc-ac2c-aca8b73677e5; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+92,My right knee felt hot to the touch for three minutes following the physical therapy exercise.,non-rhetorical,Run: 49222376-b16d-49dc-ac2c-aca8b73677e5; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+93,The nurse taped the wound dressing securely around my forearm and checked the edges twice.,non-rhetorical,Run: 49222376-b16d-49dc-ac2c-aca8b73677e5; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+94,I noticed a slight yellow discoloration on the skin patch near my ankle within an hour.,non-rhetorical,Run: 49222376-b16d-49dc-ac2c-aca8b73677e5; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+95,"The IV drip rate was adjusted to 80 milliliters per hour, and I watched the fluid level drop.",non-rhetorical,Run: 49222376-b16d-49dc-ac2c-aca8b73677e5; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+96,A small bead of sweat collected on my forehead every time I coughed deeply for ten seconds.,non-rhetorical,Run: 49222376-b16d-49dc-ac2c-aca8b73677e5; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+97,I felt a sharp pinch sensation in my left thumb when I tried to grasp the cup for five seconds.,non-rhetorical,Run: 49222376-b16d-49dc-ac2c-aca8b73677e5; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+98,"The doctor examined the rash on my neck, and she wrote three notes about its progression since yesterday.",non-rhetorical,Run: 49222376-b16d-49dc-ac2c-aca8b73677e5; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+99,The numbness in my toes faded slowly over the next thirty minutes after I rested my foot.,non-rhetorical,Run: 49222376-b16d-49dc-ac2c-aca8b73677e5; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+100,I smelled the antiseptic wipe when the orderly cleaned the burn site on my shin just before lunch.,non-rhetorical,Run: 49222376-b16d-49dc-ac2c-aca8b73677e5; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+101,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 095f11f0-c6f1-458c-8b2e-0201427a3a13; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+102,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 095f11f0-c6f1-458c-8b2e-0201427a3a13; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+103,The temperature read 38.4 degrees before I went to sleep.,non-rhetorical,Run: 095f11f0-c6f1-458c-8b2e-0201427a3a13; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+104,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 095f11f0-c6f1-458c-8b2e-0201427a3a13; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+105,The pain in my lower back intensified after sitting for two hours.,non-rhetorical,Run: 095f11f0-c6f1-458c-8b2e-0201427a3a13; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+106,I noticed a faint redness starting near my right ankle.,non-rhetorical,Run: 095f11f0-c6f1-458c-8b2e-0201427a3a13; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+107,The nurse applied seven small adhesive patches to the area.,non-rhetorical,Run: 095f11f0-c6f1-458c-8b2e-0201427a3a13; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+108,I coughed up a small amount of yellow mucus at 7:00 AM.,non-rhetorical,Run: 095f11f0-c6f1-458c-8b2e-0201427a3a13; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+109,The doctor demonstrated the injection site using a sterile wipe.,non-rhetorical,Run: 095f11f0-c6f1-458c-8b2e-0201427a3a13; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+110,I waited for exactly ten minutes before calling the next person.,non-rhetorical,Run: 095f11f0-c6f1-458c-8b2e-0201427a3a13; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+111,"When I stood up quickly, my vision dropped for a moment.",non-rhetorical,Run: 5928e209-ecc1-4ed5-9e05-f5802d28ace4; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+112,"When I coughed hard, the pain flared in my lower back.",non-rhetorical,Run: 5928e209-ecc1-4ed5-9e05-f5802d28ace4; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+113,Turning my head to the right caused a sharp pull in my neck.,non-rhetorical,Run: 5928e209-ecc1-4ed5-9e05-f5802d28ace4; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+114,Swallowing the pill made a distinct scraping sound in my throat.,non-rhetorical,Run: 5928e209-ecc1-4ed5-9e05-f5802d28ace4; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+115,The numbness began on the tip of my right index finger.,non-rhetorical,Run: 5928e209-ecc1-4ed5-9e05-f5802d28ace4; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+116,I noticed the rash appeared around my elbow crease this afternoon.,non-rhetorical,Run: 5928e209-ecc1-4ed5-9e05-f5802d28ace4; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+117,"When I stood for too long, my ankles started to tingle.",non-rhetorical,Run: 5928e209-ecc1-4ed5-9e05-f5802d28ace4; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+118,"Coughing triggered a sudden, stinging feeling behind my left eye.",non-rhetorical,Run: 5928e209-ecc1-4ed5-9e05-f5802d28ace4; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+119,Swallowing water caused a brief burning sensation in my esophagus.,non-rhetorical,Run: 5928e209-ecc1-4ed5-9e05-f5802d28ace4; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+120,Turning my head sharply to the left pulled a tight band across my jaw.,non-rhetorical,Run: 5928e209-ecc1-4ed5-9e05-f5802d28ace4; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+121,The needle entered the skin on my inner elbow.,non-rhetorical,Run: 695173be-43b2-4f05-a719-81e75a1721b9; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+122,I felt strong pressure against the vein when the tube was attached.,non-rhetorical,Run: 695173be-43b2-4f05-a719-81e75a1721b9; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+123,The drawing process lasted for about five minutes.,non-rhetorical,Run: 695173be-43b2-4f05-a719-81e75a1721b9; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+124,The phlebotomist wiped the area with an alcohol swab.,non-rhetorical,Run: 695173be-43b2-4f05-a719-81e75a1721b9; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+125,"A quick, sharp pinch was felt at the initial puncture site.",non-rhetorical,Run: 695173be-43b2-4f05-a719-81e75a1721b9; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+126,The blood filled the clear tube up to the marked line.,non-rhetorical,Run: 695173be-43b2-4f05-a719-81e75a1721b9; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+127,The cold plastic of the collection tube touched my skin.,non-rhetorical,Run: 695173be-43b2-4f05-a719-81e75a1721b9; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+128,I had to keep my arm still while they drew the sample.,non-rhetorical,Run: 695173be-43b2-4f05-a719-81e75a1721b9; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+129,A slight throbbing sensation started right after the needle was removed.,non-rhetorical,Run: 695173be-43b2-4f05-a719-81e75a1721b9; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+130,"There was a small, red mark forming just below the taped area.",non-rhetorical,Run: 695173be-43b2-4f05-a719-81e75a1721b9; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+131,The rash appeared on my lower back just this morning.,non-rhetorical,Run: eb50fd7e-7300-4500-ac37-01b2ab9f891b; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+132,I noticed the swelling started after I walked down two flights of stairs.,non-rhetorical,Run: eb50fd7e-7300-4500-ac37-01b2ab9f891b; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+133,The receptionist confirmed my appointment for next Tuesday at ten o'clock.,non-rhetorical,Run: eb50fd7e-7300-4500-ac37-01b2ab9f891b; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+134,I measured my blood sugar reading at 180 mg/dL before calling you.,non-rhetorical,Run: eb50fd7e-7300-4500-ac37-01b2ab9f891b; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+135,The nurse advised me to take the liquid form every four hours.,non-rhetorical,Run: eb50fd7e-7300-4500-ac37-01b2ab9f891b; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+136,This tingling sensation in my fingers began when I used the computer mouse.,non-rhetorical,Run: eb50fd7e-7300-4500-ac37-01b2ab9f891b; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+137,"The machine beeped a low, steady tone while I waited on hold.",non-rhetorical,Run: eb50fd7e-7300-4500-ac37-01b2ab9f891b; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+138,My breathing became slightly shallow for about three minutes right after lunch.,non-rhetorical,Run: eb50fd7e-7300-4500-ac37-01b2ab9f891b; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+139,The specialist confirmed that the blood test results were ready to review.,non-rhetorical,Run: eb50fd7e-7300-4500-ac37-01b2ab9f891b; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+140,I recorded the time I felt the sharp pinch in my left knee.,non-rhetorical,Run: eb50fd7e-7300-4500-ac37-01b2ab9f891b; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+141,"When I stood up quickly, my right ear popped with a loud snap.",non-rhetorical,Run: e10244e7-54be-4271-a4aa-a8ca9e09ed73; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+142,The nausea started in my stomach immediately after I swallowed the pill.,non-rhetorical,Run: e10244e7-54be-4271-a4aa-a8ca9e09ed73; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+143,Turning my head to the left caused a dull ache in my neck muscles.,non-rhetorical,Run: e10244e7-54be-4271-a4aa-a8ca9e09ed73; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+144,I noticed the small red spot on my shin when I was sitting down.,non-rhetorical,Run: e10244e7-54be-4271-a4aa-a8ca9e09ed73; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+145,My cough made a clicking sound deep within my chest cavity.,non-rhetorical,Run: e10244e7-54be-4271-a4aa-a8ca9e09ed73; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+146,The room spun for several seconds after I stood up from the chair.,non-rhetorical,Run: e10244e7-54be-4271-a4aa-a8ca9e09ed73; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+147,Swallowing the liquid required me to take three deep breaths first.,non-rhetorical,Run: e10244e7-54be-4271-a4aa-a8ca9e09ed73; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+148,"When I turned my head sharply, the tingling sensation moved down my arm.",non-rhetorical,Run: e10244e7-54be-4271-a4aa-a8ca9e09ed73; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+149,The tightness in my jaw became noticeable after I coughed repeatedly.,non-rhetorical,Run: e10244e7-54be-4271-a4aa-a8ca9e09ed73; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+150,I measured my blood pressure and the bottom number was slightly low.,non-rhetorical,Run: e10244e7-54be-4271-a4aa-a8ca9e09ed73; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+151,A persistent tingling sensation runs down my index finger.,non-rhetorical,Run: f8389f7d-31a5-4d08-b947-462ad7ac9d8b; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+152,My left knee throbs steadily right now.,non-rhetorical,Run: f8389f7d-31a5-4d08-b947-462ad7ac9d8b; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+153,I hear a slight clicking noise when I move my jaw.,non-rhetorical,Run: f8389f7d-31a5-4d08-b947-462ad7ac9d8b; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+154,The ointment applied to the cut feels cool.,non-rhetorical,Run: f8389f7d-31a5-4d08-b947-462ad7ac9d8b; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+155,A dull ache pulses behind my right eye.,non-rhetorical,Run: f8389f7d-31a5-4d08-b947-462ad7ac9d8b; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+156,The nurse is adjusting the IV drip bag above me.,non-rhetorical,Run: f8389f7d-31a5-4d08-b947-462ad7ac9d8b; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+157,I notice my skin feels warm across my upper back.,non-rhetorical,Run: f8389f7d-31a5-4d08-b947-462ad7ac9d8b; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+158,My stomach is rumbling faintly at this moment.,non-rhetorical,Run: f8389f7d-31a5-4d08-b947-462ad7ac9d8b; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+159,"The machine emits a steady, rhythmic beep sound.",non-rhetorical,Run: f8389f7d-31a5-4d08-b947-462ad7ac9d8b; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+160,A mild burning sensation appears on my outer thigh.,non-rhetorical,Run: f8389f7d-31a5-4d08-b947-462ad7ac9d8b; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+161,My right knee felt stiff when I walked across the carpet.,non-rhetorical,Run: 8689ea31-060c-4bae-9218-9e7b091f7670; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+162,The burning sensation in my chest lasted only five minutes.,non-rhetorical,Run: 8689ea31-060c-4bae-9218-9e7b091f7670; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+163,My daughter adjusted the pillows under my head this morning.,non-rhetorical,Run: 8689ea31-060c-4bae-9218-9e7b091f7670; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+164,The wound dressing around my finger showed slight pink weeping.,non-rhetorical,Run: 8689ea31-060c-4bae-9218-9e7b091f7670; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+165,I noticed redness spreading from the injection site on my upper arm.,non-rhetorical,Run: 8689ea31-060c-4bae-9218-9e7b091f7670; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+166,The ache in my lower back lessened about an hour after I rested.,non-rhetorical,Run: 8689ea31-060c-4bae-9218-9e7b091f7670; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+167,I put the ice pack on my ankle for fifteen minutes right after lunch.,non-rhetorical,Run: 8689ea31-060c-4bae-9218-9e7b091f7670; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+168,My breathing sounded deeper and faster when I climbed the stairs.,non-rhetorical,Run: 8689ea31-060c-4bae-9218-9e7b091f7670; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+169,A dull ache settled in my left hip joint while I was sitting.,non-rhetorical,Run: 8689ea31-060c-4bae-9218-9e7b091f7670; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+170,The throbbing in my jaw decreased noticeably by the evening.,non-rhetorical,Run: 8689ea31-060c-4bae-9218-9e7b091f7670; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+171,My skin tingled on my lower back for about five minutes.,non-rhetorical,Run: 34d83528-adf6-48d5-b473-8de7e8d10fe2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+172,The pain increased from a mild ache to a sharp sting around the elbow.,non-rhetorical,Run: 34d83528-adf6-48d5-b473-8de7e8d10fe2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+173,I noticed redness spreading across my forearm after the injection.,non-rhetorical,Run: 34d83528-adf6-48d5-b473-8de7e8d10fe2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+174,The nausea started immediately after I stood up quickly.,non-rhetorical,Run: 34d83528-adf6-48d5-b473-8de7e8d10fe2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+175,The nurse checked my blood pressure every hour for the afternoon.,non-rhetorical,Run: 34d83528-adf6-48d5-b473-8de7e8d10fe2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+176,My vision blurred briefly when the light changed suddenly.,non-rhetorical,Run: 34d83528-adf6-48d5-b473-8de7e8d10fe2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+177,I coughed up small amounts of green mucus at about noon.,non-rhetorical,Run: 34d83528-adf6-48d5-b473-8de7e8d10fe2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+178,The burn site felt warm and slightly raised near my ankle.,non-rhetorical,Run: 34d83528-adf6-48d5-b473-8de7e8d10fe2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+179,I took the medication exactly thirty minutes before breakfast.,non-rhetorical,Run: 34d83528-adf6-48d5-b473-8de7e8d10fe2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+180,The tightness in my chest eased gradually over the course of ten minutes.,non-rhetorical,Run: 34d83528-adf6-48d5-b473-8de7e8d10fe2; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+181,The technician handed me the bottle of cough syrup.,non-rhetorical,Run: 17b6c8ad-bea3-47f4-a487-63c85c2d2c79; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+182,The pharmacist checked the expiration date on the cream package.,non-rhetorical,Run: 17b6c8ad-bea3-47f4-a487-63c85c2d2c79; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+183,My throat felt scratchy when I spoke to the employee.,non-rhetorical,Run: 17b6c8ad-bea3-47f4-a487-63c85c2d2c79; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+184,The numbness in my finger lasted until I took the pill.,non-rhetorical,Run: 17b6c8ad-bea3-47f4-a487-63c85c2d2c79; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+185,The pharmacist wrote the prescription number on the slip of paper.,non-rhetorical,Run: 17b6c8ad-bea3-47f4-a487-63c85c2d2c79; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+186,I noticed the red patch on my elbow from the sticker.,non-rhetorical,Run: 17b6c8ad-bea3-47f4-a487-63c85c2d2c79; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+187,The temperature gauge near the back counter showed 22 degrees.,non-rhetorical,Run: 17b6c8ad-bea3-47f4-a487-63c85c2d2c79; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+188,I watched the worker count out the blister packs of bandages.,non-rhetorical,Run: 17b6c8ad-bea3-47f4-a487-63c85c2d2c79; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+189,The ringing in my ears faded after I sat down in the chair.,non-rhetorical,Run: 17b6c8ad-bea3-47f4-a487-63c85c2d2c79; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+190,My ankle swelled slightly when I shifted my weight to the curb.,non-rhetorical,Run: 17b6c8ad-bea3-47f4-a487-63c85c2d2c79; Model: google/gemma-4-e4b; Prompted modifier: pharmacy-counter
+191,The nurse taped a fresh bandage around my right forearm.,non-rhetorical,Run: 9d15cc0f-a47e-4a20-a22a-6140b7c4e8f4; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+192,I noticed a slight burning sensation near my lower back today.,non-rhetorical,Run: 9d15cc0f-a47e-4a20-a22a-6140b7c4e8f4; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+193,My blood pressure reading was 140 over 90 this morning.,non-rhetorical,Run: 9d15cc0f-a47e-4a20-a22a-6140b7c4e8f4; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+194,The technician adjusted the IV bag hanging above my head.,non-rhetorical,Run: 9d15cc0f-a47e-4a20-a22a-6140b7c4e8f4; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+195,I coughed three times in quick succession when I sat up.,non-rhetorical,Run: 9d15cc0f-a47e-4a20-a22a-6140b7c4e8f4; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+196,The chart indicated that my wait time was forty-five minutes.,non-rhetorical,Run: 9d15cc0f-a47e-4a20-a22a-6140b7c4e8f4; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+197,The doctor asked me to point to the spot on my ankle that hurt most.,non-rhetorical,Run: 9d15cc0f-a47e-4a20-a22a-6140b7c4e8f4; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+198,I smelled the antiseptic wipe when they cleaned the scrape on my knee.,non-rhetorical,Run: 9d15cc0f-a47e-4a20-a22a-6140b7c4e8f4; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+199,They measured my height and weight using the scale right there.,non-rhetorical,Run: 9d15cc0f-a47e-4a20-a22a-6140b7c4e8f4; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+200,"I felt a brief, sharp prick when the needle touched my upper arm.",non-rhetorical,Run: 9d15cc0f-a47e-4a20-a22a-6140b7c4e8f4; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+201,The technician cleaned the area with a swab that smelled like alcohol.,non-rhetorical,Run: aa8d1f23-f736-4de0-af6a-bc921bf5b5a0; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+202,The metal tip entered my skin near the crook of my elbow.,non-rhetorical,Run: aa8d1f23-f736-4de0-af6a-bc921bf5b5a0; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+203,I watched the red liquid fill the clear collection tube.,non-rhetorical,Run: aa8d1f23-f736-4de0-af6a-bc921bf5b5a0; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+204,The slight stinging feeling stopped when the vacuum started pulling blood.,non-rhetorical,Run: aa8d1f23-f736-4de0-af6a-bc921bf5b5a0; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+205,I felt steady pressure on my inner forearm after the draw was finished.,non-rhetorical,Run: aa8d1f23-f736-4de0-af6a-bc921bf5b5a0; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+206,They wrapped a bandage around my arm that covered the puncture site.,non-rhetorical,Run: aa8d1f23-f736-4de0-af6a-bc921bf5b5a0; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+207,The whole procedure took less than three minutes of time.,non-rhetorical,Run: aa8d1f23-f736-4de0-af6a-bc921bf5b5a0; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+208,A dull throb started at the spot where the needle passed through.,non-rhetorical,Run: aa8d1f23-f736-4de0-af6a-bc921bf5b5a0; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+209,I saw the labeled tubes stacked neatly on the metal cart.,non-rhetorical,Run: aa8d1f23-f736-4de0-af6a-bc921bf5b5a0; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+210,A small bruise appeared on my skin about half an inch from the vein.,non-rhetorical,Run: aa8d1f23-f736-4de0-af6a-bc921bf5b5a0; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+211,The band on my knee tightened when I bent my leg back.,non-rhetorical,Run: 6280c8f0-7a2c-40b1-90d6-bd24e91fa409; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+212,I noticed a dull ache in my right hip after walking ten paces.,non-rhetorical,Run: 6280c8f0-7a2c-40b1-90d6-bd24e91fa409; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+213,The therapist instructed me to press my foot down against the resistance band.,non-rhetorical,Run: 6280c8f0-7a2c-40b1-90d6-bd24e91fa409; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+214,My ankle felt warm after stretching my calf muscles for three minutes.,non-rhetorical,Run: 6280c8f0-7a2c-40b1-90d6-bd24e91fa409; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+215,"I held the arm straight out for five counts, counting with my fingers.",non-rhetorical,Run: 6280c8f0-7a2c-40b1-90d6-bd24e91fa409; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+216,I could not fully straighten my thumb; it stopped at a visible bend.,non-rhetorical,Run: 6280c8f0-7a2c-40b1-90d6-bd24e91fa409; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+217,The therapist applied ice to the top of my left shoulder for fifteen minutes.,non-rhetorical,Run: 6280c8f0-7a2c-40b1-90d6-bd24e91fa409; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+218,"When I walked across the room, I heard a clicking sound from my knee joint.",non-rhetorical,Run: 6280c8f0-7a2c-40b1-90d6-bd24e91fa409; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+219,I adjusted the angle of the chair so my back felt straight against the cushion.,non-rhetorical,Run: 6280c8f0-7a2c-40b1-90d6-bd24e91fa409; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+220,My shin tingled lightly after I rested my leg straight out on the table.,non-rhetorical,Run: 6280c8f0-7a2c-40b1-90d6-bd24e91fa409; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+221,My lower back felt tight after I walked across the gravel.,non-rhetorical,Run: 02c13404-f4c1-4f8c-bbe7-1b5eccce158a; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+222,My right ankle swelled slightly when I stepped off the curb.,non-rhetorical,Run: 02c13404-f4c1-4f8c-bbe7-1b5eccce158a; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+223,The skin on my forearm felt warm after the dressing change.,non-rhetorical,Run: 02c13404-f4c1-4f8c-bbe7-1b5eccce158a; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+224,My ears started ringing about ten minutes after the loud machine stopped.,non-rhetorical,Run: 02c13404-f4c1-4f8c-bbe7-1b5eccce158a; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+225,My knee cap shifted painfully when I tried to get up quickly.,non-rhetorical,Run: 02c13404-f4c1-4f8c-bbe7-1b5eccce158a; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+226,My fingers tingled for five minutes after the nurse checked my pulse.,non-rhetorical,Run: 02c13404-f4c1-4f8c-bbe7-1b5eccce158a; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+227,The redness on my cheek increased when I spoke to the doctor.,non-rhetorical,Run: 02c13404-f4c1-4f8c-bbe7-1b5eccce158a; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+228,My shoulder clicked audibly when I reached across the table.,non-rhetorical,Run: 02c13404-f4c1-4f8c-bbe7-1b5eccce158a; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+229,My tongue felt dry and gritty by lunchtime.,non-rhetorical,Run: 02c13404-f4c1-4f8c-bbe7-1b5eccce158a; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+230,My throat scratched when I spoke for more than ten minutes straight.,non-rhetorical,Run: 02c13404-f4c1-4f8c-bbe7-1b5eccce158a; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+231,The call confirmed that I should apply the cool compress every hour.,non-rhetorical,Run: ad9f53a1-8545-4f88-9e46-9f196a576847; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+232,I could feel tingling in my toes after sitting for an hour straight.,non-rhetorical,Run: ad9f53a1-8545-4f88-9e46-9f196a576847; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+233,The numbness started on my right hand and moved toward the elbow.,non-rhetorical,Run: ad9f53a1-8545-4f88-9e46-9f196a576847; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+234,"When I stood up, my knees shook for about ten seconds.",non-rhetorical,Run: ad9f53a1-8545-4f88-9e46-9f196a576847; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+235,She advised me to check the bandage for any signs of leakage.,non-rhetorical,Run: ad9f53a1-8545-4f88-9e46-9f196a576847; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+236,"I measured the swell around my ankle, and it was one centimeter larger than yesterday.",non-rhetorical,Run: ad9f53a1-8545-4f88-9e46-9f196a576847; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+237,The tightness in my chest eased when I walked down the hall.,non-rhetorical,Run: ad9f53a1-8545-4f88-9e46-9f196a576847; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+238,He instructed me to press the button twice every three minutes.,non-rhetorical,Run: ad9f53a1-8545-4f88-9e46-9f196a576847; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+239,I saw a small drop of yellowish fluid near the stitching when I looked closely.,non-rhetorical,Run: ad9f53a1-8545-4f88-9e46-9f196a576847; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+240,The discomfort level changed noticeably right before the appointment time.,non-rhetorical,Run: ad9f53a1-8545-4f88-9e46-9f196a576847; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+241,My right knee felt stiff when I walked down the hall this morning.,non-rhetorical,Run: 142c4a8f-5080-4c5c-82ce-2ae930d94466; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+242,The IV site burned lightly when the nurse started the drip around ten o'clock.,non-rhetorical,Run: 142c4a8f-5080-4c5c-82ce-2ae930d94466; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+243,I noticed a small red patch on my elbow during my check-up.,non-rhetorical,Run: 142c4a8f-5080-4c5c-82ce-2ae930d94466; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+244,The rash appeared on my forearm after I washed the dishes.,non-rhetorical,Run: 142c4a8f-5080-4c5c-82ce-2ae930d94466; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+245,My throat felt dry when I woke up this afternoon.,non-rhetorical,Run: 142c4a8f-5080-4c5c-82ce-2ae930d94466; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+246,The doctor measured my height using a stadiometer before lunch.,non-rhetorical,Run: 142c4a8f-5080-4c5c-82ce-2ae930d94466; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+247,I felt a slight ache in my lower back after sitting for three hours.,non-rhetorical,Run: 142c4a8f-5080-4c5c-82ce-2ae930d94466; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+248,The nurse showed me how to operate the blood pressure cuff at one o'clock.,non-rhetorical,Run: 142c4a8f-5080-4c5c-82ce-2ae930d94466; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+249,My fingertips tingled for about five minutes while I was waiting in the lobby.,non-rhetorical,Run: 142c4a8f-5080-4c5c-82ce-2ae930d94466; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+250,The bandage on my ankle required changing before I left the clinic today.,non-rhetorical,Run: 142c4a8f-5080-4c5c-82ce-2ae930d94466; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+251,My knee clicked loudly when I walked down the stairs.,non-rhetorical,Run: ee33ead1-ca41-4191-9711-45d1812ce48b; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+252,The skin on my forearm felt hot after I used the cream.,non-rhetorical,Run: ee33ead1-ca41-4191-9711-45d1812ce48b; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+253,My lower back tightened when I bent to pick up the laundry.,non-rhetorical,Run: ee33ead1-ca41-4191-9711-45d1812ce48b; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+254,The wound on my elbow leaked a small amount of yellow fluid this morning.,non-rhetorical,Run: ee33ead1-ca41-4191-9711-45d1812ce48b; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+255,My mouth tasted metallic after I swallowed the pill.,non-rhetorical,Run: ee33ead1-ca41-4191-9711-45d1812ce48b; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+256,The redness around my finger spread noticeably by noon.,non-rhetorical,Run: ee33ead1-ca41-4191-9711-45d1812ce48b; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+257,My throat scratched when I spoke to the nurse yesterday.,non-rhetorical,Run: ee33ead1-ca41-4191-9711-45d1812ce48b; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+258,The numbness in my big toe returned after I sat for an hour.,non-rhetorical,Run: ee33ead1-ca41-4191-9711-45d1812ce48b; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+259,My ears buzzed faintly when the phone rang unexpectedly.,non-rhetorical,Run: ee33ead1-ca41-4191-9711-45d1812ce48b; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+260,The skin on my palm developed a small blister this afternoon.,non-rhetorical,Run: ee33ead1-ca41-4191-9711-45d1812ce48b; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+261,My right knee felt tight when I bent it to touch my toes.,non-rhetorical,Run: 5105c8fa-f461-4b7c-a6e1-35d77feb17e3; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+262,The therapist adjusted the strap around my ankle three times.,non-rhetorical,Run: 5105c8fa-f461-4b7c-a6e1-35d77feb17e3; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+263,I noticed redness on the skin above my shin after the machine was used.,non-rhetorical,Run: 5105c8fa-f461-4b7c-a6e1-35d77feb17e3; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+264,My left hip hurt when I walked across the wooden floor.,non-rhetorical,Run: 5105c8fa-f461-4b7c-a6e1-35d77feb17e3; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+265,The nurse measured the circumference of my calf at 18 inches.,non-rhetorical,Run: 5105c8fa-f461-4b7c-a6e1-35d77feb17e3; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+266,I could only move my foot forward about five centimeters today.,non-rhetorical,Run: 5105c8fa-f461-4b7c-a6e1-35d77feb17e3; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+267,My lower back stung when I lifted the foam wedge.,non-rhetorical,Run: 5105c8fa-f461-4b7c-a6e1-35d77feb17e3; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+268,The physical therapist told me to hold the stretch for twenty seconds.,non-rhetorical,Run: 5105c8fa-f461-4b7c-a6e1-35d77feb17e3; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+269,I registered a dull ache in my shoulder joint after the exercise.,non-rhetorical,Run: 5105c8fa-f461-4b7c-a6e1-35d77feb17e3; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+270,"When I straightened up, my right calf felt warm to the touch.",non-rhetorical,Run: 5105c8fa-f461-4b7c-a6e1-35d77feb17e3; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+271,My knee felt a sharp jab when I walked down the stairs.,non-rhetorical,Run: 55129790-ed11-4bd9-a364-535e4c45c1ef; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+272,The redness on my forearm was visible right after the nurse changed the dressing.,non-rhetorical,Run: 55129790-ed11-4bd9-a364-535e4c45c1ef; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+273,I noticed the throbbing in my right ankle continued for nearly an hour this morning.,non-rhetorical,Run: 55129790-ed11-4bd9-a364-535e4c45c1ef; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+274,The pain level at the injection site was rated a seven out of ten at lunchtime.,non-rhetorical,Run: 55129790-ed11-4bd9-a364-535e4c45c1ef; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+275,I saw small droplets of yellow fluid drip from the wound during my appointment.,non-rhetorical,Run: 55129790-ed11-4bd9-a364-535e4c45c1ef; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+276,My breathing rate increased noticeably when I started climbing the stairs.,non-rhetorical,Run: 55129790-ed11-4bd9-a364-535e4c45c1ef; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+277,The rash appeared across my back immediately after I used the new soap.,non-rhetorical,Run: 55129790-ed11-4bd9-a364-535e4c45c1ef; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+278,I heard the machine beep steadily while the doctor monitored my vitals this afternoon.,non-rhetorical,Run: 55129790-ed11-4bd9-a364-535e4c45c1ef; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+279,My throat felt scratchy when I woke up from my nap earlier today.,non-rhetorical,Run: 55129790-ed11-4bd9-a364-535e4c45c1ef; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+280,The swelling near my elbow was still present when I left the clinic today.,non-rhetorical,Run: 55129790-ed11-4bd9-a364-535e4c45c1ef; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+281,The needle entered my vein quickly at the crook of my elbow.,non-rhetorical,Run: 8b40333f-d2eb-4a09-8c6c-e92c770fb64c; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+282,I felt a small pinch when the phlebotomist cleaned the area with alcohol.,non-rhetorical,Run: 8b40333f-d2eb-4a09-8c6c-e92c770fb64c; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+283,The tube was attached to my skin for about five minutes.,non-rhetorical,Run: 8b40333f-d2eb-4a09-8c6c-e92c770fb64c; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+284,Blood flowed steadily into the collection vials.,non-rhetorical,Run: 8b40333f-d2eb-4a09-8c6c-e92c770fb64c; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+285,The nurse pressed a cotton swab firmly over the puncture site.,non-rhetorical,Run: 8b40333f-d2eb-4a09-8c6c-e92c770fb64c; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+286,I watched the little drop of blood form on the gauze pad.,non-rhetorical,Run: 8b40333f-d2eb-4a09-8c6c-e92c770fb64c; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+287,I noticed the bandage felt cool against my arm skin.,non-rhetorical,Run: 8b40333f-d2eb-4a09-8c6c-e92c770fb64c; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+288,My pulse was checked right after the blood collection finished.,non-rhetorical,Run: 8b40333f-d2eb-4a09-8c6c-e92c770fb64c; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+289,The technician taped a small sticker above my elbow.,non-rhetorical,Run: 8b40333f-d2eb-4a09-8c6c-e92c770fb64c; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+290,I waited five minutes before I could move my arm again.,non-rhetorical,Run: 8b40333f-d2eb-4a09-8c6c-e92c770fb64c; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+291,The needle went into the soft flesh on my inner elbow.,non-rhetorical,Run: e9615c1d-0342-42b1-a56c-68cb73a539f4; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+292,The slight pressure on my arm lasted for maybe five seconds.,non-rhetorical,Run: e9615c1d-0342-42b1-a56c-68cb73a539f4; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+293,The phlebotomist used a tourniquet above my elbow for two minutes.,non-rhetorical,Run: e9615c1d-0342-42b1-a56c-68cb73a539f4; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+294,A small bead of red blood appeared immediately after the first draw.,non-rhetorical,Run: e9615c1d-0342-42b1-a56c-68cb73a539f4; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+295,The collection tube was labeled with my initials and the date.,non-rhetorical,Run: e9615c1d-0342-42b1-a56c-68cb73a539f4; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+296,I noticed a faint stinging sensation at the puncture site.,non-rhetorical,Run: e9615c1d-0342-42b1-a56c-68cb73a539f4; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+297,The technician applied a cotton ball to the area after the draw finished.,non-rhetorical,Run: e9615c1d-0342-42b1-a56c-68cb73a539f4; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+298,I felt a brief warmth spreading from my forearm after the blood came out.,non-rhetorical,Run: e9615c1d-0342-42b1-a56c-68cb73a539f4; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+299,My skin turned white exactly where the blood was taken.,non-rhetorical,Run: e9615c1d-0342-42b1-a56c-68cb73a539f4; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+300,They wrapped a gauze pad around my arm to stop any bleeding.,non-rhetorical,Run: e9615c1d-0342-42b1-a56c-68cb73a539f4; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+301,The nurse confirmed I need to rinse the wound three times daily.,non-rhetorical,Run: 3b0bbb8a-7850-4ebe-bc47-18c3791cf4f2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+302,I waited fifteen minutes after the call before checking the incision site again.,non-rhetorical,Run: 3b0bbb8a-7850-4ebe-bc47-18c3791cf4f2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+303,The technician said I must bring the blue folder to the appointment tomorrow morning.,non-rhetorical,Run: 3b0bbb8a-7850-4ebe-bc47-18c3791cf4f2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+304,I noticed the bruise was slightly wider this afternoon than it was yesterday.,non-rhetorical,Run: 3b0bbb8a-7850-4ebe-bc47-18c3791cf4f2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+305,The representative noted that my last blood test results were filed correctly.,non-rhetorical,Run: 3b0bbb8a-7850-4ebe-bc47-18c3791cf4f2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+306,"The phone call ended, and I recorded the medication name in my notebook.",non-rhetorical,Run: 3b0bbb8a-7850-4ebe-bc47-18c3791cf4f2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+307,My right forearm tingled briefly when I rested my hand on the counter.,non-rhetorical,Run: 3b0bbb8a-7850-4ebe-bc47-18c3791cf4f2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+308,They confirmed the appointment time was moved from two o'clock to three o'clock.,non-rhetorical,Run: 3b0bbb8a-7850-4ebe-bc47-18c3791cf4f2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+309,I wrote down the specific instructions about keeping the area dry until morning.,non-rhetorical,Run: 3b0bbb8a-7850-4ebe-bc47-18c3791cf4f2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+310,The receptionist told me to call back if the rash spread beyond the wrist.,non-rhetorical,Run: 3b0bbb8a-7850-4ebe-bc47-18c3791cf4f2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+311,Numbness started in my right thumb after I slept on it for three hours.,non-rhetorical,Run: 7db3a72d-bc6f-4173-af91-ddecdb68f300; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+312,The burning sensation in my lower back lasted for approximately five minutes before I adjusted my pillow.,non-rhetorical,Run: 7db3a72d-bc6f-4173-af91-ddecdb68f300; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+313,"The nurse taped the bandage over the abrasion, counting off seven specific pieces of gauze.",non-rhetorical,Run: 7db3a72d-bc6f-4173-af91-ddecdb68f300; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+314,My breathing rate was 22 breaths per minute when I woke up this morning.,non-rhetorical,Run: 7db3a72d-bc6f-4173-af91-ddecdb68f300; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+315,I noticed a faint yellow discharge near the cut on my forearm after the doctor cleaned it with antiseptic.,non-rhetorical,Run: 7db3a72d-bc6f-4173-af91-ddecdb68f300; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+316,The pain decreased from level eight to level four within the next twenty minutes.,non-rhetorical,Run: 7db3a72d-bc6f-4173-af91-ddecdb68f300; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+317,I was instructed to take one small tablet every four hours for the next three days.,non-rhetorical,Run: 7db3a72d-bc6f-4173-af91-ddecdb68f300; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+318,The machine displayed a blood sugar reading of 145 milligrams per deciliter at noon.,non-rhetorical,Run: 7db3a72d-bc6f-4173-af91-ddecdb68f300; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+319,A tightness occurred across my upper chest when I climbed the two flights of stairs.,non-rhetorical,Run: 7db3a72d-bc6f-4173-af91-ddecdb68f300; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+320,The ringing in my ears was loudest for the first minute after I walked into the quiet room.,non-rhetorical,Run: 7db3a72d-bc6f-4173-af91-ddecdb68f300; Model: google/gemma-4-e4b; Prompted modifier: measurable-detail
+321,My knee only bent to about ninety degrees today.,non-rhetorical,Run: 710094a2-6b75-4d28-9c2f-f7614f00e028; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+322,"When I reached my arm up, I heard a slight clicking sound.",non-rhetorical,Run: 710094a2-6b75-4d28-9c2f-f7614f00e028; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+323,My calf muscles started shaking after the last set of weights.,non-rhetorical,Run: 710094a2-6b75-4d28-9c2f-f7614f00e028; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+324,Moving my ankle quickly caused a sharp ache near the bone.,non-rhetorical,Run: 710094a2-6b75-4d28-9c2f-f7614f00e028; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+325,The therapist adjusted my weight slightly on the wooden board.,non-rhetorical,Run: 710094a2-6b75-4d28-9c2f-f7614f00e028; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+326,The tightness in my hamstring increased after fifteen minutes of stretching.,non-rhetorical,Run: 710094a2-6b75-4d28-9c2f-f7614f00e028; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+327,I noticed the skin around my elbow felt warmer than my forearm.,non-rhetorical,Run: 710094a2-6b75-4d28-9c2f-f7614f00e028; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+328,Lifting my leg required me to push against a steady resistance.,non-rhetorical,Run: 710094a2-6b75-4d28-9c2f-f7614f00e028; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+329,A dull pressure built up in my lower back while I was lying on the table.,non-rhetorical,Run: 710094a2-6b75-4d28-9c2f-f7614f00e028; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+330,Resting my wrist for five minutes made the throbbing sensation diminish.,non-rhetorical,Run: 710094a2-6b75-4d28-9c2f-f7614f00e028; Model: google/gemma-4-e4b; Prompted modifier: physical-therapy
+331,My knees ache consistently when I stand up.,non-rhetorical,Run: 0a708281-7a46-44f4-88ce-8f8f76183055; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+332,The skin on my forearm feels itchy right now.,non-rhetorical,Run: 0a708281-7a46-44f4-88ce-8f8f76183055; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+333,I notice a dull throbbing sensation behind my eyes.,non-rhetorical,Run: 0a708281-7a46-44f4-88ce-8f8f76183055; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+334,The joint in my thumb moves with a slight grating sound.,non-rhetorical,Run: 0a708281-7a46-44f4-88ce-8f8f76183055; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+335,A constant tingling runs from my fingertips to my knuckles.,non-rhetorical,Run: 0a708281-7a46-44f4-88ce-8f8f76183055; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+336,"My stomach feels tight, like it needs to empty.",non-rhetorical,Run: 0a708281-7a46-44f4-88ce-8f8f76183055; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+337,I am feeling a warmth radiating from my lower back.,non-rhetorical,Run: 0a708281-7a46-44f4-88ce-8f8f76183055; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+338,The redness around my cut wrist persists throughout the afternoon.,non-rhetorical,Run: 0a708281-7a46-44f4-88ce-8f8f76183055; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+339,My breathing sounds labored when I walk up stairs.,non-rhetorical,Run: 0a708281-7a46-44f4-88ce-8f8f76183055; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+340,"I hear a faint, rhythmic clicking coming from my jaw.",non-rhetorical,Run: 0a708281-7a46-44f4-88ce-8f8f76183055; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+341,I noticed the rash started on my elbow yesterday afternoon.,non-rhetorical,Run: d462c8b9-5ab7-4432-a9ba-112ea2b793a2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+342,"When I stood up from the chair, my vision swam for a moment.",non-rhetorical,Run: d462c8b9-5ab7-4432-a9ba-112ea2b793a2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+343,The technician wrote down three doses taken over the last few hours.,non-rhetorical,Run: d462c8b9-5ab7-4432-a9ba-112ea2b793a2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+344,"My abdomen feels a dull ache right here, near the hip bone.",non-rhetorical,Run: d462c8b9-5ab7-4432-a9ba-112ea2b793a2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+345,She showed me which way to press the bandage when I left the clinic.,non-rhetorical,Run: d462c8b9-5ab7-4432-a9ba-112ea2b793a2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+346,I could hear a faint clicking sound coming from my left knee today.,non-rhetorical,Run: d462c8b9-5ab7-4432-a9ba-112ea2b793a2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+347,The machine displayed a reading of 98.6 degrees this morning.,non-rhetorical,Run: d462c8b9-5ab7-4432-a9ba-112ea2b793a2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+348,My finger tingled when I typed on the phone keys just now.,non-rhetorical,Run: d462c8b9-5ab7-4432-a9ba-112ea2b793a2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+349,The nurse pointed out the exact spot for the follow-up dressing change.,non-rhetorical,Run: d462c8b9-5ab7-4432-a9ba-112ea2b793a2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+350,I remember the doctor saying to wait thirty minutes before taking the next pill.,non-rhetorical,Run: d462c8b9-5ab7-4432-a9ba-112ea2b793a2; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+351,The needle pressed into the soft skin of my inner elbow.,non-rhetorical,Run: f0a22045-6963-40c9-94d5-78f819941855; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+352,The pressure stopped when the phlebotomist removed the tube.,non-rhetorical,Run: f0a22045-6963-40c9-94d5-78f819941855; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+353,I observed a small bead of red blood drip onto the gauze pad.,non-rhetorical,Run: f0a22045-6963-40c9-94d5-78f819941855; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+354,A slight ache registered in the crook of my arm five minutes later.,non-rhetorical,Run: f0a22045-6963-40c9-94d5-78f819941855; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+355,The technician instructed me to press firm pressure for three minutes.,non-rhetorical,Run: f0a22045-6963-40c9-94d5-78f819941855; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+356,"I felt a quick, sharp pinch at the exact spot where the vein was located.",non-rhetorical,Run: f0a22045-6963-40c9-94d5-78f819941855; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+357,The cup of blood reached the marked line at the bottom.,non-rhetorical,Run: f0a22045-6963-40c9-94d5-78f819941855; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+358,I noticed the bandage was wrapped tightly around my forearm.,non-rhetorical,Run: f0a22045-6963-40c9-94d5-78f819941855; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+359,The nurse asked me to keep my arm straight while sitting up.,non-rhetorical,Run: f0a22045-6963-40c9-94d5-78f819941855; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+360,I heard the faint sound of the tourniquet being released.,non-rhetorical,Run: f0a22045-6963-40c9-94d5-78f819941855; Model: google/gemma-4-e4b; Prompted modifier: blood-draw
+361,The stitch in my side tightened when I walked down the stairs.,non-rhetorical,Run: 6157b184-cc46-4c5d-bd5a-40d6d13ada8a; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+362,The redness on my shin increased after I sat for an hour.,non-rhetorical,Run: 6157b184-cc46-4c5d-bd5a-40d6d13ada8a; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+363,The nurse measured my blood sugar at 120 milligrams this morning.,non-rhetorical,Run: 6157b184-cc46-4c5d-bd5a-40d6d13ada8a; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+364,I noticed a slight tingling sensation in my big toe around noon.,non-rhetorical,Run: 6157b184-cc46-4c5d-bd5a-40d6d13ada8a; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+365,The doctor pointed to the incision site and explained the dressing change.,non-rhetorical,Run: 6157b184-cc46-4c5d-bd5a-40d6d13ada8a; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+366,My vision blurred for a second when I looked up quickly.,non-rhetorical,Run: 6157b184-cc46-4c5d-bd5a-40d6d13ada8a; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+367,I coughed up some yellow mucus when I woke up this afternoon.,non-rhetorical,Run: 6157b184-cc46-4c5d-bd5a-40d6d13ada8a; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+368,The physical therapist repositioned my ankle while I was lying down.,non-rhetorical,Run: 6157b184-cc46-4c5d-bd5a-40d6d13ada8a; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+369,The discomfort in my lower back peaked around 3 PM today.,non-rhetorical,Run: 6157b184-cc46-4c5d-bd5a-40d6d13ada8a; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+370,"I tasted a metallic, slightly sweet flavor right before lunch.",non-rhetorical,Run: 6157b184-cc46-4c5d-bd5a-40d6d13ada8a; Model: google/gemma-4-e4b; Prompted modifier: past-tense
+371,I noticed redness spreading across the inner elbow over a fifteen-minute period.,non-rhetorical,Run: 865609fa-20fa-4e18-8557-afc332bc541c; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+372,The needle insertion site stung sharply for about three seconds.,non-rhetorical,Run: 865609fa-20fa-4e18-8557-afc332bc541c; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+373,I coughed into a tissue every time the doctor opened the cabinet door.,non-rhetorical,Run: 865609fa-20fa-4e18-8557-afc332bc541c; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+374,The rash appeared in small clusters on the outer forearm twice since morning.,non-rhetorical,Run: 865609fa-20fa-4e18-8557-afc332bc541c; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+375,The pain in my knee increased by about three units after walking up one flight of stairs.,non-rhetorical,Run: 865609fa-20fa-4e18-8557-afc332bc541c; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+376,I felt a sudden vibration in my left ankle when I stood up quickly.,non-rhetorical,Run: 865609fa-20fa-4e18-8557-afc332bc541c; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+377,The nurse cleaned the wound with saline solution for approximately seven minutes.,non-rhetorical,Run: 865609fa-20fa-4e18-8557-afc332bc541c; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+378,A tingling sensation traveled up my big toe for a duration of ten minutes.,non-rhetorical,Run: 865609fa-20fa-4e18-8557-afc332bc541c; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+379,My mouth tasted metallic after drinking the rinse solution this afternoon.,non-rhetorical,Run: 865609fa-20fa-4e18-8557-afc332bc541c; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+380,I experienced mild nausea lasting for about twenty minutes after eating the sample.,non-rhetorical,Run: 865609fa-20fa-4e18-8557-afc332bc541c; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+381,The tightness in my chest started exactly at noon today.,non-rhetorical,Run: 05f220bb-618e-4314-ad89-2e356c5706ce; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+382,"When I leaned over the sink, I noticed my right knee felt unstable.",non-rhetorical,Run: 05f220bb-618e-4314-ad89-2e356c5706ce; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+383,The nurse confirmed I needed to press the button every two hours.,non-rhetorical,Run: 05f220bb-618e-4314-ad89-2e356c5706ce; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+384,My skin developed a small patch of redness near my elbow this morning.,non-rhetorical,Run: 05f220bb-618e-4314-ad89-2e356c5706ce; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+385,I recorded the pain level as a four out of ten at 3:00 PM.,non-rhetorical,Run: 05f220bb-618e-4314-ad89-2e356c5706ce; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+386,The technician pointed out that the bandage needed to be changed once daily.,non-rhetorical,Run: 05f220bb-618e-4314-ad89-2e356c5706ce; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+387,I heard the doctor say that I should rest my foot for the rest of the afternoon.,non-rhetorical,Run: 05f220bb-618e-4314-ad89-2e356c5706ce; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+388,The swelling around my ankle appeared slightly more noticeable right before I called.,non-rhetorical,Run: 05f220bb-618e-4314-ad89-2e356c5706ce; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+389,I remember the pharmacist explaining the dosage change while I was sitting down.,non-rhetorical,Run: 05f220bb-618e-4314-ad89-2e356c5706ce; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+390,A small spot of yellow fluid dripped from the bandage after I moved my hand.,non-rhetorical,Run: 05f220bb-618e-4314-ad89-2e356c5706ce; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+391,The nurse taped a small bandage over the scrape on my knee.,non-rhetorical,Run: 4bb87e5b-ac5c-4635-91c7-d0ead7fcd1ad; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+392,The scale showed my weight dropped two pounds since Tuesday morning.,non-rhetorical,Run: 4bb87e5b-ac5c-4635-91c7-d0ead7fcd1ad; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+393,The technician adjusted the IV pole so it was at eye level.,non-rhetorical,Run: 4bb87e5b-ac5c-4635-91c7-d0ead7fcd1ad; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+394,I noticed the drip rate slowed down after the nurse checked the tubing.,non-rhetorical,Run: 4bb87e5b-ac5c-4635-91c7-d0ead7fcd1ad; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+395,The nurse pointed to the chart and read out the time for my next dose.,non-rhetorical,Run: 4bb87e5b-ac5c-4635-91c7-d0ead7fcd1ad; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+396,A piece of gauze covered the small puncture wound on my finger.,non-rhetorical,Run: 4bb87e5b-ac5c-4635-91c7-d0ead7fcd1ad; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+397,The machine beeped three times when the blood sample was collected.,non-rhetorical,Run: 4bb87e5b-ac5c-4635-91c7-d0ead7fcd1ad; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+398,The orderly positioned the chair so I could see outside the window.,non-rhetorical,Run: 4bb87e5b-ac5c-4635-91c7-d0ead7fcd1ad; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+399,The doctor demonstrated how to use the new blood glucose meter.,non-rhetorical,Run: 4bb87e5b-ac5c-4635-91c7-d0ead7fcd1ad; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+400,I watched the curtain draw back to reveal the hallway beyond the bed.,non-rhetorical,Run: 4bb87e5b-ac5c-4635-91c7-d0ead7fcd1ad; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+401,The nurse taped the bandage around my forearm after the clean cut.,non-rhetorical,Run: 93c96b44-c0f3-4a5c-bfb1-ec45f92b7db8; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+402,My skin felt cool and damp where the IV drip was attached.,non-rhetorical,Run: 93c96b44-c0f3-4a5c-bfb1-ec45f92b7db8; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+403,The doctor shone the light in my ear canal for a full minute.,non-rhetorical,Run: 93c96b44-c0f3-4a5c-bfb1-ec45f92b7db8; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+404,I noticed the small scrape on my knee from sitting on the ground.,non-rhetorical,Run: 93c96b44-c0f3-4a5c-bfb1-ec45f92b7db8; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+405,The machine beeped every five minutes during the monitoring process.,non-rhetorical,Run: 93c96b44-c0f3-4a5c-bfb1-ec45f92b7db8; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+406,The technician adjusted the monitor strap across my chest.,non-rhetorical,Run: 93c96b44-c0f3-4a5c-bfb1-ec45f92b7db8; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+407,I observed the liquid draining from the needle site slowly.,non-rhetorical,Run: 93c96b44-c0f3-4a5c-bfb1-ec45f92b7db8; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+408,The chart noted that my blood pressure was stable at 120/80.,non-rhetorical,Run: 93c96b44-c0f3-4a5c-bfb1-ec45f92b7db8; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+409,The therapist gently moved my ankle to stretch the muscle.,non-rhetorical,Run: 93c96b44-c0f3-4a5c-bfb1-ec45f92b7db8; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+410,The nurse showed me how to properly use the suction cup device.,non-rhetorical,Run: 93c96b44-c0f3-4a5c-bfb1-ec45f92b7db8; Model: google/gemma-4-e4b; Prompted modifier: care-staff-opening
+411,The skin on my forearm feels warm right now.,non-rhetorical,Run: 4c393708-232a-4560-b1ea-c905bc629558; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+412,I notice a dull ache in my lower back.,non-rhetorical,Run: 4c393708-232a-4560-b1ea-c905bc629558; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+413,My right knee vibrates when I shift my weight.,non-rhetorical,Run: 4c393708-232a-4560-b1ea-c905bc629558; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+414,There is a tingling sensation across my toes.,non-rhetorical,Run: 4c393708-232a-4560-b1ea-c905bc629558; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+415,My stomach feels slightly tight as I sit here.,non-rhetorical,Run: 4c393708-232a-4560-b1ea-c905bc629558; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+416,I observe the redness spreading near the incision site.,non-rhetorical,Run: 4c393708-232a-4560-b1ea-c905bc629558; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+417,A persistent itch tickles the inside of my elbow.,non-rhetorical,Run: 4c393708-232a-4560-b1ea-c905bc629558; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+418,The throbbing sensation remains in my temples.,non-rhetorical,Run: 4c393708-232a-4560-b1ea-c905bc629558; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+419,My jaw muscles feel stiff when I open my mouth.,non-rhetorical,Run: 4c393708-232a-4560-b1ea-c905bc629558; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+420,A slight dampness coats the inside of my wrist.,non-rhetorical,Run: 4c393708-232a-4560-b1ea-c905bc629558; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+421,Tingling sensation persists in my fingertips right now.,non-rhetorical,Run: 56374bca-7754-4c48-8330-3982f59ec736; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+422,A dull ache burns continuously in my lower back.,non-rhetorical,Run: 56374bca-7754-4c48-8330-3982f59ec736; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+423,My left knee feels warm and swollen this minute.,non-rhetorical,Run: 56374bca-7754-4c48-8330-3982f59ec736; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+424,I notice a steady throbbing behind my right temple.,non-rhetorical,Run: 56374bca-7754-4c48-8330-3982f59ec736; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+425,The physical therapist is adjusting the brace over my wrist.,non-rhetorical,Run: 56374bca-7754-4c48-8330-3982f59ec736; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+426,"There is a persistent, slight itchiness across my arm.",non-rhetorical,Run: 56374bca-7754-4c48-8330-3982f59ec736; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+427,The slight dizziness remains whenever I shift position.,non-rhetorical,Run: 56374bca-7754-4c48-8330-3982f59ec736; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+428,I observe that the incision site is weeping a little liquid.,non-rhetorical,Run: 56374bca-7754-4c48-8330-3982f59ec736; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+429,"A sharp, constant pressure point is located under my ribs.",non-rhetorical,Run: 56374bca-7754-4c48-8330-3982f59ec736; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+430,"The monitor displays a steady, elevated heart rate reading now.",non-rhetorical,Run: 56374bca-7754-4c48-8330-3982f59ec736; Model: google/gemma-4-e4b; Prompted modifier: present-tense
+431,My throat tightened when I swallowed the water.,non-rhetorical,Run: 6c0c5d52-37d4-49a3-a574-375430397bcb; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+432,I noticed the rash appeared on my inner forearm after I leaned over the counter.,non-rhetorical,Run: 6c0c5d52-37d4-49a3-a574-375430397bcb; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+433,"When I stood up quickly, my vision blurred for a few seconds.",non-rhetorical,Run: 6c0c5d52-37d4-49a3-a574-375430397bcb; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+434,The nurse taped a fresh bandage around my finger today.,non-rhetorical,Run: 6c0c5d52-37d4-49a3-a574-375430397bcb; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+435,My right knee felt a dull ache when I turned my head to the left.,non-rhetorical,Run: 6c0c5d52-37d4-49a3-a574-375430397bcb; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+436,"I coughed once, and the back of my throat scratched.",non-rhetorical,Run: 6c0c5d52-37d4-49a3-a574-375430397bcb; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+437,The pain in my ankle increased after I walked across the tile floor.,non-rhetorical,Run: 6c0c5d52-37d4-49a3-a574-375430397bcb; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+438,My jaw ached when I bit into the apple.,non-rhetorical,Run: 6c0c5d52-37d4-49a3-a574-375430397bcb; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+439,"The doctor checked the stitches, and they looked dry.",non-rhetorical,Run: 6c0c5d52-37d4-49a3-a574-375430397bcb; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+440,My eyelid tingled when I adjusted my glasses.,non-rhetorical,Run: 6c0c5d52-37d4-49a3-a574-375430397bcb; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+441,My lower back ache increased steadily for the next two hours.,non-rhetorical,Run: 7cc702a3-a480-4b3e-b60f-5ed5ac8e0b69; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+442,The itching started in my right forearm about fifteen minutes ago.,non-rhetorical,Run: 7cc702a3-a480-4b3e-b60f-5ed5ac8e0b69; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+443,The nurse checked my IV drip twice within the last thirty minutes.,non-rhetorical,Run: 7cc702a3-a480-4b3e-b60f-5ed5ac8e0b69; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+444,My heart rate registered 95 beats per minute for a continuous five minutes.,non-rhetorical,Run: 7cc702a3-a480-4b3e-b60f-5ed5ac8e0b69; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+445,I felt tingling in my toes for a stretch of ten minutes this morning.,non-rhetorical,Run: 7cc702a3-a480-4b3e-b60f-5ed5ac8e0b69; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+446,"The physical therapist instructed me to bend my knee three times, every minute.",non-rhetorical,Run: 7cc702a3-a480-4b3e-b60f-5ed5ac8e0b69; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+447,The redness on the cut spread outward over the area for roughly twenty minutes.,non-rhetorical,Run: 7cc702a3-a480-4b3e-b60f-5ed5ac8e0b69; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+448,My breathing sounded labored for periods of three to four minutes while lying flat.,non-rhetorical,Run: 7cc702a3-a480-4b3e-b60f-5ed5ac8e0b69; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+449,The dull ache settled deep in my knee after walking for one mile.,non-rhetorical,Run: 7cc702a3-a480-4b3e-b60f-5ed5ac8e0b69; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+450,The receptionist printed my form and handed it to me every time I asked.,non-rhetorical,Run: 7cc702a3-a480-4b3e-b60f-5ed5ac8e0b69; Model: google/gemma-4-e4b; Prompted modifier: time-duration
+451,"When I stood up quickly, the room spun for a few moments.",non-rhetorical,Run: 05be01e0-bf6d-40b3-a3d2-3d3169d65c61; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+452,The slight swelling appeared on my knee after I stood for an hour.,non-rhetorical,Run: 05be01e0-bf6d-40b3-a3d2-3d3169d65c61; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+453,Swallowing water caused a noticeable scratch sensation in my throat.,non-rhetorical,Run: 05be01e0-bf6d-40b3-a3d2-3d3169d65c61; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+454,My vision shifted downward when I turned my head sharply to the left.,non-rhetorical,Run: 05be01e0-bf6d-40b3-a3d2-3d3169d65c61; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+455,"After I coughed hard, a sharp ache registered in my lower back.",non-rhetorical,Run: 05be01e0-bf6d-40b3-a3d2-3d3169d65c61; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+456,I noticed the rash increased in size after I stood on the carpet.,non-rhetorical,Run: 05be01e0-bf6d-40b3-a3d2-3d3169d65c61; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+457,"When I turned my head to look at the window, my ear popped slightly.",non-rhetorical,Run: 05be01e0-bf6d-40b3-a3d2-3d3169d65c61; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+458,The discomfort returned in my elbow when I stood and leaned against the wall.,non-rhetorical,Run: 05be01e0-bf6d-40b3-a3d2-3d3169d65c61; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+459,Swallowing the pill made my jaw muscles feel stiff and tired.,non-rhetorical,Run: 05be01e0-bf6d-40b3-a3d2-3d3169d65c61; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+460,My chest tightened slightly after I coughed multiple times in a row.,non-rhetorical,Run: 05be01e0-bf6d-40b3-a3d2-3d3169d65c61; Model: google/gemma-4-e4b; Prompted modifier: physical-trigger
+461,My ankle swelled slightly when I walked across the hardwood floor.,non-rhetorical,Run: e9bf600b-0c29-4ea5-98bd-7981324343b2; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+462,The sharp ache in my knee decreased by half after I sat still for twenty minutes.,non-rhetorical,Run: e9bf600b-0c29-4ea5-98bd-7981324343b2; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+463,I noted that the dressing covering the abrasion was damp near the edges.,non-rhetorical,Run: e9bf600b-0c29-4ea5-98bd-7981324343b2; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+464,My forearm skin appeared pink and warm this morning.,non-rhetorical,Run: e9bf600b-0c29-4ea5-98bd-7981324343b2; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+465,The tightness around my hip flared up when I turned over in bed.,non-rhetorical,Run: e9bf600b-0c29-4ea5-98bd-7981324343b2; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+466,I observed that the redness around the incision expanded over the last hour.,non-rhetorical,Run: e9bf600b-0c29-4ea5-98bd-7981324343b2; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+467,The physical therapist instructed me to bend my arm until I felt a slight pull.,non-rhetorical,Run: e9bf600b-0c29-4ea5-98bd-7981324343b2; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+468,I counted three drops of yellowish fluid on the gauze pad.,non-rhetorical,Run: e9bf600b-0c29-4ea5-98bd-7981324343b2; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+469,My lower back muscles felt very stiff after sleeping for several days in one position.,non-rhetorical,Run: e9bf600b-0c29-4ea5-98bd-7981324343b2; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+470,The caregiver placed the fresh wrap around my wrist in a crisscross pattern.,non-rhetorical,Run: e9bf600b-0c29-4ea5-98bd-7981324343b2; Model: google/gemma-4-e4b; Prompted modifier: recovery-at-home
+471,My lower back stiffened when I bent over to tie my shoe.,non-rhetorical,Run: 76fb5481-b819-475f-9ac3-61ab274a5ee1; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+472,My right knee felt a sharp twinge when I walked down the ramp.,non-rhetorical,Run: 76fb5481-b819-475f-9ac3-61ab274a5ee1; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+473,"My throat was dry this morning, and I had to drink water immediately.",non-rhetorical,Run: 76fb5481-b819-475f-9ac3-61ab274a5ee1; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+474,My left elbow swelled slightly after I washed the dishes.,non-rhetorical,Run: 76fb5481-b819-475f-9ac3-61ab274a5ee1; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+475,My palms felt damp when the nurse checked my blood pressure.,non-rhetorical,Run: 76fb5481-b819-475f-9ac3-61ab274a5ee1; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+476,My stomach cramped for about fifteen minutes before breakfast.,non-rhetorical,Run: 76fb5481-b819-475f-9ac3-61ab274a5ee1; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+477,My ankle burned with heat when I stood outside in the sun.,non-rhetorical,Run: 76fb5481-b819-475f-9ac3-61ab274a5ee1; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+478,My temples throbbed steadily until I took the prescribed medication.,non-rhetorical,Run: 76fb5481-b819-475f-9ac3-61ab274a5ee1; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+479,My fingertips tingled for a moment while I waited for the bus.,non-rhetorical,Run: 76fb5481-b819-475f-9ac3-61ab274a5ee1; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+480,My jaw locked up briefly when I tried to talk to the attendant.,non-rhetorical,Run: 76fb5481-b819-475f-9ac3-61ab274a5ee1; Model: google/gemma-4-e4b; Prompted modifier: body-part-opening
+481,My abdomen felt tight right above my belly button.,non-rhetorical,Run: a4e2afa6-05d3-410c-b377-b958e82ce628; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+482,The burning feeling started after the second cup of coffee.,non-rhetorical,Run: a4e2afa6-05d3-410c-b377-b958e82ce628; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+483,The representative confirmed that I needed to reschedule the follow-up call.,non-rhetorical,Run: a4e2afa6-05d3-410c-b377-b958e82ce628; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+484,My knee swelled and was noticeably warmer than my right ankle.,non-rhetorical,Run: a4e2afa6-05d3-410c-b377-b958e82ce628; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+485,I noticed a persistent tingling sensation in my toes this morning.,non-rhetorical,Run: a4e2afa6-05d3-410c-b377-b958e82ce628; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+486,The itching worsened slightly about fifteen minutes after I washed the sheets.,non-rhetorical,Run: a4e2afa6-05d3-410c-b377-b958e82ce628; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+487,The nurse read back the dosage instructions for the liquid medication.,non-rhetorical,Run: a4e2afa6-05d3-410c-b377-b958e82ce628; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+488,"When I stood up quickly, my vision blurred for three seconds.",non-rhetorical,Run: a4e2afa6-05d3-410c-b377-b958e82ce628; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+489,A dull ache remained in my lower back when I sat down.,non-rhetorical,Run: a4e2afa6-05d3-410c-b377-b958e82ce628; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+490,My pulse rate registered 78 beats per minute during the check-in.,non-rhetorical,Run: a4e2afa6-05d3-410c-b377-b958e82ce628; Model: google/gemma-4-e4b; Prompted modifier: phone-callback
+491,The triage worker placed the blood pressure cuff on my arm.,non-rhetorical,Run: c65baee3-4ef1-4e6d-ad11-a8b17675c636; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+492,A sharp pain shot through my lower back when I shifted.,non-rhetorical,Run: c65baee3-4ef1-4e6d-ad11-a8b17675c636; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+493,The waiting area floor felt cold against my socks.,non-rhetorical,Run: c65baee3-4ef1-4e6d-ad11-a8b17675c636; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+494,I noticed a small amount of red liquid on the examination sheet.,non-rhetorical,Run: c65baee3-4ef1-4e6d-ad11-a8b17675c636; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+495,The intake nurse asked me to wait for five minutes in the chair.,non-rhetorical,Run: c65baee3-4ef1-4e6d-ad11-a8b17675c636; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+496,My skin felt warm and clammy on my forehead.,non-rhetorical,Run: c65baee3-4ef1-4e6d-ad11-a8b17675c636; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+497,I remembered the worker wrote down my name on the clipboard.,non-rhetorical,Run: c65baee3-4ef1-4e6d-ad11-a8b17675c636; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+498,The receptionist told me to wait past the main double doors.,non-rhetorical,Run: c65baee3-4ef1-4e6d-ad11-a8b17675c636; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+499,I watched the digital clock display 2:15 PM.,non-rhetorical,Run: c65baee3-4ef1-4e6d-ad11-a8b17675c636; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
+500,A staff member pointed to the signs detailing which way to walk.,non-rhetorical,Run: c65baee3-4ef1-4e6d-ad11-a8b17675c636; Model: google/gemma-4-e4b; Prompted modifier: triage-desk
