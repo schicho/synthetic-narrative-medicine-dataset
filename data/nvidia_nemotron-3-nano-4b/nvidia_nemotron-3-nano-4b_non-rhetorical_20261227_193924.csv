@@ -1,0 +1,411 @@
+ID,Phrase,Category,Notes
+1,My left wrist swells slightly after I lift the box.,non-rhetorical,Run: 5a170c17-c078-40b0-8e45-bbc4e551ec48; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+2,The dizziness lasts about thirty seconds when I stand up.,non-rhetorical,Run: 5a170c17-c078-40b0-8e45-bbc4e551ec48; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+3,My temperature reads 38.4 degrees before I go to bed.,non-rhetorical,Run: 5a170c17-c078-40b0-8e45-bbc4e551ec48; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+4,My fingers feel numb while I hold the cup.,non-rhetorical,Run: 5a170c17-c078-40b0-8e45-bbc4e551ec48; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+5,The pharmacist places the tablet in my palm and says I should take it with food.,non-rhetorical,Run: 5a170c17-c078-40b0-8e45-bbc4e551ec48; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+6,I notice a burning feeling in my chest while the alarm sounds.,non-rhetorical,Run: 5a170c17-c078-40b0-8e45-bbc4e551ec48; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+7,The nurse presses the stethoscope against my neck and listens for a while.,non-rhetorical,Run: 5a170c17-c078-40b0-8e45-bbc4e551ec48; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+8,My stomach tightens when I swallow the pill.,non-rhetorical,Run: 5a170c17-c078-40b0-8e45-bbc4e551ec48; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+9,A cold spreads down my arm after the rain stops.,non-rhetorical,Run: 5a170c17-c078-40b0-8e45-bbc4e551ec48; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+10,I feel a sharp pinch at my fingertip when the needle draws blood.,non-rhetorical,Run: 5a170c17-c078-40b0-8e45-bbc4e551ec48; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+11,My left wrist swelled slightly after I lifted the box,non-rhetorical,Run: 3548a9d0-f346-4476-b791-8e7bfd395d02; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+12,The dizziness lasted about thirty seconds when I stood up,non-rhetorical,Run: 3548a9d0-f346-4476-b791-8e7bfd395d02; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+13,The pharmacist explained that I should take the tablet with food,non-rhetorical,Run: 3548a9d0-f346-4476-b791-8e7bfd395d02; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+14,My temperature read 38.4 degrees before I went to bed,non-rhetorical,Run: 3548a9d0-f346-4476-b791-8e7bfd395d02; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+15,My finger tingled for a few minutes after the test,non-rhetorical,Run: 3548a9d0-f346-4476-b791-8e7bfd395d02; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+16,The nurse applied the bandage slowly to my right knee,non-rhetorical,Run: 3548a9d0-f346-4476-b791-8e7bfd395d02; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+17,The cough became louder after I ate the soup,non-rhetorical,Run: 3548a9d0-f346-4476-b791-8e7bfd395d02; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+18,The stethoscope clicked sharply when I inhaled deeply,non-rhetorical,Run: 3548a9d0-f346-4476-b791-8e7bfd395d02; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+19,My headache started after the sunrise and lasted ten minutes,non-rhetorical,Run: 3548a9d0-f346-4476-b791-8e7bfd395d02; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+20,The doctor wrote take one tablet on my chart,non-rhetorical,Run: 3548a9d0-f346-4476-b791-8e7bfd395d02; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+21,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: c01493e1-3b5b-4d7a-8534-fbaaad70a53c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+22,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: c01493e1-3b5b-4d7a-8534-fbaaad70a53c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+23,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: c01493e1-3b5b-4d7a-8534-fbaaad70a53c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+24,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: c01493e1-3b5b-4d7a-8534-fbaaad70a53c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+25,My finger tingled for a few minutes after the test.,non-rhetorical,Run: c01493e1-3b5b-4d7a-8534-fbaaad70a53c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+26,The nurse pressed my back and I felt relief immediately.,non-rhetorical,Run: c01493e1-3b5b-4d7a-8534-fbaaad70a53c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+27,My throat tightened during the coughing fit.,non-rhetorical,Run: c01493e1-3b5b-4d7a-8534-fbaaad70a53c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+28,The monitor showed my pulse at seventy two beats per minute.,non-rhetorical,Run: c01493e1-3b5b-4d7a-8534-fbaaad70a53c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+29,I brushed my teeth after the meal and felt no burn.,non-rhetorical,Run: c01493e1-3b5b-4d7a-8534-fbaaad70a53c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+30,The IV line was removed and my arm did not ache.,non-rhetorical,Run: c01493e1-3b5b-4d7a-8534-fbaaad70a53c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+31,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: b31b32a5-a5ad-4a93-a1e4-e5566d3cd654; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+32,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: b31b32a5-a5ad-4a93-a1e4-e5566d3cd654; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+33,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: b31b32a5-a5ad-4a93-a1e4-e5566d3cd654; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+34,My temperature was 38.4 degrees before bed.,non-rhetorical,Run: b31b32a5-a5ad-4a93-a1e4-e5566d3cd654; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+35,The medication made my throat feel tight at hour three.,non-rhetorical,Run: b31b32a5-a5ad-4a93-a1e4-e5566d3cd654; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+36,I noticed a small red spot on my arm after the injection.,non-rhetorical,Run: b31b32a5-a5ad-4a93-a1e4-e5566d3cd654; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+37,The nurse brushed my hair while I sat in the waiting room.,non-rhetorical,Run: b31b32a5-a5ad-4a93-a1e4-e5566d3cd654; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+38,The clock shows time three minutes after I felt the pressure.,non-rhetorical,Run: b31b32a5-a5ad-4a93-a1e4-e5566d3cd654; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+39,My eyes felt heavy when I tried to read the chart.,non-rhetorical,Run: b31b32a5-a5ad-4a93-a1e4-e5566d3cd654; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+40,The bandage feels cold when I press my finger against it.,non-rhetorical,Run: b31b32a5-a5ad-4a93-a1e4-e5566d3cd654; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+41,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 03dac60b-b6d1-409e-8f8b-4e2e6d484e0a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+42,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: 03dac60b-b6d1-409e-8f8b-4e2e6d484e0a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+43,The pharmacist said I should take the tablet with food.,non-rhetorical,Run: 03dac60b-b6d1-409e-8f8b-4e2e6d484e0a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+44,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 03dac60b-b6d1-409e-8f8b-4e2e6d484e0a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+45,My right shoulder felt tight after the massage.,non-rhetorical,Run: 03dac60b-b6d1-409e-8f8b-4e2e6d484e0a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+46,I coughed once when the medication hit my throat.,non-rhetorical,Run: 03dac60b-b6d1-409e-8f8b-4e2e6d484e0a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+47,The nurse pressed the stethoscope to my chest for ten seconds.,non-rhetorical,Run: 03dac60b-b6d1-409e-8f8b-4e2e6d484e0a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+48,The headache started after the third dose.,non-rhetorical,Run: 03dac60b-b6d1-409e-8f8b-4e2e6d484e0a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+49,My foot felt numb while I was lying on the left side.,non-rhetorical,Run: 03dac60b-b6d1-409e-8f8b-4e2e6d484e0a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+50,The monitor beeped steadily for five minutes.,non-rhetorical,Run: 03dac60b-b6d1-409e-8f8b-4e2e6d484e0a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+51,My lower back hurt when I bent to tie my shoes.,non-rhetorical,Run: f880214a-c8cc-4478-8e6e-80784a0ae186; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+52,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: f880214a-c8cc-4478-8e6e-80784a0ae186; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+53,My stomach cramps intensify after eating the soup.,non-rhetorical,Run: f880214a-c8cc-4478-8e6e-80784a0ae186; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+54,My ankle feels numb after I walked for an hour.,non-rhetorical,Run: f880214a-c8cc-4478-8e6e-80784a0ae186; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+55,My forehead feels hot when I have fever.,non-rhetorical,Run: f880214a-c8cc-4478-8e6e-80784a0ae186; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+56,My pulse quickens before the injection.,non-rhetorical,Run: f880214a-c8cc-4478-8e6e-80784a0ae186; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+57,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: f880214a-c8cc-4478-8e6e-80784a0ae186; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+58,My knee tingles when I sit for a long time.,non-rhetorical,Run: f880214a-c8cc-4478-8e6e-80784a0ae186; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+59,My ear aches after the cold shower.,non-rhetorical,Run: f880214a-c8cc-4478-8e6e-80784a0ae186; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+60,My chest feels pressure after standing too long.,non-rhetorical,Run: f880214a-c8cc-4478-8e6e-80784a0ae186; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+61,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 422a744f-c7f8-4a38-a756-d4f3c67423fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+62,The dizziness started when I stood up.,non-rhetorical,Run: 422a744f-c7f8-4a38-a756-d4f3c67423fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+63,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 422a744f-c7f8-4a38-a756-d4f3c67423fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+64,The pharmacist wrote the dosage on my chart.,non-rhetorical,Run: 422a744f-c7f8-4a38-a756-d4f3c67423fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+65,My chest felt tight when I inhaled deeply.,non-rhetorical,Run: 422a744f-c7f8-4a38-a756-d4f3c67423fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+66,The pain moved from my right shoulder to my neck.,non-rhetorical,Run: 422a744f-c7f8-4a38-a756-d4f3c67423fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+67,My headache increased after the meal.,non-rhetorical,Run: 422a744f-c7f8-4a38-a756-d4f3c67423fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+68,The medication felt warm in my throat after three doses.,non-rhetorical,Run: 422a744f-c7f8-4a38-a756-d4f3c67423fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+69,The pressure in my stomach lessened after the walk.,non-rhetorical,Run: 422a744f-c7f8-4a38-a756-d4f3c67423fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+70,The lightness in my hands returned after I rested.,non-rhetorical,Run: 422a744f-c7f8-4a38-a756-d4f3c67423fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+71,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: d6c5e834-1f4f-4e22-ac1e-fcdf01d0e6af; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+72,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: d6c5e834-1f4f-4e22-ac1e-fcdf01d0e6af; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+73,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: d6c5e834-1f4f-4e22-ac1e-fcdf01d0e6af; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+74,My temperature was 38.4 degrees before bed.,non-rhetorical,Run: d6c5e834-1f4f-4e22-ac1e-fcdf01d0e6af; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+75,A dull ache appears near my shoulder after the injection.,non-rhetorical,Run: d6c5e834-1f4f-4e22-ac1e-fcdf01d0e6af; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+76,The pain in my lower back increases after sitting for twenty minutes.,non-rhetorical,Run: d6c5e834-1f4f-4e22-ac1e-fcdf01d0e6af; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+77,My right knee tingles when I walk.,non-rhetorical,Run: d6c5e834-1f4f-4e22-ac1e-fcdf01d0e6af; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+78,The bandage is tight after being applied for ten minutes.,non-rhetorical,Run: d6c5e834-1f4f-4e22-ac1e-fcdf01d0e6af; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+79,My heart beats fast when I hear loud noise.,non-rhetorical,Run: d6c5e834-1f4f-4e22-ac1e-fcdf01d0e6af; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+80,The nurse held my hand for five minutes while I waited.,non-rhetorical,Run: d6c5e834-1f4f-4e22-ac1e-fcdf01d0e6af; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+81,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 4a8de50d-999a-49cb-a7cf-41efd98a5b01; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+82,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 4a8de50d-999a-49cb-a7cf-41efd98a5b01; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+83,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 4a8de50d-999a-49cb-a7cf-41efd98a5b01; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+84,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 4a8de50d-999a-49cb-a7cf-41efd98a5b01; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+85,The nurse wiped my forehead with a cool cloth during the exam.,non-rhetorical,Run: 4a8de50d-999a-49cb-a7cf-41efd98a5b01; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+86,A sharp pain began at my right shoulder when the cough became heavy.,non-rhetorical,Run: 4a8de50d-999a-49cb-a7cf-41efd98a5b01; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+87,The bandage on my ankle felt tighter after I sat for twenty minutes.,non-rhetorical,Run: 4a8de50d-999a-49cb-a7cf-41efd98a5b01; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+88,My chest felt warm when I inhaled deeply during the breathing exercise.,non-rhetorical,Run: 4a8de50d-999a-49cb-a7cf-41efd98a5b01; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+89,The doctor wrote down my blood pressure reading of 122 over 80.,non-rhetorical,Run: 4a8de50d-999a-49cb-a7cf-41efd98a5b01; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+90,The nurse asked me to chew gum to keep my mouth moist.,non-rhetorical,Run: 4a8de50d-999a-49cb-a7cf-41efd98a5b01; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+91,"After climbing the stairs, my breathing felt uneven.",non-rhetorical,Run: 3faee77b-57a4-4b05-a978-25ad0e319436; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+92,"When the nurse checked my pulse, it counted 78 beats per minute.",non-rhetorical,Run: 3faee77b-57a4-4b05-a978-25ad0e319436; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+93,"After taking the medicine, my stomach settled within ten minutes.",non-rhetorical,Run: 3faee77b-57a4-4b05-a978-25ad0e319436; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+94,"Before bedtime, my temperature read 38.4 degrees.",non-rhetorical,Run: 3faee77b-57a4-4b05-a978-25ad0e319436; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+95,"While waiting for the appointment, my arm felt warm.",non-rhetorical,Run: 3faee77b-57a4-4b05-a978-25ad0e319436; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+96,"After the blood draw, my hand itched.",non-rhetorical,Run: 3faee77b-57a4-4b05-a978-25ad0e319436; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+97,"When the doctor lowered my arm, it tingled.",non-rhetorical,Run: 3faee77b-57a4-4b05-a978-25ad0e319436; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+98,"During the IV drip started, the line was cold.",non-rhetorical,Run: 3faee77b-57a4-4b05-a978-25ad0e319436; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+99,"After the clinic closed, I noticed my head ached.",non-rhetorical,Run: 3faee77b-57a4-4b05-a978-25ad0e319436; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+100,"When the nurse gave me water, my mouth felt dry.",non-rhetorical,Run: 3faee77b-57a4-4b05-a978-25ad0e319436; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+101,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: e13dece7-dfd7-4c35-8081-57fcd57ca559; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+102,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: e13dece7-dfd7-4c35-8081-57fcd57ca559; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+103,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: e13dece7-dfd7-4c35-8081-57fcd57ca559; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+104,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: e13dece7-dfd7-4c35-8081-57fcd57ca559; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+105,The nurse asked when the tingling began.,non-rhetorical,Run: e13dece7-dfd7-4c35-8081-57fcd57ca559; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+106,My right shoulder tingled after the injection.,non-rhetorical,Run: e13dece7-dfd7-4c35-8081-57fcd57ca559; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+107,The blood pressure monitor beeped when my arm was at rest.,non-rhetorical,Run: e13dece7-dfd7-4c35-8081-57fcd57ca559; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+108,I felt a sharp pain near my knee after walking.,non-rhetorical,Run: e13dece7-dfd7-4c35-8081-57fcd57ca559; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+109,The doctor wrote down my heart rate at 78 beats per minute.,non-rhetorical,Run: e13dece7-dfd7-4c35-8081-57fcd57ca559; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+110,I asked if the medicine would cause nausea.,non-rhetorical,Run: e13dece7-dfd7-4c35-8081-57fcd57ca559; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+111,My left wrist swells slightly while I lift the box.,non-rhetorical,Run: 0e9fa327-5d62-4d0b-ac01-7611254fff4d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+112,The dizziness lasts about thirty seconds while I stand up.,non-rhetorical,Run: 0e9fa327-5d62-4d0b-ac01-7611254fff4d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+113,My fingers feel numb while I hold the cup.,non-rhetorical,Run: 0e9fa327-5d62-4d0b-ac01-7611254fff4d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+114,My temperature reads 38.4 degrees while I sit at the bedside.,non-rhetorical,Run: 0e9fa327-5d62-4d0b-ac01-7611254fff4d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+115,The pharmacist asks me to swallow the tablet with food.,non-rhetorical,Run: 0e9fa327-5d62-4d0b-ac01-7611254fff4d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+116,My chest feels tight while I sit still.,non-rhetorical,Run: 0e9fa327-5d62-4d0b-ac01-7611254fff4d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+117,The nurse applies pressure to my abdomen for five minutes.,non-rhetorical,Run: 0e9fa327-5d62-4d0b-ac01-7611254fff4d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+118,My throat feels dry while I talk.,non-rhetorical,Run: 0e9fa327-5d62-4d0b-ac01-7611254fff4d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+119,I cough once when I take a deep breath.,non-rhetorical,Run: 0e9fa327-5d62-4d0b-ac01-7611254fff4d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+120,My heart beats steadily while I walk.,non-rhetorical,Run: 0e9fa327-5d62-4d0b-ac01-7611254fff4d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+121,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 21972c31-b00b-4d9a-a1e2-abe4caab056b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+122,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: 21972c31-b00b-4d9a-a1e2-abe4caab056b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+123,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 21972c31-b00b-4d9a-a1e2-abe4caab056b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+124,The nurse asked when the tingling began.,non-rhetorical,Run: 21972c31-b00b-4d9a-a1e2-abe4caab056b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+125,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 21972c31-b00b-4d9a-a1e2-abe4caab056b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+126,A pressure builds in my chest when I sit too long.,non-rhetorical,Run: 21972c31-b00b-4d9a-a1e2-abe4caab056b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+127,The dizziness returns after three minutes of sitting.,non-rhetorical,Run: 21972c31-b00b-4d9a-a1e2-abe4caab056b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+128,The pharmacist checked my blood pressure and wrote it down.,non-rhetorical,Run: 21972c31-b00b-4d9a-a1e2-abe4caab056b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+129,The swelling disappears after I rest the wrist for five minutes.,non-rhetorical,Run: 21972c31-b00b-4d9a-a1e2-abe4caab056b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+130,I asked if the tablet works while I eat.,non-rhetorical,Run: 21972c31-b00b-4d9a-a1e2-abe4caab056b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+131,My left wrist swelled after lifting the box.,non-rhetorical,Run: 77799128-b499-4026-b40f-cf01274f466d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+132,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: 77799128-b499-4026-b40f-cf01274f466d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+133,The pharmacist told me to take the tablet with food.,non-rhetorical,Run: 77799128-b499-4026-b40f-cf01274f466d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+134,My temperature was 38.4 degrees before I went to bed.,non-rhetorical,Run: 77799128-b499-4026-b40f-cf01274f466d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+135,My left thumb was swollen after the fall.,non-rhetorical,Run: 77799128-b499-4026-b40f-cf01274f466d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+136,I felt a tightness behind my left eye after the medication started.,non-rhetorical,Run: 77799128-b499-4026-b40f-cf01274f466d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+137,The pain increased when I bent my knee at noon.,non-rhetorical,Run: 77799128-b499-4026-b40f-cf01274f466d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+138,The nurse gave me a warm compress for ten minutes.,non-rhetorical,Run: 77799128-b499-4026-b40f-cf01274f466d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+139,My pulse counted nine times per minute for five minutes.,non-rhetorical,Run: 77799128-b499-4026-b40f-cf01274f466d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+140,I noticed the swelling faded after the ice was applied.,non-rhetorical,Run: 77799128-b499-4026-b40f-cf01274f466d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+141,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 64a44779-04e1-4446-80b4-abcd77ee23c2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+142,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 64a44779-04e1-4446-80b4-abcd77ee23c2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+143,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 64a44779-04e1-4446-80b4-abcd77ee23c2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+144,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 64a44779-04e1-4446-80b4-abcd77ee23c2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+145,My chest tightened when I inhaled sharply.,non-rhetorical,Run: 64a44779-04e1-4446-80b4-abcd77ee23c2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+146,My right hand felt cold for five minutes after the shower.,non-rhetorical,Run: 64a44779-04e1-4446-80b4-abcd77ee23c2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+147,My pulse counted 98 beats per minute at the wrist.,non-rhetorical,Run: 64a44779-04e1-4446-80b4-abcd77ee23c2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+148,My throat ached for about ten minutes after the cold.,non-rhetorical,Run: 64a44779-04e1-4446-80b4-abcd77ee23c2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+149,My stomach gurgled continuously while I ate.,non-rhetorical,Run: 64a44779-04e1-4446-80b4-abcd77ee23c2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+150,The nurse noted my blood pressure was 122 over 80 at the exam.,non-rhetorical,Run: 64a44779-04e1-4446-80b4-abcd77ee23c2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+151,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 0102dfa2-c6b7-4bfe-b5d8-8275ba903b84; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+152,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 0102dfa2-c6b7-4bfe-b5d8-8275ba903b84; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+153,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 0102dfa2-c6b7-4bfe-b5d8-8275ba903b84; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+154,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 0102dfa2-c6b7-4bfe-b5d8-8275ba903b84; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+155,My fingers feel numb while I hold the cup.,non-rhetorical,Run: 0102dfa2-c6b7-4bfe-b5d8-8275ba903b84; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+156,A sharp pain in my chest began when I ate the soup.,non-rhetorical,Run: 0102dfa2-c6b7-4bfe-b5d8-8275ba903b84; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+157,The bandage on my ankle tightened at three o'clock.,non-rhetorical,Run: 0102dfa2-c6b7-4bfe-b5d8-8275ba903b84; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+158,My pulse slowed to sixty beats per minute after the walk.,non-rhetorical,Run: 0102dfa2-c6b7-4bfe-b5d8-8275ba903b84; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+159,The nurse placed a cool cloth on my forehead.,non-rhetorical,Run: 0102dfa2-c6b7-4bfe-b5d8-8275ba903b84; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+160,A mild warmth spread across my back while I rested.,non-rhetorical,Run: 0102dfa2-c6b7-4bfe-b5d8-8275ba903b84; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+161,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: d060a7f2-5316-4ce6-bfb2-f049f3281254; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+162,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: d060a7f2-5316-4ce6-bfb2-f049f3281254; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+163,The pain in my lower back increased when I bent forward.,non-rhetorical,Run: d060a7f2-5316-4ce6-bfb2-f049f3281254; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+164,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: d060a7f2-5316-4ce6-bfb2-f049f3281254; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+165,The nausea eased after I drank some water.,non-rhetorical,Run: d060a7f2-5316-4ce6-bfb2-f049f3281254; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+166,My right shoulder felt tight after I slept on it for three hours.,non-rhetorical,Run: d060a7f2-5316-4ce6-bfb2-f049f3281254; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+167,The pressure in my stomach lessened after I ate a small snack.,non-rhetorical,Run: d060a7f2-5316-4ce6-bfb2-f049f3281254; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+168,The headache started when I skipped breakfast.,non-rhetorical,Run: d060a7f2-5316-4ce6-bfb2-f049f3281254; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+169,My pulse slowed from 95 beats per minute to 80 beats per minute during the walk.,non-rhetorical,Run: d060a7f2-5316-4ce6-bfb2-f049f3281254; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+170,The burning sensation in my hand faded as the medication took effect.,non-rhetorical,Run: d060a7f2-5316-4ce6-bfb2-f049f3281254; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+171,My lower back hurt when I bent to tie my shoes.,non-rhetorical,Run: 06411629-4652-49f4-9474-aff48dae154f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+172,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 06411629-4652-49f4-9474-aff48dae154f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+173,My throat felt tight when I swallowed the medicine.,non-rhetorical,Run: 06411629-4652-49f4-9474-aff48dae154f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+174,My chest pain started after I ran for five minutes.,non-rhetorical,Run: 06411629-4652-49f4-9474-aff48dae154f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+175,My head throbbed when I turned left sharply.,non-rhetorical,Run: 06411629-4652-49f4-9474-aff48dae154f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+176,My stomach cramp occurred after eating the stew.,non-rhetorical,Run: 06411629-4652-49f4-9474-aff48dae154f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+177,My neck ache intensified when I slept on my right side.,non-rhetorical,Run: 06411629-4652-49f4-9474-aff48dae154f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+178,My eye watered when the light came on suddenly.,non-rhetorical,Run: 06411629-4652-49f4-9474-aff48dae154f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+179,My foot swelled after the long walk.,non-rhetorical,Run: 06411629-4652-49f4-9474-aff48dae154f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+180,My hand tingled while I held the cold cup.,non-rhetorical,Run: 06411629-4652-49f4-9474-aff48dae154f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+181,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 8de23151-e5d6-483c-a702-1d961a96fabf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+182,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: 8de23151-e5d6-483c-a702-1d961a96fabf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+183,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 8de23151-e5d6-483c-a702-1d961a96fabf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+184,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 8de23151-e5d6-483c-a702-1d961a96fabf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+185,My chest felt heavy after I walked upstairs.,non-rhetorical,Run: 8de23151-e5d6-483c-a702-1d961a96fabf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+186,I felt a pinch in my lower abdomen while the nurse applied the bandage.,non-rhetorical,Run: 8de23151-e5d6-483c-a702-1d961a96fabf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+187,The pain started at my shoulder when I turned to look at the ceiling.,non-rhetorical,Run: 8de23151-e5d6-483c-a702-1d961a96fabf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+188,My pulse slowed to 70 beats per minute after the medication was given.,non-rhetorical,Run: 8de23151-e5d6-483c-a702-1d961a96fabf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+189,I coughed once when the nurse gave me the shot.,non-rhetorical,Run: 8de23151-e5d6-483c-a702-1d961a96fabf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+190,The swelling decreased a little when I rested my arm on the pillow.,non-rhetorical,Run: 8de23151-e5d6-483c-a702-1d961a96fabf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+191,"After climbing the stairs, my breathing felt uneven.",non-rhetorical,Run: c3092ee5-2bcb-4c46-8bf1-780a54851571; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+192,"Before eating lunch, my stomach felt tight.",non-rhetorical,Run: c3092ee5-2bcb-4c46-8bf1-780a54851571; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+193,"At 7:30 am, my forehead was warm.",non-rhetorical,Run: c3092ee5-2bcb-4c46-8bf1-780a54851571; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+194,"After the injection, my arm itched.",non-rhetorical,Run: c3092ee5-2bcb-4c46-8bf1-780a54851571; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+195,"During the exam, my neck ached.",non-rhetorical,Run: c3092ee5-2bcb-4c46-8bf1-780a54851571; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+196,"While waiting, my leg throbbed.",non-rhetorical,Run: c3092ee5-2bcb-4c46-8bf1-780a54851571; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+197,"After washing hands, my throat ached.",non-rhetorical,Run: c3092ee5-2bcb-4c46-8bf1-780a54851571; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+198,"At noon, my chest felt heavy.",non-rhetorical,Run: c3092ee5-2bcb-4c46-8bf1-780a54851571; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+199,"Before leaving the clinic, my fingers tingled.",non-rhetorical,Run: c3092ee5-2bcb-4c46-8bf1-780a54851571; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+200,"At dusk, my ear felt full.",non-rhetorical,Run: c3092ee5-2bcb-4c46-8bf1-780a54851571; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+201,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: c0bfdaff-9812-4937-9816-202b8b57de85; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+202,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: c0bfdaff-9812-4937-9816-202b8b57de85; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+203,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: c0bfdaff-9812-4937-9816-202b8b57de85; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+204,The nurse asked when the tingling began.,non-rhetorical,Run: c0bfdaff-9812-4937-9816-202b8b57de85; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+205,The pharmacist gave me a tablet to take with my dinner.,non-rhetorical,Run: c0bfdaff-9812-4937-9816-202b8b57de85; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+206,My chest felt warm after the medication took effect.,non-rhetorical,Run: c0bfdaff-9812-4937-9816-202b8b57de85; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+207,I took the tablet at 8 p.m. and it felt better at 8:30 p.m.,non-rhetorical,Run: c0bfdaff-9812-4937-9816-202b8b57de85; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+208,The blood pressure cuff clicked once and I felt no pain.,non-rhetorical,Run: c0bfdaff-9812-4937-9816-202b8b57de85; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+209,My left calf hurt when I walked to the kitchen.,non-rhetorical,Run: c0bfdaff-9812-4937-9816-202b8b57de85; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+210,The doctor wrote my name on the chart as the exam finished.,non-rhetorical,Run: c0bfdaff-9812-4937-9816-202b8b57de85; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+211,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 4ea1f302-4774-4499-b579-ee9fb85bc3f0; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+212,My dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: 4ea1f302-4774-4499-b579-ee9fb85bc3f0; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+213,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 4ea1f302-4774-4499-b579-ee9fb85bc3f0; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+214,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 4ea1f302-4774-4499-b579-ee9fb85bc3f0; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+215,My throat feels tight after the cold medication.,non-rhetorical,Run: 4ea1f302-4774-4499-b579-ee9fb85bc3f0; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+216,A sharp pain started in my right shoulder at noon.,non-rhetorical,Run: 4ea1f302-4774-4499-b579-ee9fb85bc3f0; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+217,The nurse recorded my pulse rate as 78 beats per minute.,non-rhetorical,Run: 4ea1f302-4774-4499-b579-ee9fb85bc3f0; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+218,My left ankle throbbed steadily for ten minutes after I walked.,non-rhetorical,Run: 4ea1f302-4774-4499-b579-ee9fb85bc3f0; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+219,I felt a pressure in my chest when I sat down.,non-rhetorical,Run: 4ea1f302-4774-4499-b579-ee9fb85bc3f0; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+220,The doctor wrote down my blood pressure reading of 120 over 80.,non-rhetorical,Run: 4ea1f302-4774-4499-b579-ee9fb85bc3f0; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+221,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 06cd0981-7bde-4693-b1fa-cab73c3d6ad3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+222,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 06cd0981-7bde-4693-b1fa-cab73c3d6ad3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+223,My fingers feel numb while I hold the cup.,non-rhetorical,Run: 06cd0981-7bde-4693-b1fa-cab73c3d6ad3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+224,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 06cd0981-7bde-4693-b1fa-cab73c3d6ad3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+225,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 06cd0981-7bde-4693-b1fa-cab73c3d6ad3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+226,The pain in my abdomen moved to my right side after dinner.,non-rhetorical,Run: 06cd0981-7bde-4693-b1fa-cab73c3d6ad3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+227,My pulse is steady while I sit on the couch.,non-rhetorical,Run: 06cd0981-7bde-4693-b1fa-cab73c3d6ad3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+228,The nurse wiped my forehead when I felt hot.,non-rhetorical,Run: 06cd0981-7bde-4693-b1fa-cab73c3d6ad3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+229,My skin turned slightly red after the warm shower.,non-rhetorical,Run: 06cd0981-7bde-4693-b1fa-cab73c3d6ad3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+230,The doctor noted my blood pressure is 122 over 80.,non-rhetorical,Run: 06cd0981-7bde-4693-b1fa-cab73c3d6ad3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+231,"After climbing the stairs, my breathing felt uneven.",non-rhetorical,Run: b9109a30-1510-4127-8d7f-03a81d318a2a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+232,"At noon, my throat itched.",non-rhetorical,Run: b9109a30-1510-4127-8d7f-03a81d318a2a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+233,"Before I took the medicine, my stomach cramped.",non-rhetorical,Run: b9109a30-1510-4127-8d7f-03a81d318a2a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+234,"After the nurse washed my hands, my arm tingled.",non-rhetorical,Run: b9109a30-1510-4127-8d7f-03a81d318a2a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+235,"At 10 minutes after lunch, my eyes felt heavy.",non-rhetorical,Run: b9109a30-1510-4127-8d7f-03a81d318a2a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+236,"When the monitor beeped at 2 p.m., my heart rate rose.",non-rhetorical,Run: b9109a30-1510-4127-8d7f-03a81d318a2a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+237,"Before I left the clinic, my blood pressure was high.",non-rhetorical,Run: b9109a30-1510-4127-8d7f-03a81d318a2a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+238,"At 8 a.m., my foot felt numb.",non-rhetorical,Run: b9109a30-1510-4127-8d7f-03a81d318a2a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+239,"After the doctor said stop, I sat down slowly.",non-rhetorical,Run: b9109a30-1510-4127-8d7f-03a81d318a2a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+240,"When the light turned off, my muscles relaxed.",non-rhetorical,Run: b9109a30-1510-4127-8d7f-03a81d318a2a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+241,My left wrist felt tight after I lifted the box.,non-rhetorical,Run: e9d125e1-1780-4dca-a1e3-c591bcf428b5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+242,The dizziness started when I stood up.,non-rhetorical,Run: e9d125e1-1780-4dca-a1e3-c591bcf428b5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+243,My heart felt heavy for five minutes after the injection.,non-rhetorical,Run: e9d125e1-1780-4dca-a1e3-c591bcf428b5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+244,Pain in my right shoulder increased when the temperature rose.,non-rhetorical,Run: e9d125e1-1780-4dca-a1e3-c591bcf428b5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+245,Cold in my neck lessened after I applied the warm compress.,non-rhetorical,Run: e9d125e1-1780-4dca-a1e3-c591bcf428b5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+246,Stomach cramps lessened after I took the medicine.,non-rhetorical,Run: e9d125e1-1780-4dca-a1e3-c591bcf428b5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+247,Headache lessened after I rested twenty minutes.,non-rhetorical,Run: e9d125e1-1780-4dca-a1e3-c591bcf428b5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+248,Throat felt scratchy when I inhaled smoke.,non-rhetorical,Run: e9d125e1-1780-4dca-a1e3-c591bcf428b5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+249,Leg felt numb after the cold shower.,non-rhetorical,Run: e9d125e1-1780-4dca-a1e3-c591bcf428b5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+250,Fever increased to 38.2 degrees after I ate the soup.,non-rhetorical,Run: e9d125e1-1780-4dca-a1e3-c591bcf428b5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+251,The headache started three minutes ago when I turned my head sharply.,non-rhetorical,Run: 1acaac8d-5a37-41a3-960a-a1f72504ab7d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+252,The dizziness increased when I lifted the box.,non-rhetorical,Run: 1acaac8d-5a37-41a3-960a-a1f72504ab7d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+253,The nausea eased after I drank some water.,non-rhetorical,Run: 1acaac8d-5a37-41a3-960a-a1f72504ab7d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+254,The back pain decreased when the doctor applied gentle pressure.,non-rhetorical,Run: 1acaac8d-5a37-41a3-960a-a1f72504ab7d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+255,The fever rose to 38.8 degrees by noon.,non-rhetorical,Run: 1acaac8d-5a37-41a3-960a-a1f72504ab7d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+256,The stomach cramp began when I ate the soup.,non-rhetorical,Run: 1acaac8d-5a37-41a3-960a-a1f72504ab7d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+257,The joint swelling reduced after I took the pill.,non-rhetorical,Run: 1acaac8d-5a37-41a3-960a-a1f72504ab7d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+258,The throat tightness lessened as the medication spread.,non-rhetorical,Run: 1acaac8d-5a37-41a3-960a-a1f72504ab7d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+259,The tingling stopped after the injection.,non-rhetorical,Run: 1acaac8d-5a37-41a3-960a-a1f72504ab7d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+260,The headache lessened by the time I sat down.,non-rhetorical,Run: 1acaac8d-5a37-41a3-960a-a1f72504ab7d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+261,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: ca6101b9-e296-49f3-85ab-c24658d7e9d2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+262,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: ca6101b9-e296-49f3-85ab-c24658d7e9d2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+263,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: ca6101b9-e296-49f3-85ab-c24658d7e9d2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+264,My temperature was 38.4 degrees before bed.,non-rhetorical,Run: ca6101b9-e296-49f3-85ab-c24658d7e9d2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+265,I felt a pressure behind my right ear at nine past four.,non-rhetorical,Run: ca6101b9-e296-49f3-85ab-c24658d7e9d2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+266,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: d04f09fc-f2d8-46b9-ba01-f32224643d01; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+267,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: d04f09fc-f2d8-46b9-ba01-f32224643d01; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+268,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: d04f09fc-f2d8-46b9-ba01-f32224643d01; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+269,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: d04f09fc-f2d8-46b9-ba01-f32224643d01; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+270,My left thumb was swollen after the fall.,non-rhetorical,Run: d04f09fc-f2d8-46b9-ba01-f32224643d01; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+271,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 61d5da0c-d892-4aa4-8784-3da72515f7c2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+272,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: 61d5da0c-d892-4aa4-8784-3da72515f7c2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+273,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 61d5da0c-d892-4aa4-8784-3da72515f7c2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+274,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 61d5da0c-d892-4aa4-8784-3da72515f7c2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+275,My fingers tingled for a few minutes after the test.,non-rhetorical,Run: 61d5da0c-d892-4aa4-8784-3da72515f7c2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+276,My left wrist feels swollen while I hold the cup.,non-rhetorical,Run: 34d38065-dd59-433e-8f58-acaac304d056; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+277,My skin tingles across my back as I sit.,non-rhetorical,Run: 34d38065-dd59-433e-8f58-acaac304d056; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+278,The pharmacist hands me a tablet with the label facing up.,non-rhetorical,Run: 34d38065-dd59-433e-8f58-acaac304d056; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+279,My pulse beats three times in the next minute.,non-rhetorical,Run: 34d38065-dd59-433e-8f58-acaac304d056; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+280,My dizziness returns when I stand.,non-rhetorical,Run: 34d38065-dd59-433e-8f58-acaac304d056; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+281,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 6b0d5a86-6bdb-40cb-9c47-1e2488584425; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+282,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 6b0d5a86-6bdb-40cb-9c47-1e2488584425; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+283,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 6b0d5a86-6bdb-40cb-9c47-1e2488584425; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+284,My temperature was 38.4 degrees before bed.,non-rhetorical,Run: 6b0d5a86-6bdb-40cb-9c47-1e2488584425; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+285,The nurse held my hand for three minutes after the exam.,non-rhetorical,Run: 6b0d5a86-6bdb-40cb-9c47-1e2488584425; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+286,"After climbing the stairs, my breathing felt uneven.",non-rhetorical,Run: f3a159b2-ad9e-4f7d-825e-d499b3e9eaf3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+287,"Before bed, my temperature read 38.4 degrees.",non-rhetorical,Run: f3a159b2-ad9e-4f7d-825e-d499b3e9eaf3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+288,"When I stood up, dizziness lasted about thirty seconds.",non-rhetorical,Run: f3a159b2-ad9e-4f7d-825e-d499b3e9eaf3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+289,"At the pharmacy, the pharmacist said to take the tablet with food.",non-rhetorical,Run: f3a159b2-ad9e-4f7d-825e-d499b3e9eaf3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+290,"At 3 p.m., my left wrist swelled slightly.",non-rhetorical,Run: f3a159b2-ad9e-4f7d-825e-d499b3e9eaf3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+291,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 23cbf5e6-0b31-4ba8-b950-7f88f0a25b7c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+292,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: 23cbf5e6-0b31-4ba8-b950-7f88f0a25b7c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+293,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 23cbf5e6-0b31-4ba8-b950-7f88f0a25b7c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+294,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 23cbf5e6-0b31-4ba8-b950-7f88f0a25b7c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+295,My left thumb was swollen after the fall.,non-rhetorical,Run: 23cbf5e6-0b31-4ba8-b950-7f88f0a25b7c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+296,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 40e04c81-aa1d-4802-bac3-8f84781f6395; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+297,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 40e04c81-aa1d-4802-bac3-8f84781f6395; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+298,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 40e04c81-aa1d-4802-bac3-8f84781f6395; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+299,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 40e04c81-aa1d-4802-bac3-8f84781f6395; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+300,My left foot throbbed when I walked three steps on the cold floor.,non-rhetorical,Run: 40e04c81-aa1d-4802-bac3-8f84781f6395; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+301,My left wrist feels swollen while I lift the box,non-rhetorical,Run: bda9aa66-04ae-4246-ae7b-cda0eba6e7d4; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+302,The dizziness lasts thirty seconds when I stand up,non-rhetorical,Run: bda9aa66-04ae-4246-ae7b-cda0eba6e7d4; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+303,My temperature reads 38.4 degrees before I go to bed,non-rhetorical,Run: bda9aa66-04ae-4246-ae7b-cda0eba6e7d4; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+304,The pharmacist says I should take the tablet with food,non-rhetorical,Run: bda9aa66-04ae-4246-ae7b-cda0eba6e7d4; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+305,My fingers feel numb while I hold the cup,non-rhetorical,Run: bda9aa66-04ae-4246-ae7b-cda0eba6e7d4; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: present-tense
+306,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: db71464c-292c-45c1-8f7f-0b31a85ca618; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+307,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: db71464c-292c-45c1-8f7f-0b31a85ca618; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+308,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: db71464c-292c-45c1-8f7f-0b31a85ca618; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+309,The nurse asked when the tingling began.,non-rhetorical,Run: db71464c-292c-45c1-8f7f-0b31a85ca618; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+310,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: db71464c-292c-45c1-8f7f-0b31a85ca618; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: care-interaction
+311,"After climbing the stairs, my breathing felt uneven.",non-rhetorical,Run: 6af0be32-ec4e-4d33-b26a-d27c70ba69b9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+312,"When the nurse adjusted my pillow, my left shoulder ached.",non-rhetorical,Run: 6af0be32-ec4e-4d33-b26a-d27c70ba69b9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+313,"While waiting for my blood test, my pulse rate was high.",non-rhetorical,Run: 6af0be32-ec4e-4d33-b26a-d27c70ba69b9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+314,"Before I ate dinner, I felt a tightness in my stomach.",non-rhetorical,Run: 6af0be32-ec4e-4d33-b26a-d27c70ba69b9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+315,"At 3 pm, my temperature read 38.4 degrees.",non-rhetorical,Run: 6af0be32-ec4e-4d33-b26a-d27c70ba69b9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+316,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: a837a728-3347-4cf5-90c6-1c842fe30c2e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+317,Dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: a837a728-3347-4cf5-90c6-1c842fe30c2e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+318,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: a837a728-3347-4cf5-90c6-1c842fe30c2e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+319,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: a837a728-3347-4cf5-90c6-1c842fe30c2e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+320,The nausea eased after I drank some water.,non-rhetorical,Run: a837a728-3347-4cf5-90c6-1c842fe30c2e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+321,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 5ca73520-e924-48e1-9b5d-0740f55ec8ce; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+322,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 5ca73520-e924-48e1-9b5d-0740f55ec8ce; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+323,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 5ca73520-e924-48e1-9b5d-0740f55ec8ce; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+324,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 5ca73520-e924-48e1-9b5d-0740f55ec8ce; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+325,My left thumb was swollen after the fall.,non-rhetorical,Run: 5ca73520-e924-48e1-9b5d-0740f55ec8ce; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+326,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 9ec7a9a8-ac42-423c-bf1f-ea9625781260; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+327,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: 9ec7a9a8-ac42-423c-bf1f-ea9625781260; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+328,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 9ec7a9a8-ac42-423c-bf1f-ea9625781260; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+329,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 9ec7a9a8-ac42-423c-bf1f-ea9625781260; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+330,My fingers tingled for a few minutes after the test.,non-rhetorical,Run: 9ec7a9a8-ac42-423c-bf1f-ea9625781260; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+331,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 5380ae8b-ad0c-4946-bf38-5bb81e69bc4c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+332,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: 5380ae8b-ad0c-4946-bf38-5bb81e69bc4c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+333,The pharmacist told me to take the tablet with food.,non-rhetorical,Run: 5380ae8b-ad0c-4946-bf38-5bb81e69bc4c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+334,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 5380ae8b-ad0c-4946-bf38-5bb81e69bc4c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+335,My left thumb was swollen after the fall.,non-rhetorical,Run: 5380ae8b-ad0c-4946-bf38-5bb81e69bc4c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+336,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 15e4b479-6d2a-4954-9742-e818b70bc063; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+337,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 15e4b479-6d2a-4954-9742-e818b70bc063; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+338,The nausea eased after I drank some water.,non-rhetorical,Run: 15e4b479-6d2a-4954-9742-e818b70bc063; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+339,My headache increased after I skipped lunch.,non-rhetorical,Run: 15e4b479-6d2a-4954-9742-e818b70bc063; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+340,I felt a pressure in my chest that lessened after I sat down.,non-rhetorical,Run: 15e4b479-6d2a-4954-9742-e818b70bc063; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+341,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: ffa88bec-fe54-4cca-9af0-ccb0d24eb746; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+342,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: ffa88bec-fe54-4cca-9af0-ccb0d24eb746; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+343,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: ffa88bec-fe54-4cca-9af0-ccb0d24eb746; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+344,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: ffa88bec-fe54-4cca-9af0-ccb0d24eb746; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+345,My fingers tingled for a few minutes after the test.,non-rhetorical,Run: ffa88bec-fe54-4cca-9af0-ccb0d24eb746; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+346,"After climbing the stairs, my breathing felt uneven.",non-rhetorical,Run: f7c0d6d9-db45-4210-8d5f-0408ca34763b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+347,"When the nurse gave me the injection, my arm burned.",non-rhetorical,Run: f7c0d6d9-db45-4210-8d5f-0408ca34763b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+348,"At 2 p.m., my pulse slowed to seventy.",non-rhetorical,Run: f7c0d6d9-db45-4210-8d5f-0408ca34763b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+349,"While waiting for the exam, my knee throbbed.",non-rhetorical,Run: f7c0d6d9-db45-4210-8d5f-0408ca34763b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+350,"During the walk, my temperature read 38.4 degrees.",non-rhetorical,Run: f7c0d6d9-db45-4210-8d5f-0408ca34763b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+351,My left wrist swelled after I lifted the box.,non-rhetorical,Run: 7109a4af-c020-4d4f-b62e-df94f69bdef3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+352,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: 7109a4af-c020-4d4f-b62e-df94f69bdef3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+353,The pharmacist told me to take the tablet with food.,non-rhetorical,Run: 7109a4af-c020-4d4f-b62e-df94f69bdef3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+354,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 7109a4af-c020-4d4f-b62e-df94f69bdef3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+355,The pain in my lower back increased when the weight shifted.,non-rhetorical,Run: 7109a4af-c020-4d4f-b62e-df94f69bdef3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+356,My right knee aches when I sit down.,non-rhetorical,Run: dfb39177-cc1b-4589-afaa-db8621e39bf6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+357,The headache started at 9:15 and lasted until 9:45.,non-rhetorical,Run: dfb39177-cc1b-4589-afaa-db8621e39bf6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+358,The nurse placed the stethoscope on my neck.,non-rhetorical,Run: dfb39177-cc1b-4589-afaa-db8621e39bf6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+359,My temperature measured 37.2 before I ate.,non-rhetorical,Run: dfb39177-cc1b-4589-afaa-db8621e39bf6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+360,The pain moved to my shoulder.,non-rhetorical,Run: dfb39177-cc1b-4589-afaa-db8621e39bf6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+361,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 78622829-5d5f-4fce-972f-f1f56f86b0cd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+362,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 78622829-5d5f-4fce-972f-f1f56f86b0cd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+363,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 78622829-5d5f-4fce-972f-f1f56f86b0cd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+364,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 78622829-5d5f-4fce-972f-f1f56f86b0cd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+365,The headache began when I drank the coffee.,non-rhetorical,Run: 78622829-5d5f-4fce-972f-f1f56f86b0cd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+366,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 84278b22-a27b-481a-a119-0e2aabe16032; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+367,The dizziness lasted thirty seconds when I stood up.,non-rhetorical,Run: 84278b22-a27b-481a-a119-0e2aabe16032; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+368,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 84278b22-a27b-481a-a119-0e2aabe16032; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+369,My temperature read 38.4 before I went to bed.,non-rhetorical,Run: 84278b22-a27b-481a-a119-0e2aabe16032; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+370,My fingers tingled for a few minutes after the test.,non-rhetorical,Run: 84278b22-a27b-481a-a119-0e2aabe16032; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+371,My right calf felt tight when I sat down.,non-rhetorical,Run: f2a362e1-ec30-483e-b420-b1b8049536ff; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+372,My forehead heat increased when the fever peaked.,non-rhetorical,Run: f2a362e1-ec30-483e-b420-b1b8049536ff; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+373,The nausea eased after I drank some water.,non-rhetorical,Run: f2a362e1-ec30-483e-b420-b1b8049536ff; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+374,My pulse slowed from twenty to fifteen beats per minute after I lay down.,non-rhetorical,Run: f2a362e1-ec30-483e-b420-b1b8049536ff; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+375,My arm numbness began when the medication started.,non-rhetorical,Run: f2a362e1-ec30-483e-b420-b1b8049536ff; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: symptom-change
+376,My lower back hurt when I bent to tie my shoes.,non-rhetorical,Run: fee3b4bd-5f71-4c1f-9683-a03a3913f899; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+377,My wrist throbbed when I turned the doorknob.,non-rhetorical,Run: fee3b4bd-5f71-4c1f-9683-a03a3913f899; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+378,My forehead swelled after the medication was applied.,non-rhetorical,Run: fee3b4bd-5f71-4c1f-9683-a03a3913f899; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+379,My chest felt tight when I inhaled the anesthetic.,non-rhetorical,Run: fee3b4bd-5f71-4c1f-9683-a03a3913f899; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+380,My foot hurt when I walked on the hard floor.,non-rhetorical,Run: fee3b4bd-5f71-4c1f-9683-a03a3913f899; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-part-opening
+381,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 79219bda-3fe1-44df-a712-a5b43f43d255; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+382,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 79219bda-3fe1-44df-a712-a5b43f43d255; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+383,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 79219bda-3fe1-44df-a712-a5b43f43d255; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+384,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 79219bda-3fe1-44df-a712-a5b43f43d255; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+385,My forearm tingled after the injection.,non-rhetorical,Run: 79219bda-3fe1-44df-a712-a5b43f43d255; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+386,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: d92e212e-c868-49ef-9aa3-111a5e4c071e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+387,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: d92e212e-c868-49ef-9aa3-111a5e4c071e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+388,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: d92e212e-c868-49ef-9aa3-111a5e4c071e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+389,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: d92e212e-c868-49ef-9aa3-111a5e4c071e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+390,The nurse noted my pulse slowed to sixty beats per minute.,non-rhetorical,Run: d92e212e-c868-49ef-9aa3-111a5e4c071e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: concise-observation
+391,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 2e62993b-086f-4015-ac35-a465daf2f662; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+392,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: 2e62993b-086f-4015-ac35-a465daf2f662; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+393,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 2e62993b-086f-4015-ac35-a465daf2f662; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+394,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 2e62993b-086f-4015-ac35-a465daf2f662; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+395,My fingers tingled for a few minutes after the test.,non-rhetorical,Run: 2e62993b-086f-4015-ac35-a465daf2f662; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: past-tense
+396,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 50d2ab06-fc53-4e04-9b45-0615d347b6ed; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+397,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: 50d2ab06-fc53-4e04-9b45-0615d347b6ed; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+398,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 50d2ab06-fc53-4e04-9b45-0615d347b6ed; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+399,My temperature was 38.4 degrees before bed.,non-rhetorical,Run: 50d2ab06-fc53-4e04-9b45-0615d347b6ed; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+400,The nurse brushed my hair.,non-rhetorical,Run: 50d2ab06-fc53-4e04-9b45-0615d347b6ed; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: measurable-detail
+401,"After climbing the stairs, my breathing felt uneven.",non-rhetorical,Run: cbb06852-bfe3-4430-aa22-f35cde464bc2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+402,"At eight o'clock, my chest ached near the left side.",non-rhetorical,Run: cbb06852-bfe3-4430-aa22-f35cde464bc2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+403,"When the nurse placed the IV, I felt a pinch on my arm.",non-rhetorical,Run: cbb06852-bfe3-4430-aa22-f35cde464bc2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+404,"Before I left the clinic, my pulse measured 94 beats per minute.",non-rhetorical,Run: cbb06852-bfe3-4430-aa22-f35cde464bc2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+405,"After the exam, my throat was dry for about two minutes.",non-rhetorical,Run: cbb06852-bfe3-4430-aa22-f35cde464bc2; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: time-opening
+406,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 0beac53a-15f4-47b9-a9b8-c1fcae6b9eca; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+407,The dizziness lasted about thirty seconds when I stood up.,non-rhetorical,Run: 0beac53a-15f4-47b9-a9b8-c1fcae6b9eca; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+408,The pharmacist told me to take the tablet with food.,non-rhetorical,Run: 0beac53a-15f4-47b9-a9b8-c1fcae6b9eca; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+409,My temperature read 38.4 before I went to bed.,non-rhetorical,Run: 0beac53a-15f4-47b9-a9b8-c1fcae6b9eca; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger
+410,The pain in my shoulder eased after the nurse applied ice.,non-rhetorical,Run: 0beac53a-15f4-47b9-a9b8-c1fcae6b9eca; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-trigger

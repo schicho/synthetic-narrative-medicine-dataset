@@ -1,0 +1,451 @@
+ID,Phrase,Category,Notes
+1,The waiting room was not exactly peaceful during the monitor alarm.,other_figures_of_speech,Run: 1b95fea6-3299-469f-ad94-e5479e0292a6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+2,Skipping breakfast was not particularly helpful for the nausea.,other_figures_of_speech,Run: 1b95fea6-3299-469f-ad94-e5479e0292a6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+3,That blood draw was no minor pinch.,other_figures_of_speech,Run: 1b95fea6-3299-469f-ad94-e5479e0292a6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+4,The IV line felt no minor chill.,other_figures_of_speech,Run: 1b95fea6-3299-469f-ad94-e5479e0292a6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+5,The beeping monitor was not exactly loud.,other_figures_of_speech,Run: 1b95fea6-3299-469f-ad94-e5479e0292a6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+6,The skin after the shot was not particularly sore.,other_figures_of_speech,Run: 1b95fea6-3299-469f-ad94-e5479e0292a6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+7,The drip was no minor sting.,other_figures_of_speech,Run: 1b95fea6-3299-469f-ad94-e5479e0292a6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+8,The temperature was not exactly high.,other_figures_of_speech,Run: 1b95fea6-3299-469f-ad94-e5479e0292a6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+9,My hand felt no minor warmth.,other_figures_of_speech,Run: 1b95fea6-3299-469f-ad94-e5479e0292a6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+10,The room was not particularly bright.,other_figures_of_speech,Run: 1b95fea6-3299-469f-ad94-e5479e0292a6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+11,Shivering sweating shaking I gripped the bedrail.,other_figures_of_speech,Run: 73786d5c-e8be-4787-99d8-048d0a4884c6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+12,Burning eyes tight temples sour stomach I felt sick.,other_figures_of_speech,Run: 73786d5c-e8be-4787-99d8-048d0a4884c6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+13,Cold sweat clammy skin prickling I shivered.,other_figures_of_speech,Run: 73786d5c-e8be-4787-99d8-048d0a4884c6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+14,Nausea dizziness headache I paced the hallway.,other_figures_of_speech,Run: 73786d5c-e8be-4787-99d8-048d0a4884c6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+15,Sharp pain cramping nausea I gripped the chair.,other_figures_of_speech,Run: 73786d5c-e8be-4787-99d8-048d0a4884c6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+16,Fever heat dizziness I felt lightheaded.,other_figures_of_speech,Run: 73786d5c-e8be-4787-99d8-048d0a4884c6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+17,Sharp pain cramping nausea I clutched my arm.,other_figures_of_speech,Run: 73786d5c-e8be-4787-99d8-048d0a4884c6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+18,Sharp pain cramping nausea I gripped the rail.,other_figures_of_speech,Run: 73786d5c-e8be-4787-99d8-048d0a4884c6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+19,Burning eyes tight temples sour stomach I clenched my jaw.,other_figures_of_speech,Run: 73786d5c-e8be-4787-99d8-048d0a4884c6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+20,Cold sweat clammy skin prickling I flinched.,other_figures_of_speech,Run: 73786d5c-e8be-4787-99d8-048d0a4884c6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+21,"Shivering, sweating, shaking, I gripped the bedrail.",other_figures_of_speech,Run: cedbb921-6525-4500-9f27-4ce36b77f3da; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+22,"Cold hand, numb toes, hollow throat.",other_figures_of_speech,Run: cedbb921-6525-4500-9f27-4ce36b77f3da; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+23,"Dizziness, breathlessness, ringing ears.",other_figures_of_speech,Run: cedbb921-6525-4500-9f27-4ce36b77f3da; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+24,"Headache, earache, throbbing jaw.",other_figures_of_speech,Run: cedbb921-6525-4500-9f27-4ce36b77f3da; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+25,"Nausea, vomiting, cramps, I sat on floor.",other_figures_of_speech,Run: cedbb921-6525-4500-9f27-4ce36b77f3da; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+26,"Cold sweat, clammy palms, shaking feet.",other_figures_of_speech,Run: cedbb921-6525-4500-9f27-4ce36b77f3da; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+27,"Tight chest, shortness of breath, pounding heart.",other_figures_of_speech,Run: cedbb921-6525-4500-9f27-4ce36b77f3da; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+28,"Sharp pain, stabbing pain, unrelenting pain.",other_figures_of_speech,Run: cedbb921-6525-4500-9f27-4ce36b77f3da; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+29,"Tingly fingertips, buzzing scalp, prickling neck.",other_figures_of_speech,Run: cedbb921-6525-4500-9f27-4ce36b77f3da; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+30,"Warm flush, burning nose, choking throat",other_figures_of_speech,Run: cedbb921-6525-4500-9f27-4ce36b77f3da; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+31,Was my wrist still cold when they started the IV?,other_figures_of_speech,Run: e16b219c-773c-4b01-94fb-dfdf3403e6fb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+32,How did the echo keep ringing in my ear after the callback?,other_figures_of_speech,Run: e16b219c-773c-4b01-94fb-dfdf3403e6fb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+33,Was the nurse’s hand warm when she wiped my forehead?,other_figures_of_speech,Run: e16b219c-773c-4b01-94fb-dfdf3403e6fb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+34,Did the meds make my stomach feel heavy all afternoon?,other_figures_of_speech,Run: e16b219c-773c-4b01-94fb-dfdf3403e6fb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+35,Was my pulse pounding every time the pain scale was moved up?,other_figures_of_speech,Run: e16b219c-773c-4b01-94fb-dfdf3403e6fb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+36,How could the discharge paperwork be so thick while my ride is still gone?,other_figures_of_speech,Run: e16b219c-773c-4b01-94fb-dfdf3403e6fb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+37,Was the monitor showing my heart rate?,other_figures_of_speech,Run: e16b219c-773c-4b01-94fb-dfdf3403e6fb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+38,Did the call keep hanging on the line as I stared at the ceiling?,other_figures_of_speech,Run: e16b219c-773c-4b01-94fb-dfdf3403e6fb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+39,Was the pain a dull ache that never lifted?,other_figures_of_speech,Run: e16b219c-773c-4b01-94fb-dfdf3403e6fb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+40,How long did the waiting feel endless while they finished paperwork?,other_figures_of_speech,Run: e16b219c-773c-4b01-94fb-dfdf3403e6fb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+41,The waiting room was not exactly peaceful during the monitor alarm.,other_figures_of_speech,Run: 47675e78-da5e-43d9-bd21-f0a8f3933531; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+42,Skipping breakfast did not improve the nausea.,other_figures_of_speech,Run: 47675e78-da5e-43d9-bd21-f0a8f3933531; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+43,That blood draw was no minor pinch.,other_figures_of_speech,Run: 47675e78-da5e-43d9-bd21-f0a8f3933531; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+44,The nurse’s touch felt no major weight on my arm.,other_figures_of_speech,Run: 47675e78-da5e-43d9-bd21-f0a8f3933531; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+45,I was not particularly cold when they turned off the cold compress.,other_figures_of_speech,Run: 47675e78-da5e-43d9-bd21-f0a8f3933531; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+46,"My chest throbbed, but it was not exactly sharp — just a dull hum.",other_figures_of_speech,Run: 47675e78-da5e-43d9-bd21-f0a8f3933531; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+47,The IV line was not particularly uncomfortable during the hour.,other_figures_of_speech,Run: 47675e78-da5e-43d9-bd21-f0a8f3933531; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+48,I wasn’t exactly dizzy after the medication — just a little lightheaded.,other_figures_of_speech,Run: 47675e78-da5e-43d9-bd21-f0a8f3933531; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+49,The cold shower felt no minor chill after the first minute.,other_figures_of_speech,Run: 47675e78-da5e-43d9-bd21-f0a8f3933531; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+50,"My shoulders ached, but it was not quite intense — just a small throb.",other_figures_of_speech,Run: 47675e78-da5e-43d9-bd21-f0a8f3933531; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+51,Shivering sweating shaking I gripped bedrail.,other_figures_of_speech,Run: 8dc14b39-13fa-4b18-8040-db652ede7608; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+52,Cold sweat blisters trembling I whispered my name.,other_figures_of_speech,Run: 8dc14b39-13fa-4b18-8040-db652ede7608; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+53,Burning eyes tight temples sour stomach kept me awake.,other_figures_of_speech,Run: 8dc14b39-13fa-4b18-8040-db652ede7608; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+54,Sharp pain gnawing pressure I dropped the clipboard.,other_figures_of_speech,Run: 8dc14b39-13fa-4b18-8040-db652ede7608; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+55,Dizziness spinning nausea I slammed the call button.,other_figures_of_speech,Run: 8dc14b39-13fa-4b18-8040-db652ede7608; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+56,Numbness cold shock I stared at the clock.,other_figures_of_speech,Run: 8dc14b39-13fa-4b18-8040-db652ede7608; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+57,Foul taste gnawing throat I dropped my water.,other_figures_of_speech,Run: 8dc14b39-13fa-4b18-8040-db652ede7608; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+58,"Sharp crackle of breath I whispered ""I'm fine"".",other_figures_of_speech,Run: 8dc14b39-13fa-4b18-8040-db652ede7608; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+59,Tingly buzzing jolts I reached for the blanket.,other_figures_of_speech,Run: 8dc14b39-13fa-4b18-8040-db652ede7608; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+60,Burning ache in chest I leaned forward.,other_figures_of_speech,Run: 8dc14b39-13fa-4b18-8040-db652ede7608; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+61,"I am shivering, I am shivering, I am shivering, the blanket feels heavy.",other_figures_of_speech,Run: d23e4cee-7d52-432a-8eef-34e76a0afb25; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+62,"My chest aches, my chest aches, my chest aches, the monitor beeps.",other_figures_of_speech,Run: d23e4cee-7d52-432a-8eef-34e76a0afb25; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+63,"I am dizzy, I am dizzy, I am dizzy, the room spins.",other_figures_of_speech,Run: d23e4cee-7d52-432a-8eef-34e76a0afb25; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+64,"My throat tightens, my throat tightens, my throat tightens, the doctor speaks.",other_figures_of_speech,Run: d23e4cee-7d52-432a-8eef-34e76a0afb25; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+65,"I feel numb, I feel numb, I feel numb, the light blurs.",other_figures_of_speech,Run: d23e4cee-7d52-432a-8eef-34e76a0afb25; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+66,"My ears ring, my ears ring, my ears ring, the ambulance sounds.",other_figures_of_speech,Run: d23e4cee-7d52-432a-8eef-34e76a0afb25; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+67,"I am cold, I am cold, I am cold, the floor is hard.",other_figures_of_speech,Run: d23e4cee-7d52-432a-8eef-34e76a0afb25; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+68,"My jaw clenches, my jaw clenches, my jaw clenches, the hand holds.",other_figures_of_speech,Run: d23e4cee-7d52-432a-8eef-34e76a0afb25; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+69,"I am shaky, I am shaky, I am shaky, the heart races.",other_figures_of_speech,Run: d23e4cee-7d52-432a-8eef-34e76a0afb25; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+70,"My skin prickles, my skin prickles, my skin prickles, the air feels warm.",other_figures_of_speech,Run: d23e4cee-7d52-432a-8eef-34e76a0afb25; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+71,My tight chest felt like a coiled spring after the check.,other_figures_of_speech,Run: fc70e766-a487-4930-a924-7bc6ed0d3651; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+72,Warmth spread through my cheeks as it did when I first saw sunlight.,other_figures_of_speech,Run: fc70e766-a487-4930-a924-7bc6ed0d3651; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+73,The nurse's hand rested on my shoulder the way a calm river rests on a rock.,other_figures_of_speech,Run: fc70e766-a487-4930-a924-7bc6ed0d3651; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+74,My throat tightened like a knot after I swallowed hard.,other_figures_of_speech,Run: fc70e766-a487-4930-a924-7bc6ed0d3651; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+75,A light pulse thudded as quickly as a firecracker at dusk.,other_figures_of_speech,Run: fc70e766-a487-4930-a924-7bc6ed0d3651; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+76,The stethoscope clicked with the rhythm of my heart as fast as a metronome.,other_figures_of_speech,Run: fc70e766-a487-4930-a924-7bc6ed0d3651; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+77,My head tilted back feeling light as air when the bandage was lifted.,other_figures_of_speech,Run: fc70e766-a487-4930-a924-7bc6ed0d3651; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+78,A cool breeze brushed my arm like a feather landing on my skin.,other_figures_of_speech,Run: fc70e766-a487-4930-a924-7bc6ed0d3651; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+79,The IV line drip fell as slow as drops from a watering can.,other_figures_of_speech,Run: fc70e766-a487-4930-a924-7bc6ed0d3651; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+80,My shoulders slumped the way a sack of flour gives under weight.,other_figures_of_speech,Run: fc70e766-a487-4930-a924-7bc6ed0d3651; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+81,My forehead burned like a summer sun after the exam.,other_figures_of_speech,Run: 80dd65ca-b0da-4e34-bc2a-ff1a838063ee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+82,The pressure in my chest came as heavy as a stone on my head.,other_figures_of_speech,Run: 80dd65ca-b0da-4e34-bc2a-ff1a838063ee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+83,The pain in my wrist felt like a splinter inside my skin.,other_figures_of_speech,Run: 80dd65ca-b0da-4e34-bc2a-ff1a838063ee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+84,My heart raced as quickly as a drum in a busy market.,other_figures_of_speech,Run: 80dd65ca-b0da-4e34-bc2a-ff1a838063ee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+85,The coolness of the room hit me the way a lake at dawn.,other_figures_of_speech,Run: 80dd65ca-b0da-4e34-bc2a-ff1a838063ee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+86,My ears rang like a firecracker on a quiet street.,other_figures_of_speech,Run: 80dd65ca-b0da-4e34-bc2a-ff1a838063ee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+87,The IV line dripped as slowly as a river after rain.,other_figures_of_speech,Run: 80dd65ca-b0da-4e34-bc2a-ff1a838063ee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+88,My eyes watered like a candle flame in wind.,other_figures_of_speech,Run: 80dd65ca-b0da-4e34-bc2a-ff1a838063ee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+89,The medicine made my throat tight as a rope.,other_figures_of_speech,Run: 80dd65ca-b0da-4e34-bc2a-ff1a838063ee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+90,The warmth spread in my stomach the way bread warms a hungry child.,other_figures_of_speech,Run: 80dd65ca-b0da-4e34-bc2a-ff1a838063ee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+91,"I felt the burn, I felt the burn, I felt the burn.",other_figures_of_speech,Run: 72334c93-4904-4489-9ee9-cea1a118d6fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+92,"I felt the ache, I felt the ache, I felt the ache.",other_figures_of_speech,Run: 72334c93-4904-4489-9ee9-cea1a118d6fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+93,"I felt the numbness, I felt the numbness, I felt the numbness.",other_figures_of_speech,Run: 72334c93-4904-4489-9ee9-cea1a118d6fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+94,"I felt the sting, I felt the sting, I felt the sting.",other_figures_of_speech,Run: 72334c93-4904-4489-9ee9-cea1a118d6fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+95,"I felt the pressure, I felt the pressure, I felt the pressure.",other_figures_of_speech,Run: 72334c93-4904-4489-9ee9-cea1a118d6fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+96,"At each check, I felt the warmth, At each check, I felt the warmth, At each check, I felt the warmth.",other_figures_of_speech,Run: 72334c93-4904-4489-9ee9-cea1a118d6fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+97,"I asked for water, I asked for water, I asked for water.",other_figures_of_speech,Run: 72334c93-4904-4489-9ee9-cea1a118d6fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+98,"No one called, No one called, No one called.",other_figures_of_speech,Run: 72334c93-4904-4489-9ee9-cea1a118d6fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+99,"The lights dimmed, The lights dimmed, The lights dimmed.",other_figures_of_speech,Run: 72334c93-4904-4489-9ee9-cea1a118d6fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+100,"I waited for relief, I waited for relief, I waited for relief.",other_figures_of_speech,Run: 72334c93-4904-4489-9ee9-cea1a118d6fd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+101,The waiting room was not exactly peaceful during the monitor alarm.,other_figures_of_speech,Run: 5410baf0-d3c8-4822-be8b-f34495333b96; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+102,Skipping breakfast did not improve the nausea.,other_figures_of_speech,Run: 5410baf0-d3c8-4822-be8b-f34495333b96; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+103,That blood draw was no minor pinch.,other_figures_of_speech,Run: 5410baf0-d3c8-4822-be8b-f34495333b96; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+104,The IV line felt not particularly tight for the first five minutes.,other_figures_of_speech,Run: 5410baf0-d3c8-4822-be8b-f34495333b96; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+105,The doctor's voice was not exactly reassuring when I asked about pain.,other_figures_of_speech,Run: 5410baf0-d3c8-4822-be8b-f34495333b96; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+106,The fever broke no minor before I could rest.,other_figures_of_speech,Run: 5410baf0-d3c8-4822-be8b-f34495333b96; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+107,The medication made the dizziness not exactly sharp.,other_figures_of_speech,Run: 5410baf0-d3c8-4822-be8b-f34495333b96; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+108,The IV insertion left no minor bruise after the bag left my arm.,other_figures_of_speech,Run: 5410baf0-d3c8-4822-be8b-f34495333b96; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+109,The waiting room lights were not particularly bright during the scan.,other_figures_of_speech,Run: 5410baf0-d3c8-4822-be8b-f34495333b96; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+110,My hand trembled not exactly after the injection.,other_figures_of_speech,Run: 5410baf0-d3c8-4822-be8b-f34495333b96; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+111,Was I supposed to sit still during intake while my stomach clenched?,other_figures_of_speech,Run: 78068ecd-cdc7-4709-bda4-2e5acc67d791; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+112,Was the callback coming while I kept checking my phone?,other_figures_of_speech,Run: 78068ecd-cdc7-4709-bda4-2e5acc67d791; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+113,How am I meant to leave at discharge when my ride is still across town?,other_figures_of_speech,Run: 78068ecd-cdc7-4709-bda4-2e5acc67d791; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+114,Was I ever really supposed to leave when the pain check made me shiver?,other_figures_of_speech,Run: 78068ecd-cdc7-4709-bda4-2e5acc67d791; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+115,Did I have to lie still while the nurse pressed my arm?,other_figures_of_speech,Run: 78068ecd-cdc7-4709-bda4-2e5acc67d791; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+116,Was my foot burning again during the follow-up?,other_figures_of_speech,Run: 78068ecd-cdc7-4709-bda4-2e5acc67d791; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+117,How can I feel so light when I just left the clinic?,other_figures_of_speech,Run: 78068ecd-cdc7-4709-bda4-2e5acc67d791; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+118,Did the IV drip make my wrist throb?,other_figures_of_speech,Run: 78068ecd-cdc7-4709-bda4-2e5acc67d791; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+119,Was I expected to keep counting steps after discharge?,other_figures_of_speech,Run: 78068ecd-cdc7-4709-bda4-2e5acc67d791; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+120,How am I meant to trust the monitor when it beeps?,other_figures_of_speech,Run: 78068ecd-cdc7-4709-bda4-2e5acc67d791; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+121,Was the intake form really necessary while my fingers were shaking?,other_figures_of_speech,Run: db6034f1-00ff-454d-9c6b-22c0fa54531e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+122,Was the callback ever going to come while I kept checking my phone?,other_figures_of_speech,Run: db6034f1-00ff-454d-9c6b-22c0fa54531e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+123,How am I meant to leave at discharge when my ride is still across town?,other_figures_of_speech,Run: db6034f1-00ff-454d-9c6b-22c0fa54531e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+124,Was the pain check just another reminder that my body still feels heavy?,other_figures_of_speech,Run: db6034f1-00ff-454d-9c6b-22c0fa54531e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+125,Was the appointment really important or is it just another item on the list?,other_figures_of_speech,Run: db6034f1-00ff-454d-9c6b-22c0fa54531e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+126,How does it feel when the room goes quiet after the last check?,other_figures_of_speech,Run: db6034f1-00ff-454d-9c6b-22c0fa54531e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+127,Was my voice shaking because I was holding my breath too long?,other_figures_of_speech,Run: db6034f1-00ff-454d-9c6b-22c0fa54531e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+128,How does the silence in the hallway affect my thoughts?,other_figures_of_speech,Run: db6034f1-00ff-454d-9c6b-22c0fa54531e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+129,Was I really expected to wait again after I thought I was done?,other_figures_of_speech,Run: db6034f1-00ff-454d-9c6b-22c0fa54531e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+130,How does my pulse race when the door stays closed?,other_figures_of_speech,Run: db6034f1-00ff-454d-9c6b-22c0fa54531e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+131,"The doctor listened calmly, but my pulse raced in my throat.",other_figures_of_speech,Run: b312ed67-a5e4-4c64-a755-9211483e0f89; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+132,"I felt the warmth, yet the needle pricked my skin.",other_figures_of_speech,Run: b312ed67-a5e4-4c64-a755-9211483e0f89; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+133,"My throat tightened, though the nurse held my hand steady.",other_figures_of_speech,Run: b312ed67-a5e4-4c64-a755-9211483e0f89; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+134,"The IV line dripped slowly, yet the drip was abrupt.",other_figures_of_speech,Run: b312ed67-a5e4-4c64-a755-9211483e0f89; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+135,"My wrist ached, but the cuff tightened sharply.",other_figures_of_speech,Run: b312ed67-a5e4-4c64-a755-9211483e0f89; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+136,"The monitor beeped, yet my chest felt calm.",other_figures_of_speech,Run: b312ed67-a5e4-4c64-a755-9211483e0f89; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+137,"I could speak, though my throat felt dry.",other_figures_of_speech,Run: b312ed67-a5e4-4c64-a755-9211483e0f89; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+138,"The hand trembled, but my focus stayed sharp.",other_figures_of_speech,Run: b312ed67-a5e4-4c64-a755-9211483e0f89; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+139,"The room smelled faintly, yet my mind was quiet.",other_figures_of_speech,Run: b312ed67-a5e4-4c64-a755-9211483e0f89; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+140,"The clock ticked, but my heart raced.",other_figures_of_speech,Run: b312ed67-a5e4-4c64-a755-9211483e0f89; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+141,"Shivering, sweating, shaking, I gripped the bedrail.",other_figures_of_speech,Run: f45f2c27-52b0-4ac4-a07e-d717a75bd36d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+142,"Burning eyes, tight temples, sour stomach kept me awake.",other_figures_of_speech,Run: f45f2c27-52b0-4ac4-a07e-d717a75bd36d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+143,"Nausea, dizziness, ringing ears made me fidget.",other_figures_of_speech,Run: f45f2c27-52b0-4ac4-a07e-d717a75bd36d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+144,"Cold spots, heavy limbs, dull ache pressed on the wrist.",other_figures_of_speech,Run: f45f2c27-52b0-4ac4-a07e-d717a75bd36d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+145,"Sting, bite, throb lingered.",other_figures_of_speech,Run: f45f2c27-52b0-4ac4-a07e-d717a75bd36d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+146,"Stretch, pull, twist of the gown tightened around me.",other_figures_of_speech,Run: f45f2c27-52b0-4ac4-a07e-d717a75bd36d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+147,"Cold, numb, sharp pain across forehead kept my breath shallow.",other_figures_of_speech,Run: f45f2c27-52b0-4ac4-a07e-d717a75bd36d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+148,"Tickle, buzz, hum of the monitor rattled my thoughts.",other_figures_of_speech,Run: f45f2c27-52b0-4ac4-a07e-d717a75bd36d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+149,"Grasp, press, hold of the stethoscope left my skin prickling.",other_figures_of_speech,Run: f45f2c27-52b0-4ac4-a07e-d717a75bd36d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+150,"Flash, sting, surge of adrenaline hit my palms",other_figures_of_speech,Run: f45f2c27-52b0-4ac4-a07e-d717a75bd36d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+151,"The pain started at the base of my spine and spread up to my neck, lasting twelve thousand minutes before it finally vanished.",other_figures_of_speech,Run: 1c66e176-1e5c-4175-af18-f5fd7619af73; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+152,"I heard a low hum that persisted for an endless number of cycles, each one louder than the last, until it overwhelmed the hallway.",other_figures_of_speech,Run: 1c66e176-1e5c-4175-af18-f5fd7619af73; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+153,"The numbness in my left foot repeated for a thousand cycles, each cycle lasting ten minutes, totaling three hundred hours.",other_figures_of_speech,Run: 1c66e176-1e5c-4175-af18-f5fd7619af73; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+154,The itch on my shoulder grew so dense it filled the clinic.,other_figures_of_speech,Run: 1c66e176-1e5c-4175-af18-f5fd7619af73; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+155,"My breath came back in a continuous stream of one hundred thousand breaths, each one silent and unbroken.",other_figures_of_speech,Run: 1c66e176-1e5c-4175-af18-f5fd7619af73; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+156,"The burning sensation in my chest repeated for a million seconds, each second lasting a full minute.",other_figures_of_speech,Run: 1c66e176-1e5c-4175-af18-f5fd7619af73; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+157,The tingling moved around my arm in a loop of twelve thousand loops.,other_figures_of_speech,Run: 1c66e176-1e5c-4175-af18-f5fd7619af73; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+158,"The pressure in my abdomen built up for three thousand minutes, never releasing until the monitor flatlined.",other_figures_of_speech,Run: 1c66e176-1e5c-4175-af18-f5fd7619af73; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+159,The swelling at my ankle covered every tile in the room for an impossible distance.,other_figures_of_speech,Run: 1c66e176-1e5c-4175-af18-f5fd7619af73; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+160,"The dull ache persisted for two thousand repetitions, each repetition lasting exactly one second.",other_figures_of_speech,Run: 1c66e176-1e5c-4175-af18-f5fd7619af73; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+161,My skin prickles and the bandage stings and the air feels sharp and my pulse quickens.,other_figures_of_speech,Run: 3e5adf50-004f-4eb5-8120-8eee77a4ff3b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+162,The nurse touched my arm and wiped my wrist and pressed the cuff and asked about pain.,other_figures_of_speech,Run: 3e5adf50-004f-4eb5-8120-8eee77a4ff3b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+163,I felt warmth and the blanket brushed and my thoughts slowed and my breath steadied.,other_figures_of_speech,Run: 3e5adf50-004f-4eb5-8120-8eee77a4ff3b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+164,The call light rang and the monitor beeped and the hallway filled and my heart thudded.,other_figures_of_speech,Run: 3e5adf50-004f-4eb5-8120-8eee77a4ff3b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+165,My fingers tingled and the needle hummed and the blood rushed and I shivered.,other_figures_of_speech,Run: 3e5adf50-004f-4eb5-8120-8eee77a4ff3b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+166,The IV bag dripped and the line rolled and the skin tingled and I smiled.,other_figures_of_speech,Run: 3e5adf50-004f-4eb5-8120-8eee77a4ff3b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+167,The doctor smiled and the chart was filled and the exam was gentle and I relaxed.,other_figures_of_speech,Run: 3e5adf50-004f-4eb5-8120-8eee77a4ff3b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+168,The clock ticked and the phone buzzed and the light dimmed and I drifted.,other_figures_of_speech,Run: 3e5adf50-004f-4eb5-8120-8eee77a4ff3b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+169,My thoughts wandered and the chair creaked and the coffee cooled and I yawned.,other_figures_of_speech,Run: 3e5adf50-004f-4eb5-8120-8eee77a4ff3b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+170,The stethoscope listened and the monitor glowed and the room echoed and I felt calm.,other_figures_of_speech,Run: 3e5adf50-004f-4eb5-8120-8eee77a4ff3b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+171,The echo repeated one thousand times before fading.,other_figures_of_speech,Run: 166c466b-9cbb-4083-9b04-68d80aab069c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+172,"The pain lasted a million minutes, never letting me rest.",other_figures_of_speech,Run: 166c466b-9cbb-4083-9b04-68d80aab069c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+173,I heard a hundred thousand buzzes that never ceased.,other_figures_of_speech,Run: 166c466b-9cbb-4083-9b04-68d80aab069c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+174,The pressure built a mountain of weight that never lifted.,other_figures_of_speech,Run: 166c466b-9cbb-4083-9b04-68d80aab069c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+175,"My breath came in ten thousand gasps, each one louder than the last.",other_figures_of_speech,Run: 166c466b-9cbb-4083-9b04-68d80aab069c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+176,"The wound ached for a thousand minutes, refusing to end.",other_figures_of_speech,Run: 166c466b-9cbb-4083-9b04-68d80aab069c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+177,"I counted nine thousand ticks, each one louder than the rest.",other_figures_of_speech,Run: 166c466b-9cbb-4083-9b04-68d80aab069c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+178,"The cold crawled into my skin for a hundred years, never letting go.",other_figures_of_speech,Run: 166c466b-9cbb-4083-9b04-68d80aab069c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+179,"A single drop of sweat fell ten thousand times, soaking me dry.",other_figures_of_speech,Run: 166c466b-9cbb-4083-9b04-68d80aab069c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+180,The numbness wrapped my arm in a weight of ten million pounds.,other_figures_of_speech,Run: 166c466b-9cbb-4083-9b04-68d80aab069c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+181,My chest ached and fluttered at the same time.,other_figures_of_speech,Run: 26c50991-d1eb-4f4b-95cd-ffe132013cb7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+182,"My mouth was dry, yet I could taste the water.",other_figures_of_speech,Run: 26c50991-d1eb-4f4b-95cd-ffe132013cb7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+183,"The bandage felt snug, but the wound was burning.",other_figures_of_speech,Run: 26c50991-d1eb-4f4b-95cd-ffe132013cb7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+184,"My skin felt cold, but the room was hot.",other_figures_of_speech,Run: 26c50991-d1eb-4f4b-95cd-ffe132013cb7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+185,"I heard a tickle, but my skin was numb.",other_figures_of_speech,Run: 26c50991-d1eb-4f4b-95cd-ffe132013cb7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+186,"The needle pressed, but my arm was relaxed.",other_figures_of_speech,Run: 26c50991-d1eb-4f4b-95cd-ffe132013cb7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+187,"My throat was heavy, yet I could swallow without effort.",other_figures_of_speech,Run: 26c50991-d1eb-4f4b-95cd-ffe132013cb7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+188,"The pillow cradled me, but I felt untethered.",other_figures_of_speech,Run: 26c50991-d1eb-4f4b-95cd-ffe132013cb7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+189,"My belly was full, but I had nothing to eat.",other_figures_of_speech,Run: 26c50991-d1eb-4f4b-95cd-ffe132013cb7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+190,"My pulse raced, yet I felt still.",other_figures_of_speech,Run: 26c50991-d1eb-4f4b-95cd-ffe132013cb7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+191,My pulse hammered one million times in that minute.,other_figures_of_speech,Run: b6dba7bf-d477-4dd4-9dcb-89e85e5da742; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+192,The pain echoed a thousand times.,other_figures_of_speech,Run: b6dba7bf-d477-4dd4-9dcb-89e85e5da742; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+193,I felt the needle’s weight a million times.,other_figures_of_speech,Run: b6dba7bf-d477-4dd4-9dcb-89e85e5da742; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+194,The waiting room’s echo lasted five hundred hours.,other_figures_of_speech,Run: b6dba7bf-d477-4dd4-9dcb-89e85e5da742; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+195,My thoughts spanned a queue of ten thousand steps.,other_figures_of_speech,Run: b6dba7bf-d477-4dd4-9dcb-89e85e5da742; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+196,I reread the instructions ten thousand times before leaving.,other_figures_of_speech,Run: b6dba7bf-d477-4dd4-9dcb-89e85e5da742; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+197,The hallway stretched a mile long as I moved.,other_figures_of_speech,Run: b6dba7bf-d477-4dd4-9dcb-89e85e5da742; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+198,The clock ticked a billion times in an hour.,other_figures_of_speech,Run: b6dba7bf-d477-4dd4-9dcb-89e85e5da742; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+199,My breath filled the room with a million volumes.,other_figures_of_speech,Run: b6dba7bf-d477-4dd4-9dcb-89e85e5da742; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+200,The pain’s echo repeated for a hundred thousand cycles.,other_figures_of_speech,Run: b6dba7bf-d477-4dd4-9dcb-89e85e5da742; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+201,My throat felt like a tight drum after the medication.,other_figures_of_speech,Run: 6e9d91d5-1d76-4562-a6bf-adc0c3ab5a40; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+202,The IV drip fell as slowly as drops from a garden hose.,other_figures_of_speech,Run: 6e9d91d5-1d76-4562-a6bf-adc0c3ab5a40; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+203,The nurse's touch fell as gently as rain on a leaf.,other_figures_of_speech,Run: 6e9d91d5-1d76-4562-a6bf-adc0c3ab5a40; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+204,My arm ached the way a cracked screen does.,other_figures_of_speech,Run: 6e9d91d5-1d76-4562-a6bf-adc0c3ab5a40; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+205,My jaw tightened like a clenched fist in silence.,other_figures_of_speech,Run: 6e9d91d5-1d76-4562-a6bf-adc0c3ab5a40; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+206,Cold sweat gathered on my palms like morning frost.,other_figures_of_speech,Run: 6e9d91d5-1d76-4562-a6bf-adc0c3ab5a40; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+207,The medication's burn felt like a brief lightning strike.,other_figures_of_speech,Run: 6e9d91d5-1d76-4562-a6bf-adc0c3ab5a40; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+208,My stomach swelled the way a balloon ready to burst.,other_figures_of_speech,Run: 6e9d91d5-1d76-4562-a6bf-adc0c3ab5a40; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+209,The wheelchair's weight pressed into my hips like a heavy book.,other_figures_of_speech,Run: 6e9d91d5-1d76-4562-a6bf-adc0c3ab5a40; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+210,My heartbeat thumped as loudly as a subway train.,other_figures_of_speech,Run: 6e9d91d5-1d76-4562-a6bf-adc0c3ab5a40; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+211,The call from home had taken a thousand years to reach my phone.,other_figures_of_speech,Run: 76c28cd1-7aaa-4b55-be25-dfd897aa8298; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+212,I counted the jolts one hundred thousand times before they faded.,other_figures_of_speech,Run: 76c28cd1-7aaa-4b55-be25-dfd897aa8298; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+213,My breath echoed a million times in the sterile hallway.,other_figures_of_speech,Run: 76c28cd1-7aaa-4b55-be25-dfd897aa8298; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+214,The drip from the IV lasted for a billion seconds.,other_figures_of_speech,Run: 76c28cd1-7aaa-4b55-be25-dfd897aa8298; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+215,The pain covered the floor in a million spots.,other_figures_of_speech,Run: 76c28cd1-7aaa-4b55-be25-dfd897aa8298; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+216,I held my tongue for an eternity while the nurse spoke.,other_figures_of_speech,Run: 76c28cd1-7aaa-4b55-be25-dfd897aa8298; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+217,The chair pulled me forward a billion meters.,other_figures_of_speech,Run: 76c28cd1-7aaa-4b55-be25-dfd897aa8298; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+218,The room filled with the sound of my heartbeat a thousand times.,other_figures_of_speech,Run: 76c28cd1-7aaa-4b55-be25-dfd897aa8298; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+219,I saw my reflection a million times before I left.,other_figures_of_speech,Run: 76c28cd1-7aaa-4b55-be25-dfd897aa8298; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+220,The clock ticked past my memory for ten thousand years.,other_figures_of_speech,Run: 76c28cd1-7aaa-4b55-be25-dfd897aa8298; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+221,Was another intake form really necessary while my fingers were shaking?,other_figures_of_speech,Run: 0ed65b64-1a08-4e6a-b6ea-5f878614c5f9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+222,Was the callback ever going to come while I kept checking my phone?,other_figures_of_speech,Run: 0ed65b64-1a08-4e6a-b6ea-5f878614c5f9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+223,How did I get to discharge when my ride was still across town?,other_figures_of_speech,Run: 0ed65b64-1a08-4e6a-b6ea-5f878614c5f9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+224,Was the pain level still so bad that I couldn't breathe?,other_figures_of_speech,Run: 0ed65b64-1a08-4e6a-b6ea-5f878614c5f9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+225,Was another check of my blood pressure really needed while my heart raced?,other_figures_of_speech,Run: 0ed65b64-1a08-4e6a-b6ea-5f878614c5f9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+226,How am I supposed to remember all these numbers after the visit?,other_figures_of_speech,Run: 0ed65b64-1a08-4e6a-b6ea-5f878614c5f9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+227,Was the silence between us making me feel so alone?,other_figures_of_speech,Run: 0ed65b64-1a08-4e6a-b6ea-5f878614c5f9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+228,Was this last moment of care finally over?,other_figures_of_speech,Run: 0ed65b64-1a08-4e6a-b6ea-5f878614c5f9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+229,How did my muscles feel after the exam?,other_figures_of_speech,Run: 0ed65b64-1a08-4e6a-b6ea-5f878614c5f9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+230,Was the waiting room noise really drowning out my thoughts?,other_figures_of_speech,Run: 0ed65b64-1a08-4e6a-b6ea-5f878614c5f9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+231,The patch on my forearm burned and burned and burned while the nurse pressed and pressed.,other_figures_of_speech,Run: e915c48c-6083-4517-a735-51dcc88014e8; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+232,My ears tingled and tingled and tingled as the nurse said and the monitor chimed.,other_figures_of_speech,Run: e915c48c-6083-4517-a735-51dcc88014e8; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+233,My hands itched and itched and itched while the nurse tied my wristband and the band tightened.,other_figures_of_speech,Run: e915c48c-6083-4517-a735-51dcc88014e8; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+234,The needle hummed and hummed and hummed as my palm throbbed and throbbed.,other_figures_of_speech,Run: e915c48c-6083-4517-a735-51dcc88014e8; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+235,My chest tightened and tightened and tightened while the nurse breathed and breathed.,other_figures_of_speech,Run: e915c48c-6083-4517-a735-51dcc88014e8; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+236,My stomach gurgled and gurgled and gurgled as the nurse asked and the questions swirled.,other_figures_of_speech,Run: e915c48c-6083-4517-a735-51dcc88014e8; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+237,The IV line felt cold and cold and cold while the nurse checked and checked.,other_figures_of_speech,Run: e915c48c-6083-4517-a735-51dcc88014e8; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+238,My ears buzzed and buzzed and buzzed while the nurse smiled and smiled.,other_figures_of_speech,Run: e915c48c-6083-4517-a735-51dcc88014e8; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+239,My skin itched and itched and itched while the nurse washed my face and the water dripped.,other_figures_of_speech,Run: e915c48c-6083-4517-a735-51dcc88014e8; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+240,My mind raced and raced and raced as the nurse said and the words piled.,other_figures_of_speech,Run: e915c48c-6083-4517-a735-51dcc88014e8; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+241,shivering sweating shaking I gripped the bedrail.,other_figures_of_speech,Run: 735e63e3-0172-401c-9c1d-fc8384cf1981; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+242,burning eyes tight temples sour stomach kept me awake.,other_figures_of_speech,Run: 735e63e3-0172-401c-9c1d-fc8384cf1981; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+243,fever dizziness nausea blurred vision.,other_figures_of_speech,Run: 735e63e3-0172-401c-9c1d-fc8384cf1981; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+244,tight chest sharp pain nausea.,other_figures_of_speech,Run: 735e63e3-0172-401c-9c1d-fc8384cf1981; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+245,sharp nose cold shivering.,other_figures_of_speech,Run: 735e63e3-0172-401c-9c1d-fc8384cf1981; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+246,clipboards badges buzzers crowded the intake counter.,other_figures_of_speech,Run: 735e63e3-0172-401c-9c1d-fc8384cf1981; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+247,shivering cold fever dizziness.,other_figures_of_speech,Run: 735e63e3-0172-401c-9c1d-fc8384cf1981; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+248,sharp throb ear ringing.,other_figures_of_speech,Run: 735e63e3-0172-401c-9c1d-fc8384cf1981; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+249,forms clipboards badges buzzers crowded the intake counter.,other_figures_of_speech,Run: 735e63e3-0172-401c-9c1d-fc8384cf1981; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+250,sharp pressure deep pain.,other_figures_of_speech,Run: 735e63e3-0172-401c-9c1d-fc8384cf1981; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+251,Was the intake form really needed when my hands were trembling?,other_figures_of_speech,Run: e74fa5ba-c515-4b04-8956-ab8f7e737b0f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+252,Was the callback coming while I kept checking my phone?,other_figures_of_speech,Run: e74fa5ba-c515-4b04-8956-ab8f7e737b0f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+253,Was I allowed to leave at discharge when my ride is still across town?,other_figures_of_speech,Run: e74fa5ba-c515-4b04-8956-ab8f7e737b0f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+254,Was my headache starting while I waited for the nurse?,other_figures_of_speech,Run: e74fa5ba-c515-4b04-8956-ab8f7e737b0f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+255,Was the pain level still high when the doctor arrived?,other_figures_of_speech,Run: e74fa5ba-c515-4b04-8956-ab8f7e737b0f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+256,Was I supposed to take another dose before I left?,other_figures_of_speech,Run: e74fa5ba-c515-4b04-8956-ab8f7e737b0f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+257,Was my arm still tingling after the procedure?,other_figures_of_speech,Run: e74fa5ba-c515-4b04-8956-ab8f7e737b0f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+258,Was the appointment at 10 am or did it get moved?,other_figures_of_speech,Run: e74fa5ba-c515-4b04-8956-ab8f7e737b0f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+259,Was the blood pressure reading normal when I got home?,other_figures_of_speech,Run: e74fa5ba-c515-4b04-8956-ab8f7e737b0f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+260,Was my foot numb after the heel lift?,other_figures_of_speech,Run: e74fa5ba-c515-4b04-8956-ab8f7e737b0f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+261,"Shivering, sweating, shaking I gripped the bedrail.",other_figures_of_speech,Run: b16205eb-17ac-4552-a2a3-c5561310392b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+262,"Tingly lips, tight throat, rapid pulse I swallowed silence.",other_figures_of_speech,Run: b16205eb-17ac-4552-a2a3-c5561310392b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+263,"Burning knees, aching back, cold hands I pressed the blanket.",other_figures_of_speech,Run: b16205eb-17ac-4552-a2a3-c5561310392b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+264,"Cold sweat, racing thoughts, shaky hands I whispered my name.",other_figures_of_speech,Run: b16205eb-17ac-4552-a2a3-c5561310392b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+265,"Warm flush, heavy chest, sudden dizziness I dropped my phone.",other_figures_of_speech,Run: b16205eb-17ac-4552-a2a3-c5561310392b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+266,"Sharp pain, fluttering stomach, burning throat I clutched the sheet.",other_figures_of_speech,Run: b16205eb-17ac-4552-a2a3-c5561310392b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+267,"Numbness, tingling fingers, restless legs I fumbled the phone.",other_figures_of_speech,Run: b16205eb-17ac-4552-a2a3-c5561310392b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+268,"Heat wave, tight lips, jittery voice I grabbed the blanket.",other_figures_of_speech,Run: b16205eb-17ac-4552-a2a3-c5561310392b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+269,"Cold shock, pounding heart, blurred vision I dropped my keys.",other_figures_of_speech,Run: b16205eb-17ac-4552-a2a3-c5561310392b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+270,"Burning eyes, tight temples, sour stomach I stayed awake.",other_figures_of_speech,Run: b16205eb-17ac-4552-a2a3-c5561310392b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+271,My stiff knee moved like a rusted hinge after the bus ride.,other_figures_of_speech,Run: a0b3c58b-bd23-455b-8006-9cecdbd09934; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+272,Cold sweat gathered on my palms as fast as dew on a window.,other_figures_of_speech,Run: a0b3c58b-bd23-455b-8006-9cecdbd09934; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+273,The IV drip fell as slowly as drops from a garden hose.,other_figures_of_speech,Run: a0b3c58b-bd23-455b-8006-9cecdbd09934; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+274,The beeping monitor sounded like a distant train whistle at night.,other_figures_of_speech,Run: a0b3c58b-bd23-455b-8006-9cecdbd09934; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+275,The pressure of the pillow felt like a soft blanket pressed under my ear.,other_figures_of_speech,Run: a0b3c58b-bd23-455b-8006-9cecdbd09934; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+276,My heart pounded like a bird trapped in a glass jar.,other_figures_of_speech,Run: a0b3c58b-bd23-455b-8006-9cecdbd09934; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+277,The cool water washed my face as steadily as rain on a tin roof.,other_figures_of_speech,Run: a0b3c58b-bd23-455b-8006-9cecdbd09934; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+278,The sharp sting of the needle was sharp like a lightning bolt.,other_figures_of_speech,Run: a0b3c58b-bd23-455b-8006-9cecdbd09934; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+279,My breath came in waves as gently as waves on a calm sea.,other_figures_of_speech,Run: a0b3c58b-bd23-455b-8006-9cecdbd09934; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+280,The gentle hand on my shoulder was warm like a sunrise on skin.,other_figures_of_speech,Run: a0b3c58b-bd23-455b-8006-9cecdbd09934; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+281,The waiting room was not exactly peaceful during the monitor alarm.,other_figures_of_speech,Run: b8676695-3275-4568-a870-96a986e8f223; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+282,Skipping breakfast did not improve the nausea.,other_figures_of_speech,Run: b8676695-3275-4568-a870-96a986e8f223; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+283,That blood draw was no minor pinch.,other_figures_of_speech,Run: b8676695-3275-4568-a870-96a986e8f223; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+284,The IV line did not cause a major jolt.,other_figures_of_speech,Run: b8676695-3275-4568-a870-96a986e8f223; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+285,The pain I felt was not particularly sharp.,other_figures_of_speech,Run: b8676695-3275-4568-a870-96a986e8f223; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+286,The pressure on my arm felt not exactly heavy.,other_figures_of_speech,Run: b8676695-3275-4568-a870-96a986e8f223; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+287,The cold spot on my cheek was not especially alarming.,other_figures_of_speech,Run: b8676695-3275-4568-a870-96a986e8f223; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+288,The tingling in my fingertips was no minor surprise.,other_figures_of_speech,Run: b8676695-3275-4568-a870-96a986e8f223; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+289,The pressure of the mask felt not particularly tight.,other_figures_of_speech,Run: b8676695-3275-4568-a870-96a986e8f223; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+290,The brief sting of the thermometer was not exactly sharp.,other_figures_of_speech,Run: b8676695-3275-4568-a870-96a986e8f223; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+291,The hallway lights flickered for a million seconds before I left the room.,other_figures_of_speech,Run: 7db423b3-4ef2-4faa-97f6-7cfb05d0dfcf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+292,My scalp ached for ten thousand days straight.,other_figures_of_speech,Run: 7db423b3-4ef2-4faa-97f6-7cfb05d0dfcf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+293,The clock ticked one hundred million times while I waited.,other_figures_of_speech,Run: 7db423b3-4ef2-4faa-97f6-7cfb05d0dfcf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+294,The echo of my voice bounced back twenty billion times.,other_figures_of_speech,Run: 7db423b3-4ef2-4faa-97f6-7cfb05d0dfcf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+295,My fingers trembled for a duration of two thousand eight hundred hours.,other_figures_of_speech,Run: 7db423b3-4ef2-4faa-97f6-7cfb05d0dfcf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+296,The pain spread across my body in a queue of one trillion spikes.,other_figures_of_speech,Run: 7db423b3-4ef2-4faa-97f6-7cfb05d0dfcf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+297,The medically induced pressure lasted an impossible eight hundred million seconds.,other_figures_of_speech,Run: 7db423b3-4ef2-4faa-97f6-7cfb05d0dfcf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+298,I counted the breaths at five million per minute.,other_figures_of_speech,Run: 7db423b3-4ef2-4faa-97f6-7cfb05d0dfcf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+299,The hallway stretched beyond a billion feet before the door opened.,other_figures_of_speech,Run: 7db423b3-4ef2-4faa-97f6-7cfb05d0dfcf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+300,My heart hammered one hundred thousand beats as the room filled with noise.,other_figures_of_speech,Run: 7db423b3-4ef2-4faa-97f6-7cfb05d0dfcf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+301,"I am warm, yet my skin feels frostbitten.",other_figures_of_speech,Run: aeb340a1-4aec-4dfc-b957-6628a9dbc19a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+302,"My pulse thunders, yet the room is silent.",other_figures_of_speech,Run: aeb340a1-4aec-4dfc-b957-6628a9dbc19a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+303,"My tongue tastes sweet, yet my mouth burns.",other_figures_of_speech,Run: aeb340a1-4aec-4dfc-b957-6628a9dbc19a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+304,"I am heavy, yet my head feels light.",other_figures_of_speech,Run: aeb340a1-4aec-4dfc-b957-6628a9dbc19a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+305,"The pain is sharp, yet the touch is dull.",other_figures_of_speech,Run: aeb340a1-4aec-4dfc-b957-6628a9dbc19a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+306,"I feel empty, yet the void swells.",other_figures_of_speech,Run: aeb340a1-4aec-4dfc-b957-6628a9dbc19a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+307,"My breath is shallow, yet the air rushes past.",other_figures_of_speech,Run: aeb340a1-4aec-4dfc-b957-6628a9dbc19a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+308,"My eyes close, yet I cannot see darkness.",other_figures_of_speech,Run: aeb340a1-4aec-4dfc-b957-6628a9dbc19a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+309,"My stomach empties, yet my belly churns.",other_figures_of_speech,Run: aeb340a1-4aec-4dfc-b957-6628a9dbc19a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+310,"I am awake, yet my mind drifts into sleep.",other_figures_of_speech,Run: aeb340a1-4aec-4dfc-b957-6628a9dbc19a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+311,The waiting room was not exactly peaceful during the monitor alarm.,other_figures_of_speech,Run: 5fc37e8a-41aa-43f9-9b96-2b865691c95b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+312,Skipping breakfast did not improve the nausea.,other_figures_of_speech,Run: 5fc37e8a-41aa-43f9-9b96-2b865691c95b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+313,That blood draw was no minor pinch.,other_figures_of_speech,Run: 5fc37e8a-41aa-43f9-9b96-2b865691c95b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+314,My temperature reading was not particularly high.,other_figures_of_speech,Run: 5fc37e8a-41aa-43f9-9b96-2b865691c95b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+315,The IV line was not particularly cold.,other_figures_of_speech,Run: 5fc37e8a-41aa-43f9-9b96-2b865691c95b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+316,The drip was not exactly hot.,other_figures_of_speech,Run: 5fc37e8a-41aa-43f9-9b96-2b865691c95b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+317,The nurse's touch was no minor reassurance.,other_figures_of_speech,Run: 5fc37e8a-41aa-43f9-9b96-2b865691c95b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+318,The examination room light was not exactly blinding.,other_figures_of_speech,Run: 5fc37e8a-41aa-43f9-9b96-2b865691c95b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+319,The waiting area smelled not particularly sterile.,other_figures_of_speech,Run: 5fc37e8a-41aa-43f9-9b96-2b865691c95b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+320,The stethoscope click was not particularly loud.,other_figures_of_speech,Run: 5fc37e8a-41aa-43f9-9b96-2b865691c95b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+321,The blood draw felt no minor.,other_figures_of_speech,Run: b2b2af63-47ed-4e1d-b54e-b9b0c8eb446e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+322,The waiting room was not exactly peaceful during the monitor alarm.,other_figures_of_speech,Run: b2b2af63-47ed-4e1d-b54e-b9b0c8eb446e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+323,The nausea lingered but was not particularly bad.,other_figures_of_speech,Run: b2b2af63-47ed-4e1d-b54e-b9b0c8eb446e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+324,My headache wasn't particularly bad for ten hours.,other_figures_of_speech,Run: b2b2af63-47ed-4e1d-b54e-b9b0c8eb446e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+325,The monitor beep was not exactly loud.,other_figures_of_speech,Run: b2b2af63-47ed-4e1d-b54e-b9b0c8eb446e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+326,The nurse's touch didn't feel particularly sharp.,other_figures_of_speech,Run: b2b2af63-47ed-4e1d-b54e-b9b0c8eb446e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+327,The IV line didn't cause any minor sting.,other_figures_of_speech,Run: b2b2af63-47ed-4e1d-b54e-b9b0c8eb446e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+328,The waiting room temperature was not exactly warm.,other_figures_of_speech,Run: b2b2af63-47ed-4e1d-b54e-b9b0c8eb446e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+329,The silence in the exam room was no minor.,other_figures_of_speech,Run: b2b2af63-47ed-4e1d-b54e-b9b0c8eb446e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+330,"The moment the monitor alarm sounded, the room wasn't exactly calm.",other_figures_of_speech,Run: b2b2af63-47ed-4e1d-b54e-b9b0c8eb446e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+331,"I felt the burn, I felt the burn, I felt the burn.",other_figures_of_speech,Run: fe6827e8-55ad-4d16-a001-2efbd7e36bee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+332,"I felt the ache, I felt the ache, I felt the ache.",other_figures_of_speech,Run: fe6827e8-55ad-4d16-a001-2efbd7e36bee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+333,"I asked for water, I asked for water, I asked for water.",other_figures_of_speech,Run: fe6827e8-55ad-4d16-a001-2efbd7e36bee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+334,"I pressed my hand, I pressed my hand, I pressed my hand.",other_figures_of_speech,Run: fe6827e8-55ad-4d16-a001-2efbd7e36bee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+335,"I waited for relief, I waited for relief, I waited for relief.",other_figures_of_speech,Run: fe6827e8-55ad-4d16-a001-2efbd7e36bee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+336,"I watched the clock, I watched the clock, I watched the clock.",other_figures_of_speech,Run: fe6827e8-55ad-4d16-a001-2efbd7e36bee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+337,"I heard the beep, I heard the beep, I heard the beep.",other_figures_of_speech,Run: fe6827e8-55ad-4d16-a001-2efbd7e36bee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+338,"I smelled the soap, I smelled the soap, I smelled the soap.",other_figures_of_speech,Run: fe6827e8-55ad-4d16-a001-2efbd7e36bee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+339,"I remembered yesterday, I remembered yesterday, I remembered yesterday.",other_figures_of_speech,Run: fe6827e8-55ad-4d16-a001-2efbd7e36bee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+340,"I closed my eyes, I closed my eyes, I closed my eyes.",other_figures_of_speech,Run: fe6827e8-55ad-4d16-a001-2efbd7e36bee; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+341,My chest was not particularly tight during the beeping monitor.,other_figures_of_speech,Run: e6ea8db9-c633-4172-8dec-9f08611e4d9d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+342,The blood draw was no minor sting.,other_figures_of_speech,Run: e6ea8db9-c633-4172-8dec-9f08611e4d9d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+343,The IV drip was no minor ache.,other_figures_of_speech,Run: e6ea8db9-c633-4172-8dec-9f08611e4d9d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+344,My throat was not particularly scratchy after the cough.,other_figures_of_speech,Run: e6ea8db9-c633-4172-8dec-9f08611e4d9d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+345,The nurse's hand was not particularly cold during the exam.,other_figures_of_speech,Run: e6ea8db9-c633-4172-8dec-9f08611e4d9d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+346,My left foot felt warm while the ice pack stayed cold.,other_figures_of_speech,Run: 2a7e3d51-e97b-44a5-ae48-cdbe0f9661a9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+347,"The doctor said my heart was pounding, but I heard nothing.",other_figures_of_speech,Run: 2a7e3d51-e97b-44a5-ae48-cdbe0f9661a9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+348,"I thought my stomach was empty, yet the food was still in me.",other_figures_of_speech,Run: 2a7e3d51-e97b-44a5-ae48-cdbe0f9661a9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+349,"The waiting room light was bright, yet the room felt dim.",other_figures_of_speech,Run: 2a7e3d51-e97b-44a5-ae48-cdbe0f9661a9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+350,"My breath felt steady, though I could not remember breathing.",other_figures_of_speech,Run: 2a7e3d51-e97b-44a5-ae48-cdbe0f9661a9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+351,My neck tingled like a buzzing bee after the long shift,other_figures_of_speech,Run: a3b064d9-f14b-49cd-a3b1-3d164b0e1bbd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+352,The bandage felt warm as a sunlit stone,other_figures_of_speech,Run: a3b064d9-f14b-49cd-a3b1-3d164b0e1bbd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+353,The IV line dropped like a tiny rain on my arm,other_figures_of_speech,Run: a3b064d9-f14b-49cd-a3b1-3d164b0e1bbd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+354,My heart raced as fast as a drum during the check-up,other_figures_of_speech,Run: a3b064d9-f14b-49cd-a3b1-3d164b0e1bbd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+355,The IV drip fell as slowly as a leaf falling in winter,other_figures_of_speech,Run: a3b064d9-f14b-49cd-a3b1-3d164b0e1bbd; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+356,"I was cold, yet the blanket burned my skin.",other_figures_of_speech,Run: a31c0c2e-5ee6-4347-b2cd-9641e195e916; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+357,"My chest felt light, though my heart hammered.",other_figures_of_speech,Run: a31c0c2e-5ee6-4347-b2cd-9641e195e916; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+358,"The pain was sharp, but the bandage left me numb.",other_figures_of_speech,Run: a31c0c2e-5ee6-4347-b2cd-9641e195e916; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+359,"I was dizzy, yet I could see the ceiling.",other_figures_of_speech,Run: a31c0c2e-5ee6-4347-b2cd-9641e195e916; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+360,"My breath was quick, while my lungs stayed heavy.",other_figures_of_speech,Run: a31c0c2e-5ee6-4347-b2cd-9641e195e916; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+361,My headache lasted a million minutes before it finally faded.,other_figures_of_speech,Run: 41637d54-d526-4add-92b2-d6a906ba5eab; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+362,I counted a thousand throbs in that single second.,other_figures_of_speech,Run: 41637d54-d526-4add-92b2-d6a906ba5eab; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+363,The clinic hummed with a volume that drowned the street.,other_figures_of_speech,Run: 41637d54-d526-4add-92b2-d6a906ba5eab; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+364,My nausea echoed a thousand times.,other_figures_of_speech,Run: 41637d54-d526-4add-92b2-d6a906ba5eab; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+365,The room felt so big my thoughts filled it.,other_figures_of_speech,Run: 41637d54-d526-4add-92b2-d6a906ba5eab; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+366,"The doctor held my wrist steady, but my pulse thudded louder than usual.",other_figures_of_speech,Run: 191f692a-f524-49e4-b6ef-28ffac4a558e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+367,"I asked about my pain, yet the thermometer felt hot against my skin.",other_figures_of_speech,Run: 191f692a-f524-49e4-b6ef-28ffac4a558e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+368,"The nurse adjusted my blanket, though my neck ached from the stretch.",other_figures_of_speech,Run: 191f692a-f524-49e4-b6ef-28ffac4a558e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+369,"When I lifted the cup, my fingers trembled from the cold, but my eyes stayed open.",other_figures_of_speech,Run: 191f692a-f524-49e4-b6ef-28ffac4a558e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+370,"The chart recorded my temperature, yet I could still feel the weight of the bandage.",other_figures_of_speech,Run: 191f692a-f524-49e4-b6ef-28ffac4a558e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+371,Was this intake form really the cause of my shaking fingers?,other_figures_of_speech,Run: 2e5ac4ed-c027-48a1-bbd2-7599ad130091; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+372,Did the callback ever come while I kept checking my phone?,other_figures_of_speech,Run: 2e5ac4ed-c027-48a1-bbd2-7599ad130091; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+373,How am I meant to leave at discharge when my ride is still across town?,other_figures_of_speech,Run: 2e5ac4ed-c027-48a1-bbd2-7599ad130091; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+374,How does this pain check feel a constant dull ache?,other_figures_of_speech,Run: 2e5ac4ed-c027-48a1-bbd2-7599ad130091; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+375,Was my fatigue really the reason I missed the appointment?,other_figures_of_speech,Run: 2e5ac4ed-c027-48a1-bbd2-7599ad130091; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+376,Was my hand still tingling when the nurse touched it?,other_figures_of_speech,Run: 0cfbca7e-7437-424b-9b7f-3a64dab5c94f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+377,Was I supposed to hear anything while I waited for the callback?,other_figures_of_speech,Run: 0cfbca7e-7437-424b-9b7f-3a64dab5c94f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+378,How am I meant to leave at discharge when my ride is still across town?,other_figures_of_speech,Run: 0cfbca7e-7437-424b-9b7f-3a64dab5c94f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+379,Was the pain really better when I took the pill?,other_figures_of_speech,Run: 0cfbca7e-7437-424b-9b7f-3a64dab5c94f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+380,Was I still feeling the ache when I walked to the car?,other_figures_of_speech,Run: 0cfbca7e-7437-424b-9b7f-3a64dab5c94f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: rhetorical-question
+381,"Shivering, sweating, shaking, I clamped the rail.",other_figures_of_speech,Run: 4cf3198d-8136-49ee-aad5-99615872f365; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+382,"Burning eyes, tight temples, sour stomach, I kept awake.",other_figures_of_speech,Run: 4cf3198d-8136-49ee-aad5-99615872f365; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+383,"Cold hands, numb palms, I gripped the blanket.",other_figures_of_speech,Run: 4cf3198d-8136-49ee-aad5-99615872f365; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+384,"Pounding heart, racing thoughts, I left the room.",other_figures_of_speech,Run: 4cf3198d-8136-49ee-aad5-99615872f365; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+385,"Throbbing back, aching shoulders, I turned toward you.",other_figures_of_speech,Run: 4cf3198d-8136-49ee-aad5-99615872f365; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+386,The waiting room was not exactly peaceful during the monitor alarm.,other_figures_of_speech,Run: 4d69623e-65fd-41fc-bf61-6015ba945362; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+387,Skipping breakfast did not improve the nausea.,other_figures_of_speech,Run: 4d69623e-65fd-41fc-bf61-6015ba945362; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+388,That blood draw was no minor pinch.,other_figures_of_speech,Run: 4d69623e-65fd-41fc-bf61-6015ba945362; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+389,The IV line felt not particularly cold against my skin.,other_figures_of_speech,Run: 4d69623e-65fd-41fc-bf61-6015ba945362; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+390,The pain after the shot is no minor throb.,other_figures_of_speech,Run: 4d69623e-65fd-41fc-bf61-6015ba945362; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+391,The pain echoed inside my temple for a million seconds.,other_figures_of_speech,Run: 4b76c96f-ac68-4d47-bfe3-8f7621c471a5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+392,My skin ticked with a thousand whispers that never stopped.,other_figures_of_speech,Run: 4b76c96f-ac68-4d47-bfe3-8f7621c471a5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+393,The ache pressed on my leg for a thousand miles of silence.,other_figures_of_speech,Run: 4b76c96f-ac68-4d47-bfe3-8f7621c471a5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+394,The doctor’s voice rang in my ears for three hundred years.,other_figures_of_speech,Run: 4b76c96f-ac68-4d47-bfe3-8f7621c471a5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+395,My heart hammered a thousand times before the first breath.,other_figures_of_speech,Run: 4b76c96f-ac68-4d47-bfe3-8f7621c471a5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: hyperbole
+396,My chest ached but the nurse's touch felt warm.,other_figures_of_speech,Run: 048e0ecf-6994-4163-8d48-e1bca608787c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+397,I could recite my medication list yet the numbers blurred in my mind.,other_figures_of_speech,Run: 048e0ecf-6994-4163-8d48-e1bca608787c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+398,The cuff tightened though I whispered I was fine.,other_figures_of_speech,Run: 048e0ecf-6994-4163-8d48-e1bca608787c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+399,My throat tightened but the silence in the room felt heavy.,other_figures_of_speech,Run: 048e0ecf-6994-4163-8d48-e1bca608787c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+400,The IV line slipped yet my hand remained steady.,other_figures_of_speech,Run: 048e0ecf-6994-4163-8d48-e1bca608787c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: antithesis
+401,My hand tingled like a buzzing bee when the needle entered.,other_figures_of_speech,Run: 289f82c1-aaa0-4308-afde-72dc72229b26; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+402,My throat closed like a book shut at midnight.,other_figures_of_speech,Run: 289f82c1-aaa0-4308-afde-72dc72229b26; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+403,The IV drip fell as slowly as a clock's tick.,other_figures_of_speech,Run: 289f82c1-aaa0-4308-afde-72dc72229b26; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+404,The IV pump hissed like wind through dry reeds.,other_figures_of_speech,Run: 289f82c1-aaa0-4308-afde-72dc72229b26; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+405,My knee throbbed like a drum after the fall.,other_figures_of_speech,Run: 289f82c1-aaa0-4308-afde-72dc72229b26; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: simile
+406,I felt cold and shivery and heavy and tired.,other_figures_of_speech,Run: 36b4d657-3295-4ce3-8ca3-aa6359cb6629; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+407,The nurse brought water and gauze and fresh tape and new instructions.,other_figures_of_speech,Run: 36b4d657-3295-4ce3-8ca3-aa6359cb6629; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+408,My pulse hammered and thudded and fluttered.,other_figures_of_speech,Run: 36b4d657-3295-4ce3-8ca3-aa6359cb6629; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+409,I gathered my coat and my papers and the prescription and my charger.,other_figures_of_speech,Run: 36b4d657-3295-4ce3-8ca3-aa6359cb6629; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+410,The pain check was sharp and dull and burning and lingering,other_figures_of_speech,Run: 36b4d657-3295-4ce3-8ca3-aa6359cb6629; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: polysyndeton
+411,I felt warm and cold at the same time while the nurse adjusted my arm.,other_figures_of_speech,Run: d01b0a23-b032-4850-ba2f-e915a6221d47; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+412,My throat ached sharp yet soothed by the gentle touch.,other_figures_of_speech,Run: d01b0a23-b032-4850-ba2f-e915a6221d47; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+413,The bandage pressed deep but left my skin feeling light.,other_figures_of_speech,Run: d01b0a23-b032-4850-ba2f-e915a6221d47; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+414,I heard a quiet hum that sounded empty inside my ears.,other_figures_of_speech,Run: d01b0a23-b032-4850-ba2f-e915a6221d47; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+415,The pillow held me up yet I felt weightless beneath it.,other_figures_of_speech,Run: d01b0a23-b032-4850-ba2f-e915a6221d47; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+416,"I asked for water, I asked for a blanket, I asked for the light to fade.",other_figures_of_speech,Run: 39be8a35-04eb-4ea4-adf1-66977a14420f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+417,"I felt the pinch, I felt the tug, I felt the silence.",other_figures_of_speech,Run: 39be8a35-04eb-4ea4-adf1-66977a14420f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+418,"I waited, I waited, I waited for the shift.",other_figures_of_speech,Run: 39be8a35-04eb-4ea4-adf1-66977a14420f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+419,"I breathed, I breathed, I breathed through the ache.",other_figures_of_speech,Run: 39be8a35-04eb-4ea4-adf1-66977a14420f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+420,"I sighed, I sighed, I sighed as the room settled.",other_figures_of_speech,Run: 39be8a35-04eb-4ea4-adf1-66977a14420f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+421,The monitor alarm did not exactly calm me.,other_figures_of_speech,Run: fc24f23f-c3a8-4b88-8a91-dd0a31606116; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+422,The IV line felt not particularly sharp when it was inserted.,other_figures_of_speech,Run: fc24f23f-c3a8-4b88-8a91-dd0a31606116; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+423,The blood draw was no minor pinch.,other_figures_of_speech,Run: fc24f23f-c3a8-4b88-8a91-dd0a31606116; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+424,The waiting room was not particularly quiet after the call.,other_figures_of_speech,Run: fc24f23f-c3a8-4b88-8a91-dd0a31606116; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+425,The needle’s sting did not exactly linger after the shot.,other_figures_of_speech,Run: fc24f23f-c3a8-4b88-8a91-dd0a31606116; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+426,"Shivering, sweating, shaking, I gripped the bedrail.",other_figures_of_speech,Run: 787ca011-82d2-4cca-8487-096d1607a9b9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+427,"Burning eyes, tight temples, sour stomach kept me awake.",other_figures_of_speech,Run: 787ca011-82d2-4cca-8487-096d1607a9b9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+428,"Cold hands, rapid pulse, trembling voice I clutched the blanket.",other_figures_of_speech,Run: 787ca011-82d2-4cca-8487-096d1607a9b9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+429,"Burning throat, hollow chest, sharp cough I inhaled the antiseptic.",other_figures_of_speech,Run: 787ca011-82d2-4cca-8487-096d1607a9b9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+430,"Twitching legs, pounding heart, sharp pain I lay on the exam table.",other_figures_of_speech,Run: 787ca011-82d2-4cca-8487-096d1607a9b9; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: asyndeton
+431,I felt warm while the room stayed ice-cold.,other_figures_of_speech,Run: dd04969e-77f8-4832-9e60-b4de1ba171fc; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+432,My heartbeat slowed but I felt it racing.,other_figures_of_speech,Run: dd04969e-77f8-4832-9e60-b4de1ba171fc; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+433,The blanket hugged my skin and left me shivering.,other_figures_of_speech,Run: dd04969e-77f8-4832-9e60-b4de1ba171fc; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+434,My stomach thumped and felt hollow at once.,other_figures_of_speech,Run: dd04969e-77f8-4832-9e60-b4de1ba171fc; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+435,The clock ticked while I watched it stop.,other_figures_of_speech,Run: dd04969e-77f8-4832-9e60-b4de1ba171fc; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: paradox
+436,"The monitor alarm was not exactly shocking, just a steady beep.",other_figures_of_speech,Run: 84cb452b-8a6c-4550-886c-128556abe86d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+437,"Waiting felt not particularly calm, though I hoped it would be.",other_figures_of_speech,Run: 84cb452b-8a6c-4550-886c-128556abe86d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+438,"That blood draw was no minor pinch, just a brief squeeze.",other_figures_of_speech,Run: 84cb452b-8a6c-4550-886c-128556abe86d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+439,"My skin prick was not particularly sharp, more of a coolness.",other_figures_of_speech,Run: 84cb452b-8a6c-4550-886c-128556abe86d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+440,"The IV line was not exactly cold, just a faint chill.",other_figures_of_speech,Run: 84cb452b-8a6c-4550-886c-128556abe86d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: litotes
+441,"I held my breath, I held my breath, I held my breath as the pain returned.",other_figures_of_speech,Run: 5a04bf24-7a4e-4319-ac36-cffffba23ae6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+442,"I asked for water, I asked for water, I asked for water while the room stayed dim.",other_figures_of_speech,Run: 5a04bf24-7a4e-4319-ac36-cffffba23ae6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+443,"I felt the weight, I felt the weight, I felt the weight as the bandage settled.",other_figures_of_speech,Run: 5a04bf24-7a4e-4319-ac36-cffffba23ae6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+444,"I whispered please, I whispered please, I whispered please as the clock ticked.",other_figures_of_speech,Run: 5a04bf24-7a4e-4319-ac36-cffffba23ae6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+445,"I touched the cold, I touched the cold, I touched the cold as the night fell.",other_figures_of_speech,Run: 5a04bf24-7a4e-4319-ac36-cffffba23ae6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+446,"At each check, I named the ache; At each check, I shifted position; At each check, I waited for relief.",other_figures_of_speech,Run: 52be7056-86db-439e-9398-39d51d0f9a1b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+447,"At each call, I asked for water; At each call, I asked for the blanket; At each call, I waited for the lights to dim.",other_figures_of_speech,Run: 52be7056-86db-439e-9398-39d51d0f9a1b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+448,"At each touch, I named the warmth; At each touch, I shifted my arm; At each touch, I waited for the feeling to fade.",other_figures_of_speech,Run: 52be7056-86db-439e-9398-39d51d0f9a1b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+449,"At each glance, I asked for silence; At each glance, I asked for stillness; At each glance, I waited for the room to settle.",other_figures_of_speech,Run: 52be7056-86db-439e-9398-39d51d0f9a1b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition
+450,"At each breath, I named the tightness; At each breath, I shifted my focus; At each breath, I waited for the pressure to ease.",other_figures_of_speech,Run: 52be7056-86db-439e-9398-39d51d0f9a1b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: repetition

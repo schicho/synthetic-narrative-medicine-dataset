@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-MODEL="${MODEL:-meta-llama-3.1-8b-instruct}"
-COUNT=10
-RUNS=50
+MODEL="${MODEL:-nvidia/nemotron-3-nano-4b}"
+COUNT=5
+RUNS=100
 OUT_DIR="data"
 CATEGORIES=(
   "metaphor"
@@ -14,6 +14,7 @@ CATEGORIES=(
 MODEL_SLUG="${MODEL//\//_}"
 MODEL_DIR="${OUT_DIR}/${MODEL_SLUG}"
 TIMESTAMP="$(date +%Y%m%d_%H%M%S)"
+
 
 mkdir -p "$MODEL_DIR"
 

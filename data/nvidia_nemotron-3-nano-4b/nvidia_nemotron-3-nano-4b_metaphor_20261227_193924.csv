@@ -1,0 +1,501 @@
+ID,Phrase,Category,Notes
+1,Anxiety knotted my stomach into a leaden rope.,metaphor,Run: dc298abf-01e9-4136-9393-561c7269f9d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+2,"A sharp ache chewed through my knee, splintered wire.",metaphor,Run: dc298abf-01e9-4136-9393-561c7269f9d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+3,My breath came out ragged and paper-thin.,metaphor,Run: dc298abf-01e9-4136-9393-561c7269f9d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+4,"I felt a bruised, heavy silence in my chest.",metaphor,Run: dc298abf-01e9-4136-9393-561c7269f9d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+5,My legs turned to wet concrete on the stairs.,metaphor,Run: dc298abf-01e9-4136-9393-561c7269f9d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+6,The fever pressed a hot palm against my forehead.,metaphor,Run: dc298abf-01e9-4136-9393-561c7269f9d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+7,A low static hummed behind my eyes.,metaphor,Run: dc298abf-01e9-4136-9393-561c7269f9d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+8,My lungs fought to pull air through a straw.,metaphor,Run: dc298abf-01e9-4136-9393-561c7269f9d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+9,"A tinny, frayed ache pulled at my jaw.",metaphor,Run: dc298abf-01e9-4136-9393-561c7269f9d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+10,Cold dizziness swirled water off a leaf.,metaphor,Run: dc298abf-01e9-4136-9393-561c7269f9d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+11,Anxiety knotted my stomach.,metaphor,Run: 43daba71-d935-45b7-a844-056d07f63407; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+12,My breath came out ragged and paper-thin.,metaphor,Run: 43daba71-d935-45b7-a844-056d07f63407; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+13,I felt a bruised heavy silence in my chest.,metaphor,Run: 43daba71-d935-45b7-a844-056d07f63407; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+14,My legs turned to wet concrete on the stairs.,metaphor,Run: 43daba71-d935-45b7-a844-056d07f63407; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+15,The fever pressed a hot palm against my forehead.,metaphor,Run: 43daba71-d935-45b7-a844-056d07f63407; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+16,A low static hummed behind my eyes.,metaphor,Run: 43daba71-d935-45b7-a844-056d07f63407; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+17,My lungs fought to pull air through a straw.,metaphor,Run: 43daba71-d935-45b7-a844-056d07f63407; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+18,Every cough sawed at my sternum.,metaphor,Run: 43daba71-d935-45b7-a844-056d07f63407; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+19,My pulse hammered a jackhammer in my throat.,metaphor,Run: 43daba71-d935-45b7-a844-056d07f63407; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+20,A sharp ache chewed through my knee.,metaphor,Run: 43daba71-d935-45b7-a844-056d07f63407; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+21,Anxiety knotted my stomach into a tight rope.,metaphor,Run: dd6d5b19-81f8-4a18-9814-e210893a2ce5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+22,My breath came out ragged and paper-thin.,metaphor,Run: dd6d5b19-81f8-4a18-9814-e210893a2ce5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+23,A sharp ache chewed through my knee.,metaphor,Run: dd6d5b19-81f8-4a18-9814-e210893a2ce5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+24,My legs turned to wet concrete on the stairs.,metaphor,Run: dd6d5b19-81f8-4a18-9814-e210893a2ce5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+25,The fever pressed a hot palm against my forehead.,metaphor,Run: dd6d5b19-81f8-4a18-9814-e210893a2ce5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+26,A low static hummed behind my eyes.,metaphor,Run: dd6d5b19-81f8-4a18-9814-e210893a2ce5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+27,"I felt a bruised, heavy silence in my chest.",metaphor,Run: dd6d5b19-81f8-4a18-9814-e210893a2ce5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+28,My lungs fought to pull air through a straw.,metaphor,Run: dd6d5b19-81f8-4a18-9814-e210893a2ce5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+29,A sudden cold seeped through my skin into ice.,metaphor,Run: dd6d5b19-81f8-4a18-9814-e210893a2ce5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+30,My heartbeat throbbed a drum in my chest.,metaphor,Run: dd6d5b19-81f8-4a18-9814-e210893a2ce5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+31,Anxiety knotted my stomach.,metaphor,Run: ff72b848-0a9e-42f0-840f-f2461786f83d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+32,A sharp ache chewed through my knee.,metaphor,Run: ff72b848-0a9e-42f0-840f-f2461786f83d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+33,My breath came out ragged and paper-thin.,metaphor,Run: ff72b848-0a9e-42f0-840f-f2461786f83d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+34,"I felt a bruised, heavy silence in my chest.",metaphor,Run: ff72b848-0a9e-42f0-840f-f2461786f83d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+35,My legs turned to wet concrete on the stairs.,metaphor,Run: ff72b848-0a9e-42f0-840f-f2461786f83d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+36,The fever pressed a hot palm against my forehead.,metaphor,Run: ff72b848-0a9e-42f0-840f-f2461786f83d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+37,A low static hummed behind my eyes.,metaphor,Run: ff72b848-0a9e-42f0-840f-f2461786f83d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+38,My lungs fought to pull air through a straw.,metaphor,Run: ff72b848-0a9e-42f0-840f-f2461786f83d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+39,Fog pooled behind my eyes.,metaphor,Run: ff72b848-0a9e-42f0-840f-f2461786f83d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+40,A cold wind whistled through my sinuses.,metaphor,Run: ff72b848-0a9e-42f0-840f-f2461786f83d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+41,Anxiety knotted my stomach.,metaphor,Run: 34df94e0-412b-4d9d-926d-43512b19c7ef; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+42,My breath came out ragged and paper-thin.,metaphor,Run: 34df94e0-412b-4d9d-926d-43512b19c7ef; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+43,A sharp ache chewed through my knee.,metaphor,Run: 34df94e0-412b-4d9d-926d-43512b19c7ef; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+44,My legs turned to wet concrete on the stairs.,metaphor,Run: 34df94e0-412b-4d9d-926d-43512b19c7ef; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+45,The fever pressed a hot palm against my forehead.,metaphor,Run: 34df94e0-412b-4d9d-926d-43512b19c7ef; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+46,A low static hummed behind my eyes.,metaphor,Run: 34df94e0-412b-4d9d-926d-43512b19c7ef; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+47,My lungs fought to pull air through a straw.,metaphor,Run: 34df94e0-412b-4d9d-926d-43512b19c7ef; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+48,Nausea coiled a rope around my throat.,metaphor,Run: 34df94e0-412b-4d9d-926d-43512b19c7ef; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+49,Fatigue made my mind a foggy screen.,metaphor,Run: 34df94e0-412b-4d9d-926d-43512b19c7ef; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+50,Dizziness spun a compass in my head,metaphor,Run: 34df94e0-412b-4d9d-926d-43512b19c7ef; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+51,Anxiety knotted my stomach.,metaphor,Run: 97255316-10d3-4675-9dc2-82fd600c343b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+52,My breath came out ragged and paper-thin.,metaphor,Run: 97255316-10d3-4675-9dc2-82fd600c343b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+53,My legs turned to wet concrete on the stairs.,metaphor,Run: 97255316-10d3-4675-9dc2-82fd600c343b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+54,The fever pressed a hot palm against my forehead.,metaphor,Run: 97255316-10d3-4675-9dc2-82fd600c343b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+55,A low static hummed behind my eyes.,metaphor,Run: 97255316-10d3-4675-9dc2-82fd600c343b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+56,My lungs fought to pull air through a straw.,metaphor,Run: 97255316-10d3-4675-9dc2-82fd600c343b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+57,Sandpaper lined my throat.,metaphor,Run: 97255316-10d3-4675-9dc2-82fd600c343b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+58,A sudden weight settled over my ribs.,metaphor,Run: 97255316-10d3-4675-9dc2-82fd600c343b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+59,My heart hammered my ribs.,metaphor,Run: 97255316-10d3-4675-9dc2-82fd600c343b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+60,The wind of nausea swirled in my chest.,metaphor,Run: 97255316-10d3-4675-9dc2-82fd600c343b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+61,Anxiety knotted my stomach.,metaphor,Run: 19c96b5b-abf6-4db3-b07a-eca4d4f001b6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+62,A sharp ache chewed through my knee.,metaphor,Run: 19c96b5b-abf6-4db3-b07a-eca4d4f001b6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+63,My breath came out ragged and paper-thin.,metaphor,Run: 19c96b5b-abf6-4db3-b07a-eca4d4f001b6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+64,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 19c96b5b-abf6-4db3-b07a-eca4d4f001b6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+65,My legs turned to wet concrete on the stairs.,metaphor,Run: 19c96b5b-abf6-4db3-b07a-eca4d4f001b6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+66,The fever pressed a hot palm against my forehead.,metaphor,Run: 19c96b5b-abf6-4db3-b07a-eca4d4f001b6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+67,Nausea churned a sour tide inside my belly.,metaphor,Run: 19c96b5b-abf6-4db3-b07a-eca4d4f001b6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+68,A low static hummed behind my eyes.,metaphor,Run: 19c96b5b-abf6-4db3-b07a-eca4d4f001b6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+69,My lungs fought to pull air through a straw.,metaphor,Run: 19c96b5b-abf6-4db3-b07a-eca4d4f001b6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+70,Dizziness spun the world into a slow‑moving carousel.,metaphor,Run: 19c96b5b-abf6-4db3-b07a-eca4d4f001b6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+71,Anxiety knotted my stomach.,metaphor,Run: a5cad333-42b6-40e9-a596-cae4ced4c5b3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+72,My breath came out ragged and paper-thin.,metaphor,Run: a5cad333-42b6-40e9-a596-cae4ced4c5b3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+73,My legs turned to wet concrete on the stairs.,metaphor,Run: a5cad333-42b6-40e9-a596-cae4ced4c5b3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+74,The fever pressed a hot palm against my forehead.,metaphor,Run: a5cad333-42b6-40e9-a596-cae4ced4c5b3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+75,A low static hummed behind my eyes.,metaphor,Run: a5cad333-42b6-40e9-a596-cae4ced4c5b3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+76,My lungs fought to pull air through a straw.,metaphor,Run: a5cad333-42b6-40e9-a596-cae4ced4c5b3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+77,A cold wind stole my balance in the hallway.,metaphor,Run: a5cad333-42b6-40e9-a596-cae4ced4c5b3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+78,Nausea churned my throat into a storm.,metaphor,Run: a5cad333-42b6-40e9-a596-cae4ced4c5b3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+79,Fatigue settled a fog that muffled my thoughts.,metaphor,Run: a5cad333-42b6-40e9-a596-cae4ced4c5b3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+80,Dizziness spun my vision into a kaleidoscope.,metaphor,Run: a5cad333-42b6-40e9-a596-cae4ced4c5b3; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+81,Sandpaper lined my throat.,metaphor,Run: ebe5599d-05cc-4a85-99ef-de01a6cca4ec; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+82,A cold wind coiled behind my ribs.,metaphor,Run: ebe5599d-05cc-4a85-99ef-de01a6cca4ec; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+83,A heavy stone settled over my knee.,metaphor,Run: ebe5599d-05cc-4a85-99ef-de01a6cca4ec; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+84,My stomach turned into wet sand.,metaphor,Run: ebe5599d-05cc-4a85-99ef-de01a6cca4ec; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+85,My breath turned into torn paper.,metaphor,Run: ebe5599d-05cc-4a85-99ef-de01a6cca4ec; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+86,My legs turned to wet concrete on the stairs.,metaphor,Run: ebe5599d-05cc-4a85-99ef-de01a6cca4ec; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+87,The fever pressed a hot palm against my forehead.,metaphor,Run: ebe5599d-05cc-4a85-99ef-de01a6cca4ec; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+88,A low static hummed behind my eyes.,metaphor,Run: ebe5599d-05cc-4a85-99ef-de01a6cca4ec; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+89,A sharp ache chewed through my knee.,metaphor,Run: ebe5599d-05cc-4a85-99ef-de01a6cca4ec; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+90,My lungs fought to pull air through a straw.,metaphor,Run: ebe5599d-05cc-4a85-99ef-de01a6cca4ec; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+91,My chest filled with a sudden hailstorm.,metaphor,Run: 9aa23260-de10-4e0c-b55e-a17762a2ee2f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+92,My breath came out ragged and paper-thin.,metaphor,Run: 9aa23260-de10-4e0c-b55e-a17762a2ee2f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+93,My legs turned to wet concrete on the stairs.,metaphor,Run: 9aa23260-de10-4e0c-b55e-a17762a2ee2f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+94,The fever pressed a hot palm against my forehead.,metaphor,Run: 9aa23260-de10-4e0c-b55e-a17762a2ee2f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+95,A low static hummed behind my eyes.,metaphor,Run: 9aa23260-de10-4e0c-b55e-a17762a2ee2f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+96,My lungs fought to pull air through a straw.,metaphor,Run: 9aa23260-de10-4e0c-b55e-a17762a2ee2f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+97,A sharp ache chewed through my knee.,metaphor,Run: 9aa23260-de10-4e0c-b55e-a17762a2ee2f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+98,Fog pooled behind my eyes.,metaphor,Run: 9aa23260-de10-4e0c-b55e-a17762a2ee2f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+99,"My chest felt a bruised, heavy silence.",metaphor,Run: 9aa23260-de10-4e0c-b55e-a17762a2ee2f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+100,My pulse throbbed a distant train.,metaphor,Run: 9aa23260-de10-4e0c-b55e-a17762a2ee2f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+101,Anxiety knotted my stomach.,metaphor,Run: a12d74b9-c008-4884-abeb-3ea7706b4167; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+102,A sharp ache chewed through my knee.,metaphor,Run: a12d74b9-c008-4884-abeb-3ea7706b4167; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+103,My breath came out ragged and paper-thin.,metaphor,Run: a12d74b9-c008-4884-abeb-3ea7706b4167; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+104,"I felt a bruised, heavy silence in my chest.",metaphor,Run: a12d74b9-c008-4884-abeb-3ea7706b4167; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+105,My legs turned to wet concrete on the stairs.,metaphor,Run: a12d74b9-c008-4884-abeb-3ea7706b4167; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+106,The fever pressed a hot palm against my forehead.,metaphor,Run: a12d74b9-c008-4884-abeb-3ea7706b4167; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+107,A low static hummed behind my eyes.,metaphor,Run: a12d74b9-c008-4884-abeb-3ea7706b4167; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+108,My lungs fought to pull air through a straw.,metaphor,Run: a12d74b9-c008-4884-abeb-3ea7706b4167; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+109,Nausea curled a cold rope around my throat.,metaphor,Run: a12d74b9-c008-4884-abeb-3ea7706b4167; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+110,Dizziness spun a dizzy swirl in my mind.,metaphor,Run: a12d74b9-c008-4884-abeb-3ea7706b4167; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+111,A sharp ache chewed through my knee.,metaphor,Run: 8ded23bf-15f6-4841-8a1a-0e00d06754de; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+112,My breath came out ragged and paper-thin.,metaphor,Run: 8ded23bf-15f6-4841-8a1a-0e00d06754de; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+113,My legs turned to wet concrete on the stairs.,metaphor,Run: 8ded23bf-15f6-4841-8a1a-0e00d06754de; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+114,The fever pressed a hot palm against my forehead.,metaphor,Run: 8ded23bf-15f6-4841-8a1a-0e00d06754de; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+115,A low static hummed behind my eyes.,metaphor,Run: 8ded23bf-15f6-4841-8a1a-0e00d06754de; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+116,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 8ded23bf-15f6-4841-8a1a-0e00d06754de; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+117,My lungs fought to pull air through a straw.,metaphor,Run: 8ded23bf-15f6-4841-8a1a-0e00d06754de; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+118,My heart raced across the hallway.,metaphor,Run: 8ded23bf-15f6-4841-8a1a-0e00d06754de; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+119,A cold prickle crawled along my throat.,metaphor,Run: 8ded23bf-15f6-4841-8a1a-0e00d06754de; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+120,My skin felt the weight of a lead blanket.,metaphor,Run: 8ded23bf-15f6-4841-8a1a-0e00d06754de; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+121,Anxiety knotted my stomach.,metaphor,Run: 82d73d70-70a5-4276-a485-f4ebebec093b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+122,A sharp ache chewed through my knee.,metaphor,Run: 82d73d70-70a5-4276-a485-f4ebebec093b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+123,My breath came out ragged and paper-thin.,metaphor,Run: 82d73d70-70a5-4276-a485-f4ebebec093b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+124,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 82d73d70-70a5-4276-a485-f4ebebec093b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+125,My legs turned to wet concrete on the stairs.,metaphor,Run: 82d73d70-70a5-4276-a485-f4ebebec093b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+126,The fever pressed a hot palm against my forehead.,metaphor,Run: 82d73d70-70a5-4276-a485-f4ebebec093b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+127,A low static hummed behind my eyes.,metaphor,Run: 82d73d70-70a5-4276-a485-f4ebebec093b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+128,My lungs fought to pull air through a straw.,metaphor,Run: 82d73d70-70a5-4276-a485-f4ebebec093b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+129,My heartbeat drummed a low echo in my ribs.,metaphor,Run: 82d73d70-70a5-4276-a485-f4ebebec093b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+130,Fog pooled behind my eyes.,metaphor,Run: 82d73d70-70a5-4276-a485-f4ebebec093b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+131,"Fog pooled behind my eyes, the weight lifted",metaphor,Run: 837f4559-d7ac-4276-a6dc-135125215f42; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+132,A sharp ache chewed through my knee,metaphor,Run: 837f4559-d7ac-4276-a6dc-135125215f42; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+133,My breath came out ragged and paper-thin,metaphor,Run: 837f4559-d7ac-4276-a6dc-135125215f42; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+134,The fever pressed a hot palm against my forehead,metaphor,Run: 837f4559-d7ac-4276-a6dc-135125215f42; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+135,A low static hummed behind my eyes,metaphor,Run: 837f4559-d7ac-4276-a6dc-135125215f42; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+136,My legs turned to wet concrete on the stairs,metaphor,Run: 837f4559-d7ac-4276-a6dc-135125215f42; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+137,"Nausea coiled around my throat, a cork",metaphor,Run: 837f4559-d7ac-4276-a6dc-135125215f42; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+138,The dizziness turned my vision into a storm,metaphor,Run: 837f4559-d7ac-4276-a6dc-135125215f42; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+139,My heart hammered a forge,metaphor,Run: 837f4559-d7ac-4276-a6dc-135125215f42; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+140,A breathless silence filled my chest,metaphor,Run: 837f4559-d7ac-4276-a6dc-135125215f42; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+141,Anxiety knotted my stomach.,metaphor,Run: 85237dac-42da-4591-aa6b-006d6105a052; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+142,A sharp ache chewed through my knee.,metaphor,Run: 85237dac-42da-4591-aa6b-006d6105a052; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+143,My breath came out ragged and paper-thin.,metaphor,Run: 85237dac-42da-4591-aa6b-006d6105a052; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+144,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 85237dac-42da-4591-aa6b-006d6105a052; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+145,My legs turned to wet concrete on the stairs.,metaphor,Run: 85237dac-42da-4591-aa6b-006d6105a052; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+146,The fever pressed a hot palm against my forehead.,metaphor,Run: 85237dac-42da-4591-aa6b-006d6105a052; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+147,A low static hummed behind my eyes.,metaphor,Run: 85237dac-42da-4591-aa6b-006d6105a052; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+148,My lungs fought to pull air through a straw.,metaphor,Run: 85237dac-42da-4591-aa6b-006d6105a052; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+149,My calves hardened into iron.,metaphor,Run: 85237dac-42da-4591-aa6b-006d6105a052; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+150,My heartbeat hammered my ribs.,metaphor,Run: 85237dac-42da-4591-aa6b-006d6105a052; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+151,An anxiety knotted my stomach into a rusted hinge that never opened.,metaphor,Run: 0fa7d681-2d64-40c3-8cce-864aba31763b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+152,"My breath came out ragged and paper-thin, vellum torn in my throat.",metaphor,Run: 0fa7d681-2d64-40c3-8cce-864aba31763b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+153,"A sharp ache chewed through my knee, turning it into a splintered matchstick.",metaphor,Run: 0fa7d681-2d64-40c3-8cce-864aba31763b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+154,"My legs turned to wet concrete on the stairs, cold.",metaphor,Run: 0fa7d681-2d64-40c3-8cce-864aba31763b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+155,"The fever pressed a hot palm against my forehead, scorching.",metaphor,Run: 0fa7d681-2d64-40c3-8cce-864aba31763b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+156,"A low static hummed behind my eyes, a frayed filament tangled in my vision.",metaphor,Run: 0fa7d681-2d64-40c3-8cce-864aba31763b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+157,"My lungs fought to pull air through a straw, silence taut.",metaphor,Run: 0fa7d681-2d64-40c3-8cce-864aba31763b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+158,"A bruised, heavy silence settled in my chest, the weight of old lead.",metaphor,Run: 0fa7d681-2d64-40c3-8cce-864aba31763b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+159,"A tinny, frayed ache pulled at my jaw, the echo of a rusted wire.",metaphor,Run: 0fa7d681-2d64-40c3-8cce-864aba31763b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+160,"The cold seeped into my back, turning it into a slab of unyielding granite.",metaphor,Run: 0fa7d681-2d64-40c3-8cce-864aba31763b; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+161,Anxiety knotted my stomach.,metaphor,Run: 8daae5ca-8133-4a56-9b32-4e2c5c615871; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+162,A sharp ache chewed through my knee.,metaphor,Run: 8daae5ca-8133-4a56-9b32-4e2c5c615871; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+163,My breath came out ragged and paper-thin.,metaphor,Run: 8daae5ca-8133-4a56-9b32-4e2c5c615871; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+164,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 8daae5ca-8133-4a56-9b32-4e2c5c615871; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+165,My legs turned to wet concrete on the stairs.,metaphor,Run: 8daae5ca-8133-4a56-9b32-4e2c5c615871; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+166,The fever pressed a hot palm against my forehead.,metaphor,Run: 8daae5ca-8133-4a56-9b32-4e2c5c615871; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+167,A low static hummed behind my eyes.,metaphor,Run: 8daae5ca-8133-4a56-9b32-4e2c5c615871; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+168,My lungs fought to pull air through a straw.,metaphor,Run: 8daae5ca-8133-4a56-9b32-4e2c5c615871; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+169,My calves hardened into iron.,metaphor,Run: 8daae5ca-8133-4a56-9b32-4e2c5c615871; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+170,My head melted into a puddle of cold water.,metaphor,Run: 8daae5ca-8133-4a56-9b32-4e2c5c615871; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+171,My breath came out ragged and paper-thin.,metaphor,Run: d7d8d131-391b-4fd5-8b7b-86e3b4be9f82; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+172,Anxiety knotted my stomach.,metaphor,Run: d7d8d131-391b-4fd5-8b7b-86e3b4be9f82; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+173,A sharp ache chewed through my knee.,metaphor,Run: d7d8d131-391b-4fd5-8b7b-86e3b4be9f82; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+174,My legs turned to wet concrete on the stairs.,metaphor,Run: d7d8d131-391b-4fd5-8b7b-86e3b4be9f82; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+175,The fever pressed a hot palm against my forehead.,metaphor,Run: d7d8d131-391b-4fd5-8b7b-86e3b4be9f82; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+176,A low static hummed behind my eyes.,metaphor,Run: d7d8d131-391b-4fd5-8b7b-86e3b4be9f82; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+177,My lungs fought to pull air through a straw.,metaphor,Run: d7d8d131-391b-4fd5-8b7b-86e3b4be9f82; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+178,"A bruised, heavy silence settled in my chest.",metaphor,Run: d7d8d131-391b-4fd5-8b7b-86e3b4be9f82; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+179,A sudden tingle raced my arm.,metaphor,Run: d7d8d131-391b-4fd5-8b7b-86e3b4be9f82; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+180,A cold knot lodged deep in my throat.,metaphor,Run: d7d8d131-391b-4fd5-8b7b-86e3b4be9f82; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+181,Anxiety knotted my stomach.,metaphor,Run: 29fbc22b-f016-40bc-9aae-5cc7952ab913; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+182,A sharp ache chewed through my knee.,metaphor,Run: 29fbc22b-f016-40bc-9aae-5cc7952ab913; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+183,My breath came out ragged and paper-thin.,metaphor,Run: 29fbc22b-f016-40bc-9aae-5cc7952ab913; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+184,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 29fbc22b-f016-40bc-9aae-5cc7952ab913; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+185,My legs turned to wet concrete on the stairs.,metaphor,Run: 29fbc22b-f016-40bc-9aae-5cc7952ab913; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+186,The fever pressed a hot palm against my forehead.,metaphor,Run: 29fbc22b-f016-40bc-9aae-5cc7952ab913; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+187,A low static hummed behind my eyes.,metaphor,Run: 29fbc22b-f016-40bc-9aae-5cc7952ab913; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+188,My lungs fought to pull air through a straw.,metaphor,Run: 29fbc22b-f016-40bc-9aae-5cc7952ab913; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+189,Dizziness spiraled down my spine.,metaphor,Run: 29fbc22b-f016-40bc-9aae-5cc7952ab913; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+190,Nausea twisted within my gut.,metaphor,Run: 29fbc22b-f016-40bc-9aae-5cc7952ab913; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+191,Anxiety knotted my stomach.,metaphor,Run: 0120c422-4609-4d5a-9756-19a7ffa5b972; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+192,My breath came out ragged and paper-thin.,metaphor,Run: 0120c422-4609-4d5a-9756-19a7ffa5b972; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+193,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 0120c422-4609-4d5a-9756-19a7ffa5b972; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+194,My legs turned to wet concrete on the stairs.,metaphor,Run: 0120c422-4609-4d5a-9756-19a7ffa5b972; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+195,The fever pressed a hot palm against my forehead.,metaphor,Run: 0120c422-4609-4d5a-9756-19a7ffa5b972; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+196,A low static hummed behind my eyes.,metaphor,Run: 0120c422-4609-4d5a-9756-19a7ffa5b972; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+197,My lungs fought to pull air through a straw.,metaphor,Run: 0120c422-4609-4d5a-9756-19a7ffa5b972; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+198,The dizziness spun me on a rainy day.,metaphor,Run: 0120c422-4609-4d5a-9756-19a7ffa5b972; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+199,A sharp ache chewed through my knee.,metaphor,Run: 0120c422-4609-4d5a-9756-19a7ffa5b972; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+200,My fatigue weighed down my thoughts.,metaphor,Run: 0120c422-4609-4d5a-9756-19a7ffa5b972; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+201,Anxiety knotted my stomach.,metaphor,Run: 10c3f870-2f5f-4166-8f5b-6c4f9b7f2beb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+202,My breath came out ragged and paper-thin.,metaphor,Run: 10c3f870-2f5f-4166-8f5b-6c4f9b7f2beb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+203,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 10c3f870-2f5f-4166-8f5b-6c4f9b7f2beb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+204,My legs turned to wet concrete on the stairs.,metaphor,Run: 10c3f870-2f5f-4166-8f5b-6c4f9b7f2beb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+205,The fever pressed a hot palm against my forehead.,metaphor,Run: 10c3f870-2f5f-4166-8f5b-6c4f9b7f2beb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+206,A low static hummed behind my eyes.,metaphor,Run: 10c3f870-2f5f-4166-8f5b-6c4f9b7f2beb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+207,My lungs fought to pull air through a straw.,metaphor,Run: 10c3f870-2f5f-4166-8f5b-6c4f9b7f2beb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+208,Nausea curled a rusted hinge in my stomach.,metaphor,Run: 10c3f870-2f5f-4166-8f5b-6c4f9b7f2beb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+209,Dizziness spun a cracked mirror in my head.,metaphor,Run: 10c3f870-2f5f-4166-8f5b-6c4f9b7f2beb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+210,Fatigue pressed a lead weight into my bones.,metaphor,Run: 10c3f870-2f5f-4166-8f5b-6c4f9b7f2beb; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+211,Anxiety knotted my stomach.,metaphor,Run: a4ea7c26-7dcf-4c72-9b70-5cd67e625fe5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+212,My breath came out ragged and paper-thin.,metaphor,Run: a4ea7c26-7dcf-4c72-9b70-5cd67e625fe5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+213,My legs turned to wet concrete on the stairs.,metaphor,Run: a4ea7c26-7dcf-4c72-9b70-5cd67e625fe5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+214,A low static hummed behind my eyes.,metaphor,Run: a4ea7c26-7dcf-4c72-9b70-5cd67e625fe5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+215,My lungs fought to pull air through a straw.,metaphor,Run: a4ea7c26-7dcf-4c72-9b70-5cd67e625fe5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+216,A sharp ache chewed through my knee.,metaphor,Run: a4ea7c26-7dcf-4c72-9b70-5cd67e625fe5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+217,The fever pressed a hot palm against my forehead.,metaphor,Run: a4ea7c26-7dcf-4c72-9b70-5cd67e625fe5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+218,"My chest held a bruised, heavy silence.",metaphor,Run: a4ea7c26-7dcf-4c72-9b70-5cd67e625fe5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+219,Sandpaper lined my throat.,metaphor,Run: a4ea7c26-7dcf-4c72-9b70-5cd67e625fe5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+220,My belly swelled to a drum.,metaphor,Run: a4ea7c26-7dcf-4c72-9b70-5cd67e625fe5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+221,Anxiety knotted my stomach.,metaphor,Run: 6a76f9b7-15fd-455b-a135-8f5d4809243d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+222,My breath came out ragged and paper-thin.,metaphor,Run: 6a76f9b7-15fd-455b-a135-8f5d4809243d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+223,My legs turned to wet concrete on the stairs.,metaphor,Run: 6a76f9b7-15fd-455b-a135-8f5d4809243d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+224,The fever pressed a hot palm against my forehead.,metaphor,Run: 6a76f9b7-15fd-455b-a135-8f5d4809243d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+225,A low static hummed behind my eyes.,metaphor,Run: 6a76f9b7-15fd-455b-a135-8f5d4809243d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+226,My lungs fought to pull air through a straw.,metaphor,Run: 6a76f9b7-15fd-455b-a135-8f5d4809243d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+227,A sharp ache chewed through my knee.,metaphor,Run: 6a76f9b7-15fd-455b-a135-8f5d4809243d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+228,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 6a76f9b7-15fd-455b-a135-8f5d4809243d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+229,My heart hammered my chest.,metaphor,Run: 6a76f9b7-15fd-455b-a135-8f5d4809243d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+230,My throat held a cold iron glimmer.,metaphor,Run: 6a76f9b7-15fd-455b-a135-8f5d4809243d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+231,Anxiety knotted my stomach.,metaphor,Run: 01aa3d84-4429-4964-ae86-bfdc04d9165e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+232,A sharp ache chewed through my knee.,metaphor,Run: 01aa3d84-4429-4964-ae86-bfdc04d9165e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+233,My breath came out ragged and paper-thin.,metaphor,Run: 01aa3d84-4429-4964-ae86-bfdc04d9165e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+234,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 01aa3d84-4429-4964-ae86-bfdc04d9165e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+235,My legs turned to wet concrete on the stairs.,metaphor,Run: 01aa3d84-4429-4964-ae86-bfdc04d9165e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+236,The fever pressed a hot palm against my forehead.,metaphor,Run: 01aa3d84-4429-4964-ae86-bfdc04d9165e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+237,A low static hummed behind my eyes.,metaphor,Run: 01aa3d84-4429-4964-ae86-bfdc04d9165e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+238,My lungs fought to pull air through a straw.,metaphor,Run: 01aa3d84-4429-4964-ae86-bfdc04d9165e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+239,Dizziness spiraled down my spine.,metaphor,Run: 01aa3d84-4429-4964-ae86-bfdc04d9165e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+240,A cold prickle crawled up my neck.,metaphor,Run: 01aa3d84-4429-4964-ae86-bfdc04d9165e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+241,Anxiety knotted my stomach.,metaphor,Run: 3abf5e2f-7384-44bd-b4c0-102d11ea31e6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+242,My calves hardened into iron as I rose.,metaphor,Run: 3abf5e2f-7384-44bd-b4c0-102d11ea31e6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+243,A sharp ache chewed through my knee.,metaphor,Run: 3abf5e2f-7384-44bd-b4c0-102d11ea31e6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+244,My breath came out ragged and paper‑thin.,metaphor,Run: 3abf5e2f-7384-44bd-b4c0-102d11ea31e6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+245,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 3abf5e2f-7384-44bd-b4c0-102d11ea31e6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+246,My lungs fought to pull air through a straw.,metaphor,Run: 3abf5e2f-7384-44bd-b4c0-102d11ea31e6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+247,A low static hummed behind my eyes.,metaphor,Run: 3abf5e2f-7384-44bd-b4c0-102d11ea31e6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+248,The fever pressed a hot palm against my forehead.,metaphor,Run: 3abf5e2f-7384-44bd-b4c0-102d11ea31e6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+249,My heart hammered my chest.,metaphor,Run: 3abf5e2f-7384-44bd-b4c0-102d11ea31e6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+250,Fatigue turned my limbs to stone.,metaphor,Run: 3abf5e2f-7384-44bd-b4c0-102d11ea31e6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+251,My breath became paper-thin.,metaphor,Run: 1b6bb71d-e811-424a-84e4-92fa5edfa646; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+252,My breath turned into a straw.,metaphor,Run: 1b6bb71d-e811-424a-84e4-92fa5edfa646; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+253,A low static hummed behind my eyes became a whisper.,metaphor,Run: 1b6bb71d-e811-424a-84e4-92fa5edfa646; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+254,My breath turned into a ribbon.,metaphor,Run: 1b6bb71d-e811-424a-84e4-92fa5edfa646; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+255,The fever turned into a hot palm.,metaphor,Run: 1b6bb71d-e811-424a-84e4-92fa5edfa646; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+256,A sharp ache turned into a knife.,metaphor,Run: 1b6bb71d-e811-424a-84e4-92fa5edfa646; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+257,My heart beat became a metronome.,metaphor,Run: 1b6bb71d-e811-424a-84e4-92fa5edfa646; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+258,"A bruised, heavy silence became a muffled hum.",metaphor,Run: 1b6bb71d-e811-424a-84e4-92fa5edfa646; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+259,A cold wind turned into a chill.,metaphor,Run: 1b6bb71d-e811-424a-84e4-92fa5edfa646; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+260,My thoughts turned into sand in a dry bucket.,metaphor,Run: 1b6bb71d-e811-424a-84e4-92fa5edfa646; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+261,Anxiety knotted my stomach.,metaphor,Run: 585f9b3e-fb56-40a3-a276-0ac0767d89d6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+262,A sharp ache chewed through my knee.,metaphor,Run: 585f9b3e-fb56-40a3-a276-0ac0767d89d6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+263,My breath came out ragged and paper-thin.,metaphor,Run: 585f9b3e-fb56-40a3-a276-0ac0767d89d6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+264,My legs turned to wet concrete on the stairs.,metaphor,Run: 585f9b3e-fb56-40a3-a276-0ac0767d89d6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+265,A low static hummed behind my eyes.,metaphor,Run: 585f9b3e-fb56-40a3-a276-0ac0767d89d6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+266,My fever became a hot palm against my forehead.,metaphor,Run: 585f9b3e-fb56-40a3-a276-0ac0767d89d6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+267,My fatigue turned into a lead weight in my chest.,metaphor,Run: 585f9b3e-fb56-40a3-a276-0ac0767d89d6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+268,A sudden nausea rolled down my throat.,metaphor,Run: 585f9b3e-fb56-40a3-a276-0ac0767d89d6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+269,A sudden numbness froze my fingers into glass.,metaphor,Run: 585f9b3e-fb56-40a3-a276-0ac0767d89d6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+270,My heartbeat thudded a distant thunder.,metaphor,Run: 585f9b3e-fb56-40a3-a276-0ac0767d89d6; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+271,Anxiety knotted my stomach.,metaphor,Run: fb5c8e22-46b4-4eab-963d-16538979e9e5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+272,My breath came out ragged and paper-thin.,metaphor,Run: fb5c8e22-46b4-4eab-963d-16538979e9e5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+273,A low static hummed behind my eyes.,metaphor,Run: fb5c8e22-46b4-4eab-963d-16538979e9e5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+274,The fever pressed a hot palm against my forehead.,metaphor,Run: fb5c8e22-46b4-4eab-963d-16538979e9e5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+275,My legs turned to wet concrete on the stairs.,metaphor,Run: fb5c8e22-46b4-4eab-963d-16538979e9e5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+276,A sharp ache chewed through my knee.,metaphor,Run: fb5c8e22-46b4-4eab-963d-16538979e9e5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+277,My lungs fought to pull air through a straw.,metaphor,Run: fb5c8e22-46b4-4eab-963d-16538979e9e5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+278,Dizziness spiraled down my spine.,metaphor,Run: fb5c8e22-46b4-4eab-963d-16538979e9e5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+279,Fatigue settled a leaden weight over my limbs.,metaphor,Run: fb5c8e22-46b4-4eab-963d-16538979e9e5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+280,Nausea swelled a cold pool in my stomach.,metaphor,Run: fb5c8e22-46b4-4eab-963d-16538979e9e5; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+281,Anxiety knotted my stomach.,metaphor,Run: 04bb3a1a-c3aa-4355-8b5c-e637b22b9c1a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+282,My breath came out ragged and paper-thin.,metaphor,Run: 04bb3a1a-c3aa-4355-8b5c-e637b22b9c1a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+283,A sharp ache chewed through my knee.,metaphor,Run: 04bb3a1a-c3aa-4355-8b5c-e637b22b9c1a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+284,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 04bb3a1a-c3aa-4355-8b5c-e637b22b9c1a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+285,My legs turned to wet concrete on the stairs.,metaphor,Run: 04bb3a1a-c3aa-4355-8b5c-e637b22b9c1a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+286,The fever melted my forehead into a cool puddle.,metaphor,Run: 04bb3a1a-c3aa-4355-8b5c-e637b22b9c1a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+287,A low static hummed behind my eyes.,metaphor,Run: 04bb3a1a-c3aa-4355-8b5c-e637b22b9c1a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+288,My lungs fought to pull air through a straw.,metaphor,Run: 04bb3a1a-c3aa-4355-8b5c-e637b22b9c1a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+289,Fatigue made my hands heavy as lead.,metaphor,Run: 04bb3a1a-c3aa-4355-8b5c-e637b22b9c1a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+290,Dizziness spun me into a storm cloud.,metaphor,Run: 04bb3a1a-c3aa-4355-8b5c-e637b22b9c1a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+291,"A tinny, frayed ache pulled at my jaw.",metaphor,Run: 25b5ccbc-b2c4-4d4c-9282-9cd4a7ce425e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+292,My breath came out ragged and paper-thin.,metaphor,Run: 25b5ccbc-b2c4-4d4c-9282-9cd4a7ce425e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+293,"A bruised, heavy silence settled in my chest.",metaphor,Run: 25b5ccbc-b2c4-4d4c-9282-9cd4a7ce425e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+294,My legs turned to wet concrete on the stairs.,metaphor,Run: 25b5ccbc-b2c4-4d4c-9282-9cd4a7ce425e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+295,The fever pressed a hot palm against my forehead.,metaphor,Run: 25b5ccbc-b2c4-4d4c-9282-9cd4a7ce425e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+296,A low static hummed behind my eyes.,metaphor,Run: 25b5ccbc-b2c4-4d4c-9282-9cd4a7ce425e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+297,My lungs fought to pull air through a straw.,metaphor,Run: 25b5ccbc-b2c4-4d4c-9282-9cd4a7ce425e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+298,A sharp ache chewed through my knee.,metaphor,Run: 25b5ccbc-b2c4-4d4c-9282-9cd4a7ce425e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+299,My heart hammered with a metallic clank.,metaphor,Run: 25b5ccbc-b2c4-4d4c-9282-9cd4a7ce425e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+300,Fatigue thickened the air around my neck.,metaphor,Run: 25b5ccbc-b2c4-4d4c-9282-9cd4a7ce425e; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+301,Anxiety knotted my stomach.,metaphor,Run: 09c88e87-9f76-45ae-9bfe-5d15cdf66584; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+302,My breath came out ragged and paper-thin.,metaphor,Run: 09c88e87-9f76-45ae-9bfe-5d15cdf66584; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+303,My legs turned to wet concrete on the stairs.,metaphor,Run: 09c88e87-9f76-45ae-9bfe-5d15cdf66584; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+304,The fever pressed a hot palm against my forehead.,metaphor,Run: 09c88e87-9f76-45ae-9bfe-5d15cdf66584; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+305,A low static hummed behind my eyes.,metaphor,Run: 09c88e87-9f76-45ae-9bfe-5d15cdf66584; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+306,My lungs fought to pull air through a straw.,metaphor,Run: 09c88e87-9f76-45ae-9bfe-5d15cdf66584; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+307,Dizziness spiraled down my spine.,metaphor,Run: 09c88e87-9f76-45ae-9bfe-5d15cdf66584; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+308,A sharp ache chewed through my knee.,metaphor,Run: 09c88e87-9f76-45ae-9bfe-5d15cdf66584; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+309,Nausea churned a storm in my gut.,metaphor,Run: 09c88e87-9f76-45ae-9bfe-5d15cdf66584; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+310,Fatigue sank a lead weight into my limbs.,metaphor,Run: 09c88e87-9f76-45ae-9bfe-5d15cdf66584; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+311,Anxiety knotted my stomach.,metaphor,Run: a7e69424-09d5-40de-9120-65b3b74022dc; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+312,A sharp ache chewed through my knee.,metaphor,Run: a7e69424-09d5-40de-9120-65b3b74022dc; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+313,"My breath came out ragged, paper-thin.",metaphor,Run: a7e69424-09d5-40de-9120-65b3b74022dc; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+314,"I felt a bruised, heavy silence in my chest.",metaphor,Run: a7e69424-09d5-40de-9120-65b3b74022dc; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+315,My legs turned to wet concrete on the stairs.,metaphor,Run: a7e69424-09d5-40de-9120-65b3b74022dc; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+316,The fever pressed a hot palm against my forehead.,metaphor,Run: a7e69424-09d5-40de-9120-65b3b74022dc; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+317,A low static hummed behind my eyes.,metaphor,Run: a7e69424-09d5-40de-9120-65b3b74022dc; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+318,My lungs fought to pull air through a straw.,metaphor,Run: a7e69424-09d5-40de-9120-65b3b74022dc; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+319,"Nausea churned my belly, a storm in a bottle.",metaphor,Run: a7e69424-09d5-40de-9120-65b3b74022dc; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+320,My heartbeat hammered my ribs with a trapped bird.,metaphor,Run: a7e69424-09d5-40de-9120-65b3b74022dc; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+321,Anxiety knotted my stomach.,metaphor,Run: 91599c25-7787-439d-93f4-c4256d856151; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+322,A sharp ache chewed through my knee.,metaphor,Run: 91599c25-7787-439d-93f4-c4256d856151; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+323,My breath came out ragged and paper-thin.,metaphor,Run: 91599c25-7787-439d-93f4-c4256d856151; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+324,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 91599c25-7787-439d-93f4-c4256d856151; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+325,My legs turned to wet concrete on the stairs.,metaphor,Run: 91599c25-7787-439d-93f4-c4256d856151; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+326,The fever pressed a hot palm against my forehead.,metaphor,Run: 91599c25-7787-439d-93f4-c4256d856151; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+327,A low static hummed behind my eyes.,metaphor,Run: 91599c25-7787-439d-93f4-c4256d856151; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+328,My lungs fought to pull air through a straw.,metaphor,Run: 91599c25-7787-439d-93f4-c4256d856151; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+329,Dizziness rolled a boulder in my head.,metaphor,Run: 91599c25-7787-439d-93f4-c4256d856151; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+330,Nausea churned a storm inside my gut.,metaphor,Run: 91599c25-7787-439d-93f4-c4256d856151; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+331,"A tinny, frayed ache pulled at my jaw.",metaphor,Run: ccb4960d-7718-4c8b-b0f8-29504cb1927a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+332,My breath came out ragged and paper-thin.,metaphor,Run: ccb4960d-7718-4c8b-b0f8-29504cb1927a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+333,The fever pressed a hot palm against my forehead.,metaphor,Run: ccb4960d-7718-4c8b-b0f8-29504cb1927a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+334,My heart hammered a rusted gear inside my chest.,metaphor,Run: ccb4960d-7718-4c8b-b0f8-29504cb1927a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+335,"A bruised, heavy silence filled my chest.",metaphor,Run: ccb4960d-7718-4c8b-b0f8-29504cb1927a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+336,My legs turned to wet concrete on the stairs.,metaphor,Run: ccb4960d-7718-4c8b-b0f8-29504cb1927a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+337,A low static hummed behind my eyes.,metaphor,Run: ccb4960d-7718-4c8b-b0f8-29504cb1927a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+338,My lungs fought to pull air through a straw.,metaphor,Run: ccb4960d-7718-4c8b-b0f8-29504cb1927a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+339,A sharp ache chewed through my knee.,metaphor,Run: ccb4960d-7718-4c8b-b0f8-29504cb1927a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+340,My dizziness felt a warped floor under my feet.,metaphor,Run: ccb4960d-7718-4c8b-b0f8-29504cb1927a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+341,Anxiety knotted my stomach.,metaphor,Run: 73fe7c0d-e66f-4060-a677-1b0998b31650; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+342,My breath came out ragged and paper-thin.,metaphor,Run: 73fe7c0d-e66f-4060-a677-1b0998b31650; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+343,A sharp ache chewed through my knee.,metaphor,Run: 73fe7c0d-e66f-4060-a677-1b0998b31650; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+344,A low static hummed behind my eyes.,metaphor,Run: 73fe7c0d-e66f-4060-a677-1b0998b31650; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+345,My legs turned to wet concrete on the stairs.,metaphor,Run: 73fe7c0d-e66f-4060-a677-1b0998b31650; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+346,The fever pressed a hot palm against my forehead.,metaphor,Run: 73fe7c0d-e66f-4060-a677-1b0998b31650; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+347,Nausea swirled a storm within my stomach.,metaphor,Run: 73fe7c0d-e66f-4060-a677-1b0998b31650; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+348,My heart hammered a frantic bird in my chest.,metaphor,Run: 73fe7c0d-e66f-4060-a677-1b0998b31650; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+349,Fatigue draped a heavy cloak over my limbs.,metaphor,Run: 73fe7c0d-e66f-4060-a677-1b0998b31650; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+350,Dizziness spun a dizzy wind through my head.,metaphor,Run: 73fe7c0d-e66f-4060-a677-1b0998b31650; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: occupying-object
+351,Anxiety knotted my stomach.,metaphor,Run: d83b7745-9860-4144-8b96-5df0dc8e99d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+352,A sharp ache chewed through my knee.,metaphor,Run: d83b7745-9860-4144-8b96-5df0dc8e99d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+353,My breath came out ragged and paper-thin.,metaphor,Run: d83b7745-9860-4144-8b96-5df0dc8e99d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+354,"I felt a bruised, heavy silence in my chest.",metaphor,Run: d83b7745-9860-4144-8b96-5df0dc8e99d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+355,My legs turned to wet concrete on the stairs.,metaphor,Run: d83b7745-9860-4144-8b96-5df0dc8e99d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+356,The fever pressed a hot palm against my forehead.,metaphor,Run: d83b7745-9860-4144-8b96-5df0dc8e99d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+357,A low static hummed behind my eyes.,metaphor,Run: d83b7745-9860-4144-8b96-5df0dc8e99d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+358,My lungs fought to pull air through a straw.,metaphor,Run: d83b7745-9860-4144-8b96-5df0dc8e99d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+359,Fatigue wore a leaden veil over my limbs.,metaphor,Run: d83b7745-9860-4144-8b96-5df0dc8e99d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+360,Dizziness spun a rusted hinge on my balance.,metaphor,Run: d83b7745-9860-4144-8b96-5df0dc8e99d7; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+361,Anxiety knotted my stomach as it became a coiled rope.,metaphor,Run: cb0dfdfd-f774-4c2c-b247-21f3167857df; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+362,"A sharp ache chewed through my knee, turned into a splintered branch.",metaphor,Run: cb0dfdfd-f774-4c2c-b247-21f3167857df; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+363,"My breath came out ragged and paper‑thin, became a dry leaf in the wind.",metaphor,Run: cb0dfdfd-f774-4c2c-b247-21f3167857df; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+364,"I felt a bruised, heavy silence in my chest, turned into a fogged window.",metaphor,Run: cb0dfdfd-f774-4c2c-b247-21f3167857df; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+365,"My legs turned to wet concrete on the stairs, became a slippery slab.",metaphor,Run: cb0dfdfd-f774-4c2c-b247-21f3167857df; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+366,"The fever pressed a hot palm against my forehead, became a blazing kettle.",metaphor,Run: cb0dfdfd-f774-4c2c-b247-21f3167857df; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+367,"A low static hummed behind my eyes, turned into a static screen.",metaphor,Run: cb0dfdfd-f774-4c2c-b247-21f3167857df; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+368,"My lungs fought to pull air through a straw, became a rusted pipe.",metaphor,Run: cb0dfdfd-f774-4c2c-b247-21f3167857df; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+369,"Fatigue sank deep into my bones, turned into lead.",metaphor,Run: cb0dfdfd-f774-4c2c-b247-21f3167857df; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+370,Dizziness spun my vision into a wobbling top.,metaphor,Run: cb0dfdfd-f774-4c2c-b247-21f3167857df; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+371,Anxiety knotted my stomach.,metaphor,Run: a2af1f2a-aee4-4d96-9b31-238ef3ee7a6c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+372,My breath came out ragged and paper-thin.,metaphor,Run: a2af1f2a-aee4-4d96-9b31-238ef3ee7a6c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+373,My legs turned to wet concrete on the stairs.,metaphor,Run: a2af1f2a-aee4-4d96-9b31-238ef3ee7a6c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+374,The fever pressed a hot palm against my forehead.,metaphor,Run: a2af1f2a-aee4-4d96-9b31-238ef3ee7a6c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+375,A low static hummed behind my eyes.,metaphor,Run: a2af1f2a-aee4-4d96-9b31-238ef3ee7a6c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+376,My lungs fought to pull air through a straw.,metaphor,Run: a2af1f2a-aee4-4d96-9b31-238ef3ee7a6c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+377,"A bruised, heavy silence settled in my chest.",metaphor,Run: a2af1f2a-aee4-4d96-9b31-238ef3ee7a6c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+378,"My heart hammered a tinny, frayed pulse.",metaphor,Run: a2af1f2a-aee4-4d96-9b31-238ef3ee7a6c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+379,A cold drizzle soaked the silence inside my ears.,metaphor,Run: a2af1f2a-aee4-4d96-9b31-238ef3ee7a6c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+380,The weight of dizziness pressed a leaden weight upon my thoughts.,metaphor,Run: a2af1f2a-aee4-4d96-9b31-238ef3ee7a6c; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: material-adjectives
+381,"My breath became paper-thin, fluttering.",metaphor,Run: 8717226d-bc5f-488b-83c5-e7d997ad34ce; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+382,"A sharp ache chewed through my knee, turning to rust.",metaphor,Run: 8717226d-bc5f-488b-83c5-e7d997ad34ce; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+383,"A low static hummed behind my eyes, becoming a buzzing wire.",metaphor,Run: 8717226d-bc5f-488b-83c5-e7d997ad34ce; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+384,My legs turned to wet concrete on the stairs.,metaphor,Run: 8717226d-bc5f-488b-83c5-e7d997ad34ce; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+385,"The fever pressed a hot palm against my forehead, then melted into steam.",metaphor,Run: 8717226d-bc5f-488b-83c5-e7d997ad34ce; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+386,"My heartbeat drummed, turning into a rapid tide.",metaphor,Run: 8717226d-bc5f-488b-83c5-e7d997ad34ce; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+387,"My nausea became a sour cloud, heavy and choking.",metaphor,Run: 8717226d-bc5f-488b-83c5-e7d997ad34ce; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+388,"The dizziness spun, turning into a vortex of leaves.",metaphor,Run: 8717226d-bc5f-488b-83c5-e7d997ad34ce; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+389,"A cold shiver coiled my shoulders, turning to ice.",metaphor,Run: 8717226d-bc5f-488b-83c5-e7d997ad34ce; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+390,"My skin prickled, becoming a lattice of static.",metaphor,Run: 8717226d-bc5f-488b-83c5-e7d997ad34ce; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+391,Anxiety knotted my stomach.,metaphor,Run: d0220af6-d750-4b68-acd6-819fc283bd4f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+392,My breath brought out ragged paper-thin air.,metaphor,Run: d0220af6-d750-4b68-acd6-819fc283bd4f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+393,A sharp ache chewed my knee.,metaphor,Run: d0220af6-d750-4b68-acd6-819fc283bd4f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+394,Silence pressed into my chest.,metaphor,Run: d0220af6-d750-4b68-acd6-819fc283bd4f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+395,My legs turned to wet concrete on the stairs.,metaphor,Run: d0220af6-d750-4b68-acd6-819fc283bd4f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+396,The fever pressed a hot palm against my forehead.,metaphor,Run: d0220af6-d750-4b68-acd6-819fc283bd4f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+397,Static hummed my eyes.,metaphor,Run: d0220af6-d750-4b68-acd6-819fc283bd4f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+398,Lungs pulled air through a straw.,metaphor,Run: d0220af6-d750-4b68-acd6-819fc283bd4f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+399,Panic folded my shoulders into a cold knot.,metaphor,Run: d0220af6-d750-4b68-acd6-819fc283bd4f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+400,Dizziness spun my vision into a swirling film.,metaphor,Run: d0220af6-d750-4b68-acd6-819fc283bd4f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transitive-action
+401,Anxiety knotted my stomach.,metaphor,Run: 4e0fdd27-0266-4c20-8103-c0f0dd271cdf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+402,My breath came out ragged and paper-thin.,metaphor,Run: 4e0fdd27-0266-4c20-8103-c0f0dd271cdf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+403,My legs turned to wet concrete on the stairs.,metaphor,Run: 4e0fdd27-0266-4c20-8103-c0f0dd271cdf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+404,The fever pressed a hot palm against my forehead.,metaphor,Run: 4e0fdd27-0266-4c20-8103-c0f0dd271cdf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+405,Fog pooled behind my eyes.,metaphor,Run: 4e0fdd27-0266-4c20-8103-c0f0dd271cdf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+406,A low static hummed behind my eyes.,metaphor,Run: 4e0fdd27-0266-4c20-8103-c0f0dd271cdf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+407,My lungs fought to pull air through a straw.,metaphor,Run: 4e0fdd27-0266-4c20-8103-c0f0dd271cdf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+408,The pressure built a tide in my chest.,metaphor,Run: 4e0fdd27-0266-4c20-8103-c0f0dd271cdf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+409,My pulse hammered the rhythm of a storm.,metaphor,Run: 4e0fdd27-0266-4c20-8103-c0f0dd271cdf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+410,The chill spread across my skin frosting.,metaphor,Run: 4e0fdd27-0266-4c20-8103-c0f0dd271cdf; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: embedded-phenomenon
+411,Anxiety knotted my stomach.,metaphor,Run: fe52b442-6884-4033-941e-a81c8181ac03; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+412,My breath came out ragged and paper-thin.,metaphor,Run: fe52b442-6884-4033-941e-a81c8181ac03; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+413,A sharp ache chewed through my knee.,metaphor,Run: fe52b442-6884-4033-941e-a81c8181ac03; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+414,My legs turned to wet concrete on the stairs.,metaphor,Run: fe52b442-6884-4033-941e-a81c8181ac03; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+415,The fever pressed a hot palm against my forehead.,metaphor,Run: fe52b442-6884-4033-941e-a81c8181ac03; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+416,My lungs fought to pull air through a straw.,metaphor,Run: fe52b442-6884-4033-941e-a81c8181ac03; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+417,A low static hummed behind my eyes.,metaphor,Run: fe52b442-6884-4033-941e-a81c8181ac03; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+418,"I felt a bruised, heavy silence in my chest.",metaphor,Run: fe52b442-6884-4033-941e-a81c8181ac03; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+419,My calves hardened into iron.,metaphor,Run: fe52b442-6884-4033-941e-a81c8181ac03; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+420,The weight of dizziness pressed lead into my skull.,metaphor,Run: fe52b442-6884-4033-941e-a81c8181ac03; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: body-transformation
+421,Anxiety knotted my stomach.,metaphor,Run: 267e0021-0251-4fc1-a4ad-a299ad83cd6a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+422,My breath came out ragged and paper-thin.,metaphor,Run: 267e0021-0251-4fc1-a4ad-a299ad83cd6a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+423,My legs turned to wet concrete on the stairs.,metaphor,Run: 267e0021-0251-4fc1-a4ad-a299ad83cd6a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+424,The fever pressed a hot palm against my forehead.,metaphor,Run: 267e0021-0251-4fc1-a4ad-a299ad83cd6a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+425,A low static hummed behind my eyes.,metaphor,Run: 267e0021-0251-4fc1-a4ad-a299ad83cd6a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+426,My lungs fought to pull air through a straw.,metaphor,Run: 267e0021-0251-4fc1-a4ad-a299ad83cd6a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+427,A sharp ache chewed through my knee.,metaphor,Run: 267e0021-0251-4fc1-a4ad-a299ad83cd6a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+428,Fatigue rolled a leaden tide up my arms.,metaphor,Run: 267e0021-0251-4fc1-a4ad-a299ad83cd6a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+429,Nausea churned a sour fog inside my stomach.,metaphor,Run: 267e0021-0251-4fc1-a4ad-a299ad83cd6a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+430,Dizziness spiraled down my spine.,metaphor,Run: 267e0021-0251-4fc1-a4ad-a299ad83cd6a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: movement
+431,Anxiety knotted my stomach.,metaphor,Run: de28befc-8ee7-46ce-b7a4-d117c4d9075a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+432,A sharp ache chewed through my knee.,metaphor,Run: de28befc-8ee7-46ce-b7a4-d117c4d9075a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+433,My breath came out ragged and paper-thin.,metaphor,Run: de28befc-8ee7-46ce-b7a4-d117c4d9075a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+434,"I felt a bruised, heavy silence in my chest.",metaphor,Run: de28befc-8ee7-46ce-b7a4-d117c4d9075a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+435,My legs turned to wet concrete on the stairs.,metaphor,Run: de28befc-8ee7-46ce-b7a4-d117c4d9075a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+436,The fever pressed a hot palm against my forehead.,metaphor,Run: de28befc-8ee7-46ce-b7a4-d117c4d9075a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+437,A low static hummed behind my eyes.,metaphor,Run: de28befc-8ee7-46ce-b7a4-d117c4d9075a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+438,My lungs fought to pull air through a straw.,metaphor,Run: de28befc-8ee7-46ce-b7a4-d117c4d9075a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+439,Nausea churned my belly.,metaphor,Run: de28befc-8ee7-46ce-b7a4-d117c4d9075a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+440,Dizziness spun my thoughts into a dizzy blur.,metaphor,Run: de28befc-8ee7-46ce-b7a4-d117c4d9075a; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+441,My breath came out ragged and paper-thin.,metaphor,Run: f24f7e07-87ef-4597-9767-68be54fe767f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+442,A sharp ache chewed through my knee.,metaphor,Run: f24f7e07-87ef-4597-9767-68be54fe767f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+443,My legs turned to wet concrete on the stairs.,metaphor,Run: f24f7e07-87ef-4597-9767-68be54fe767f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+444,The fever pressed a hot palm against my forehead.,metaphor,Run: f24f7e07-87ef-4597-9767-68be54fe767f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+445,A low static hummed behind my eyes.,metaphor,Run: f24f7e07-87ef-4597-9767-68be54fe767f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+446,My lungs fought to pull air through a straw.,metaphor,Run: f24f7e07-87ef-4597-9767-68be54fe767f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+447,A bruised heavy silence settled in my chest.,metaphor,Run: f24f7e07-87ef-4597-9767-68be54fe767f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+448,My pulse hammered a jagged rhythm against my ribs.,metaphor,Run: f24f7e07-87ef-4597-9767-68be54fe767f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+449,My skin felt cold steel beneath the blanket.,metaphor,Run: f24f7e07-87ef-4597-9767-68be54fe767f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+450,"A sudden chill slipped into my limbs, turning them to ice.",metaphor,Run: f24f7e07-87ef-4597-9767-68be54fe767f; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: action-verb
+451,Anxiety knotted my stomach.,metaphor,Run: 946b4619-5daa-49f4-9042-15bae94b881d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+452,A sharp ache chewed through my knee.,metaphor,Run: 946b4619-5daa-49f4-9042-15bae94b881d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+453,My breath came out ragged and paper-thin.,metaphor,Run: 946b4619-5daa-49f4-9042-15bae94b881d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+454,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 946b4619-5daa-49f4-9042-15bae94b881d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+455,My legs turned to wet concrete on the stairs.,metaphor,Run: 946b4619-5daa-49f4-9042-15bae94b881d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+456,The fever pressed a hot palm against my forehead.,metaphor,Run: 946b4619-5daa-49f4-9042-15bae94b881d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+457,A low static hummed behind my eyes.,metaphor,Run: 946b4619-5daa-49f4-9042-15bae94b881d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+458,My lungs fought to pull air through a straw.,metaphor,Run: 946b4619-5daa-49f4-9042-15bae94b881d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+459,Every cough sawed at my sternum.,metaphor,Run: 946b4619-5daa-49f4-9042-15bae94b881d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+460,A buzzing tide rose in my throat.,metaphor,Run: 946b4619-5daa-49f4-9042-15bae94b881d; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+461,Anxiety knotted my stomach.,metaphor,Run: 9f28d8e8-6fd4-4b51-93f2-5901dc8a6726; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+462,My breath came out paper-thin.,metaphor,Run: 9f28d8e8-6fd4-4b51-93f2-5901dc8a6726; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+463,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 9f28d8e8-6fd4-4b51-93f2-5901dc8a6726; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+464,My legs turned to wet concrete on the stairs.,metaphor,Run: 9f28d8e8-6fd4-4b51-93f2-5901dc8a6726; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+465,The fever pressed a hot palm against my forehead.,metaphor,Run: 9f28d8e8-6fd4-4b51-93f2-5901dc8a6726; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+466,A low static hummed behind my eyes.,metaphor,Run: 9f28d8e8-6fd4-4b51-93f2-5901dc8a6726; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+467,My lungs fought to pull air through a straw.,metaphor,Run: 9f28d8e8-6fd4-4b51-93f2-5901dc8a6726; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+468,A sharp ache chewed through my knee.,metaphor,Run: 9f28d8e8-6fd4-4b51-93f2-5901dc8a6726; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+469,My heart hammered on my chest.,metaphor,Run: 9f28d8e8-6fd4-4b51-93f2-5901dc8a6726; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+470,Every cough carved my sternum.,metaphor,Run: 9f28d8e8-6fd4-4b51-93f2-5901dc8a6726; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: physical-force
+471,Anxiety knotted my stomach.,metaphor,Run: a81ac09e-bc1c-411d-aab6-464f7bbd5f09; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+472,A sharp ache chewed through my knee.,metaphor,Run: a81ac09e-bc1c-411d-aab6-464f7bbd5f09; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+473,My breath came out ragged and paper-thin.,metaphor,Run: a81ac09e-bc1c-411d-aab6-464f7bbd5f09; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+474,"I felt a bruised, heavy silence in my chest.",metaphor,Run: a81ac09e-bc1c-411d-aab6-464f7bbd5f09; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+475,My legs turned to wet concrete on the stairs.,metaphor,Run: a81ac09e-bc1c-411d-aab6-464f7bbd5f09; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+476,The fever pressed a hot palm against my forehead.,metaphor,Run: a81ac09e-bc1c-411d-aab6-464f7bbd5f09; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+477,A low static hummed behind my eyes.,metaphor,Run: a81ac09e-bc1c-411d-aab6-464f7bbd5f09; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+478,My vision turned to wavy film.,metaphor,Run: a81ac09e-bc1c-411d-aab6-464f7bbd5f09; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+479,The nausea churned my insides into a storm.,metaphor,Run: a81ac09e-bc1c-411d-aab6-464f7bbd5f09; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+480,My lungs fought to pull air through a straw.,metaphor,Run: a81ac09e-bc1c-411d-aab6-464f7bbd5f09; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+481,Anxiety knotted my stomach.,metaphor,Run: 9d9ae7f9-2ed8-4c0d-96b5-f6515bb80c49; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+482,My breath came out ragged and paper-thin.,metaphor,Run: 9d9ae7f9-2ed8-4c0d-96b5-f6515bb80c49; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+483,A sharp ache chewed through my knee.,metaphor,Run: 9d9ae7f9-2ed8-4c0d-96b5-f6515bb80c49; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+484,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 9d9ae7f9-2ed8-4c0d-96b5-f6515bb80c49; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+485,My legs turned to wet concrete on the stairs.,metaphor,Run: 9d9ae7f9-2ed8-4c0d-96b5-f6515bb80c49; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+486,The fever pressed a hot palm against my forehead.,metaphor,Run: 9d9ae7f9-2ed8-4c0d-96b5-f6515bb80c49; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+487,A low static hummed behind my eyes.,metaphor,Run: 9d9ae7f9-2ed8-4c0d-96b5-f6515bb80c49; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+488,My lungs fought to pull air through a straw.,metaphor,Run: 9d9ae7f9-2ed8-4c0d-96b5-f6515bb80c49; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+489,Nausea churned a sour tide in my belly.,metaphor,Run: 9d9ae7f9-2ed8-4c0d-96b5-f6515bb80c49; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+490,Dizziness spun a lazy carousel inside my head.,metaphor,Run: 9d9ae7f9-2ed8-4c0d-96b5-f6515bb80c49; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: sensory-adjective
+491,Anxiety knotted my stomach.,metaphor,Run: 34626aba-5996-4cd7-a88d-9b9831ee9952; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+492,My breath came out ragged and paper-thin.,metaphor,Run: 34626aba-5996-4cd7-a88d-9b9831ee9952; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+493,A sharp ache chewed through my knee.,metaphor,Run: 34626aba-5996-4cd7-a88d-9b9831ee9952; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+494,My legs turned to wet concrete on the stairs.,metaphor,Run: 34626aba-5996-4cd7-a88d-9b9831ee9952; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+495,The fever pressed a hot palm against my forehead.,metaphor,Run: 34626aba-5996-4cd7-a88d-9b9831ee9952; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+496,A low static hummed behind my eyes.,metaphor,Run: 34626aba-5996-4cd7-a88d-9b9831ee9952; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+497,My lungs fought to pull air through a straw.,metaphor,Run: 34626aba-5996-4cd7-a88d-9b9831ee9952; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+498,My heartbeat became a drumbeat in the quiet.,metaphor,Run: 34626aba-5996-4cd7-a88d-9b9831ee9952; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+499,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 34626aba-5996-4cd7-a88d-9b9831ee9952; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
+500,My nausea turned into a sour wind.,metaphor,Run: 34626aba-5996-4cd7-a88d-9b9831ee9952; Model: nvidia/nemotron-3-nano-4b; Prompted modifier: transformation
