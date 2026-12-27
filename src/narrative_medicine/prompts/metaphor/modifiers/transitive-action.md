@@ -1,1 +1,1 @@
-Use a transitive verb where the sensation or emotion acts like a physical object (e.g., 'Anxiety knotted my stomach.').
+Make a sensation or emotion act on a body part through a transitive verb, so the verb supplies the physical image (e.g., "Anxiety knotted my stomach.").

@@ -1,0 +1,1 @@
+Structure the sentence around a specific change in a bodily sensation, such as its onset, increase, or easing, and state when it happened if known (e.g., "The nausea eased after I drank some water.").

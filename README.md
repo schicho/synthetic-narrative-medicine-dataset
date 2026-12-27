@@ -62,6 +62,42 @@ modifier in `Notes` records the prompt used, not an independently verified
 annotation. Preserve the original outputs or run manifests if you need an
 audit trail of edits.
 
+### Prompt design rationale
+
+The prompt wrapper keeps the requested sentence count, grounded patient voice,
+safety constraints, and output format stable across calls. Each class base then
+states only its own target and the minimum boundary needed to keep it distinct;
+batch modifiers add a style or device without exposing the full label set to the
+model. This makes the common task comparable while avoiding unnecessary class
+context in the generated prompt.
+
+The metaphor base is a strong baseline: it asks for concrete bodily imagery,
+shows literal and simile counterexamples, and rejects a common copula pattern.
+Its modifiers are useful because they direct image construction. The
+action-verb and transitive-action modifiers, and the transformation and
+body-transformation modifiers, are similar in scope, so their instructions now
+draw a sharper distinction rather than removing those useful variations.
+
+The other-figures modifiers are also a good fit: each batch has one named
+device, with positive examples and nearby counterexamples to show its boundary.
+The former base prompt's inventory of every device was less suitable because it
+gave the model unrelated label information; the base now leaves device
+selection to the chosen modifier and only clarifies the simile boundary.
+Individual examples still need review: hyperbole can drift into imagery, while
+paradox and understatement can be interpreted inconsistently.
+
+The old non-rhetorical modifiers were the least suitable. Several forced a
+particular location or care setting (blood draw, pharmacy, triage, therapy,
+home, or callback), which changes topic rather than style and can skew the
+dataset when one modifier is sampled per batch. Time-duration also overlapped
+with time-opening, while care-staff-opening overlapped with information
+exchange. Those were replaced by patient-voice structures and reporting
+choices (for example, concise observation, symptom change, care interaction,
+tense, and opening focus). This should improve variation without making the
+non-rhetorical batches depend on a narrow scene. As before, modifiers describe
+the prompt, not verified properties of each generated sentence; manually
+review outputs and compare class/topic balance before drawing conclusions.
+
 ## Validate and evaluate
 
 ```console

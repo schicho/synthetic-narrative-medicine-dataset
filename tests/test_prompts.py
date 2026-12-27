@@ -20,11 +20,11 @@ def test_build_prompt_rejects_unknown_category():
 def test_metaphor_prompt_requests_concrete_direct_images():
     prompt = build_prompt("metaphor", 3)
 
-    assert "Every sentence must use a metaphor" in prompt
+    assert "Every sentence must express a sensation through a direct metaphor" in prompt
     assert "My heartbeat was a drum" in prompt
     assert "My heartbeat sounded like a drum" in prompt
     assert "My heart was beating quickly" in prompt
-    assert "natural, concrete sentences" in prompt
+    assert "natural, concrete short sentences" in prompt
 
 
 @pytest.mark.parametrize("modifier", METAPHOR_MODIFIERS)
@@ -63,9 +63,9 @@ def test_other_figures_prompt_distinguishes_similes_from_metaphors():
     simile = next(m for m in OTHER_FIGURE_MODIFIERS if m.name == "simile")
     prompt = build_prompt("other_figures_of_speech", 3, simile)
 
-    assert "Each sentence must clearly use the requested device" in prompt
-    assert "simile is the only comparison device" in prompt
-    assert "'like', 'as ... as', or 'the way ...'" in prompt
+    assert "Each sentence must clearly use only the rhetorical device specified" in prompt
+    assert "If the requested device is a simile, make its comparison clear" in prompt
+    assert "do not use a simile-style comparison" in prompt
     assert "My stiff knee moved like a rusted hinge" in prompt
     assert "My knee locked into iron" in prompt
 
@@ -73,10 +73,11 @@ def test_other_figures_prompt_distinguishes_similes_from_metaphors():
 def test_non_rhetorical_prompt_requests_patient_voice_and_literal_reports():
     prompt = build_prompt("non-rhetorical", 3)
 
-    assert "plain, literal sentences in a patient's voice" in prompt
+    assert "natural, concrete short sentences in a patient's voice" in prompt
     assert "My left wrist swelled slightly after I lifted the box" in prompt
-    assert "General medical textbook statements" in prompt
-    assert "dead metaphors" in prompt
+    assert "not a general medical explanation" in prompt
+    assert "do not turn a sensation into an unrelated object" in prompt
+    assert '"the way"' in prompt
 
 
 @pytest.mark.parametrize("modifier", OTHER_FIGURE_MODIFIERS)
@@ -91,10 +92,25 @@ def test_non_comparison_figure_prompt_separates_device_families():
     hyperbole = next(m for m in OTHER_FIGURE_MODIFIERS if m.name == "hyperbole")
     prompt = build_prompt("other_figures_of_speech", 3, hyperbole)
 
-    assert "are non-comparison devices" in prompt
-    assert "do not use 'like' or 'as ... as' comparisons" in prompt
-    assert "Across the batch, vary subjects, verbs, settings, sentence openings" in prompt
-    assert "should be injected outside this static prompt" in prompt
+    assert "For any other requested device, do not use a simile-style comparison" in prompt
+    assert "Across the batch, vary subjects, verbs, sentence openings, and clause shapes" in prompt
+    assert "antithesis, asyndeton, polysyndeton" not in prompt
+
+
+def test_non_rhetorical_modifiers_focus_on_style_not_fixed_scenes():
+    modifier_names = {modifier.name for modifier in NON_RHETORICAL_MODIFIERS}
+
+    assert modifier_names == {
+        "body-part-opening",
+        "care-interaction",
+        "concise-observation",
+        "measurable-detail",
+        "past-tense",
+        "physical-trigger",
+        "present-tense",
+        "symptom-change",
+        "time-opening",
+    }
 
 
 def test_modifier_must_belong_to_requested_category():
