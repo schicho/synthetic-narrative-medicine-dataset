@@ -104,7 +104,8 @@ oversight; use automatic and semantic checks alongside human review; balance
 labels and text features; evaluate a downstream classifier; and document
 prompts, models, limitations, and provenance. The current model comparison is
 only a small exploratory pilot, not a definitive model selection. See
-[README.txt](README.txt) for the ontology, pilot results, and remaining work.
+[README.txt](README.txt) for the dataset label definitions and the information
+to complete for the final dataset release.
 
 ## Project and data documentation
 
