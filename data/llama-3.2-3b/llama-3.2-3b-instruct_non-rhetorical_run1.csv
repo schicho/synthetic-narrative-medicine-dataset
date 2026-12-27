@@ -1,0 +1,501 @@
+ID,Phrase,Category,Notes
+1,The physical therapist helped me adjust the strap on the orthopedic machine.,non-rhetorical,Run: e3c18eea-a076-41f7-9723-0eba82f3542b; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+2,My right knee creaked loudly after I tried to walk on it without assistance.,non-rhetorical,Run: e3c18eea-a076-41f7-9723-0eba82f3542b; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+3,The therapist told me to focus on my breathing while I lay on the examination table.,non-rhetorical,Run: e3c18eea-a076-41f7-9723-0eba82f3542b; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+4,The foam roller felt uncomfortable under my lower back when I pressed down on it.,non-rhetorical,Run: e3c18eea-a076-41f7-9723-0eba82f3542b; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+5,I shifted my weight to the left when the therapist applied pressure to the right leg.,non-rhetorical,Run: e3c18eea-a076-41f7-9723-0eba82f3542b; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+6,The heat pack began to cool down after ten minutes in my hand.,non-rhetorical,Run: e3c18eea-a076-41f7-9723-0eba82f3542b; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+7,I felt a slight resistance when I tried to lift my arms overhead without support.,non-rhetorical,Run: e3c18eea-a076-41f7-9723-0eba82f3542b; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+8,The exercise ball popped when I stepped onto it without testing its firmness first.,non-rhetorical,Run: e3c18eea-a076-41f7-9723-0eba82f3542b; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+9,The therapist's voice was calm and soothing during the gentle stretching exercises.,non-rhetorical,Run: e3c18eea-a076-41f7-9723-0eba82f3542b; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+10,The stretching machine beeped loudly when I reached the maximum resistance setting.,non-rhetorical,Run: e3c18eea-a076-41f7-9723-0eba82f3542b; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+11,"After climbing the stairs, my left knee began to ache.",non-rhetorical,Run: 2b424b31-2f21-4911-8ef7-9ba6ec396280; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+12,The pain in my right ankle started to intensify as I walked.,non-rhetorical,Run: 2b424b31-2f21-4911-8ef7-9ba6ec396280; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+13,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 2b424b31-2f21-4911-8ef7-9ba6ec396280; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+14,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 2b424b31-2f21-4911-8ef7-9ba6ec396280; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+15,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 2b424b31-2f21-4911-8ef7-9ba6ec396280; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+16,"When I opened the can of soda, I noticed a faint smell of decay.",non-rhetorical,Run: 2b424b31-2f21-4911-8ef7-9ba6ec396280; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+17,The sensation in my left shoulder worsened after lifting the heavy bag.,non-rhetorical,Run: 2b424b31-2f21-4911-8ef7-9ba6ec396280; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+18,The cold compress on my elbow started to lose its cooling effect.,non-rhetorical,Run: 2b424b31-2f21-4911-8ef7-9ba6ec396280; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+19,"After drinking the glass of water, my throat felt slightly dry.",non-rhetorical,Run: 2b424b31-2f21-4911-8ef7-9ba6ec396280; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+20,My eyes began to itch after being in the bright sunlight.,non-rhetorical,Run: 2b424b31-2f21-4911-8ef7-9ba6ec396280; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+21,The nurse called my name and asked me to follow her to the triage desk.,non-rhetorical,Run: fa9693c0-2958-4349-bccd-b230a566af47; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+22,"As I walked in, I saw a doctor typing on a computer screen at the triage desk.",non-rhetorical,Run: fa9693c0-2958-4349-bccd-b230a566af47; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+23,The doctor looked up and asked me to take a seat next to a man with a large gash on his leg.,non-rhetorical,Run: fa9693c0-2958-4349-bccd-b230a566af47; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+24,The nurse took my temperature with a digital thermometer and wrote down the reading on a pad.,non-rhetorical,Run: fa9693c0-2958-4349-bccd-b230a566af47; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+25,I noticed that the doctor had two small bandages wrapped around his own wrist.,non-rhetorical,Run: fa9693c0-2958-4349-bccd-b230a566af47; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+26,The nurse started to clean and dress the gash on the man's leg with an antibacterial ointment.,non-rhetorical,Run: fa9693c0-2958-4349-bccd-b230a566af47; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+27,"As I waited, I saw a paramedic type 'stable' on a clipboard at the triage desk.",non-rhetorical,Run: fa9693c0-2958-4349-bccd-b230a566af47; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+28,The nurse handed me a triage form and asked me to fill out a few questions about my symptoms.,non-rhetorical,Run: fa9693c0-2958-4349-bccd-b230a566af47; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+29,The doctor then reviewed the man's chart and made a decision about his next steps.,non-rhetorical,Run: fa9693c0-2958-4349-bccd-b230a566af47; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+30,"After what felt like an hour, the nurse told me I could go to the waiting room and take a seat.",non-rhetorical,Run: fa9693c0-2958-4349-bccd-b230a566af47; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+31,My left wrist swells whenever I lift a heavy object.,non-rhetorical,Run: 8ccb4fa1-6fa6-426a-b2eb-ba41e7527fde; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+32,The dizziness lingers in my head when I stand up slowly.,non-rhetorical,Run: 8ccb4fa1-6fa6-426a-b2eb-ba41e7527fde; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+33,My ears feel congested and clogged with mucus now.,non-rhetorical,Run: 8ccb4fa1-6fa6-426a-b2eb-ba41e7527fde; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+34,The pharmacist explains that I must take the tablet with a glass of water.,non-rhetorical,Run: 8ccb4fa1-6fa6-426a-b2eb-ba41e7527fde; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+35,My knee clicks when I walk on uneven terrain today.,non-rhetorical,Run: 8ccb4fa1-6fa6-426a-b2eb-ba41e7527fde; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+36,The itching on my arm worsens after taking a hot shower.,non-rhetorical,Run: 8ccb4fa1-6fa6-426a-b2eb-ba41e7527fde; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+37,The numbness in my hand spreads from my elbow to my fingers now.,non-rhetorical,Run: 8ccb4fa1-6fa6-426a-b2eb-ba41e7527fde; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+38,My tongue feels rough and dry in my mouth at the moment.,non-rhetorical,Run: 8ccb4fa1-6fa6-426a-b2eb-ba41e7527fde; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+39,The pressure in my chest increases when I breathe deeply now.,non-rhetorical,Run: 8ccb4fa1-6fa6-426a-b2eb-ba41e7527fde; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+40,The stinging sensation in my eye persists after rubbing it hard.,non-rhetorical,Run: 8ccb4fa1-6fa6-426a-b2eb-ba41e7527fde; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+41,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: a888a701-0ee7-4fa8-a60b-91d83b6ebdf7; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+42,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: a888a701-0ee7-4fa8-a60b-91d83b6ebdf7; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+43,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: a888a701-0ee7-4fa8-a60b-91d83b6ebdf7; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+44,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: a888a701-0ee7-4fa8-a60b-91d83b6ebdf7; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+45,The doctor ordered a follow-up appointment for tomorrow.,non-rhetorical,Run: a888a701-0ee7-4fa8-a60b-91d83b6ebdf7; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+46,I noticed a small cut on my right index finger.,non-rhetorical,Run: a888a701-0ee7-4fa8-a60b-91d83b6ebdf7; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+47,The wound started bleeding about five minutes after I cut it.,non-rhetorical,Run: a888a701-0ee7-4fa8-a60b-91d83b6ebdf7; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+48,The pain from the injection subsided within twenty minutes.,non-rhetorical,Run: a888a701-0ee7-4fa8-a60b-91d83b6ebdf7; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+49,I experienced nausea for about an hour after eating lunch.,non-rhetorical,Run: a888a701-0ee7-4fa8-a60b-91d83b6ebdf7; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+50,The nurse told me to lie down on the bed to rest.,non-rhetorical,Run: a888a701-0ee7-4fa8-a60b-91d83b6ebdf7; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+51,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 4abf96b3-21b5-4c54-ac0d-e34c6b22de07; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+52,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 4abf96b3-21b5-4c54-ac0d-e34c6b22de07; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+53,I took four steps back to regain my balance on the icy floor.,non-rhetorical,Run: 4abf96b3-21b5-4c54-ac0d-e34c6b22de07; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+54,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 4abf96b3-21b5-4c54-ac0d-e34c6b22de07; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+55,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 4abf96b3-21b5-4c54-ac0d-e34c6b22de07; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+56,I waited nine minutes at the doctor's office for my appointment.,non-rhetorical,Run: 4abf96b3-21b5-4c54-ac0d-e34c6b22de07; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+57,My blood pressure read 120 over 80 millimeters before the exam.,non-rhetorical,Run: 4abf96b3-21b5-4c54-ac0d-e34c6b22de07; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+58,The nurse asked me to perform twenty push-ups during the physical.,non-rhetorical,Run: 4abf96b3-21b5-4c54-ac0d-e34c6b22de07; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+59,I experienced a 30-degree change in body temperature after using the hot tub.,non-rhetorical,Run: 4abf96b3-21b5-4c54-ac0d-e34c6b22de07; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+60,The doctor prescribed thirty milligrams of medication twice a day.,non-rhetorical,Run: 4abf96b3-21b5-4c54-ac0d-e34c6b22de07; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+61,I noticed my left knee ached after walking on the uneven sidewalk.,non-rhetorical,Run: e88bcefd-53af-4c2e-ad1a-c311f67927dc; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+62,The nurse's gentle touch helped calm my trembling hand.,non-rhetorical,Run: e88bcefd-53af-4c2e-ad1a-c311f67927dc; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+63,I told the doctor that my blood pressure was 130 over 90.,non-rhetorical,Run: e88bcefd-53af-4c2e-ad1a-c311f67927dc; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+64,The thermometer beeping sound startled me at first.,non-rhetorical,Run: e88bcefd-53af-4c2e-ad1a-c311f67927dc; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+65,I observed that my doctor took a few extra minutes to explain the results.,non-rhetorical,Run: e88bcefd-53af-4c2e-ad1a-c311f67927dc; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+66,The doctor's voice was softer when discussing my recent test results.,non-rhetorical,Run: e88bcefd-53af-4c2e-ad1a-c311f67927dc; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+67,I felt a slight stinging sensation in my left arm after the needle insertion.,non-rhetorical,Run: e88bcefd-53af-4c2e-ad1a-c311f67927dc; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+68,The doctor wrote something on my chart that I didn't understand immediately.,non-rhetorical,Run: e88bcefd-53af-4c2e-ad1a-c311f67927dc; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+69,"The nurse helped me locate the wheelchair, which was by the door.",non-rhetorical,Run: e88bcefd-53af-4c2e-ad1a-c311f67927dc; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+70,The nurse said I should drink eight glasses of water every day.,non-rhetorical,Run: e88bcefd-53af-4c2e-ad1a-c311f67927dc; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+71,The pharmacist measured out exactly 20 grams of powder on the scale.,non-rhetorical,Run: 57435006-a1ca-4f66-a79a-994caedcb566; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+72,I placed the tablet on the counter in front of me.,non-rhetorical,Run: 57435006-a1ca-4f66-a79a-994caedcb566; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+73,The pharmacist handed me a plastic cup with water in it.,non-rhetorical,Run: 57435006-a1ca-4f66-a79a-994caedcb566; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+74,I poured half the water into a glass and drank it slowly.,non-rhetorical,Run: 57435006-a1ca-4f66-a79a-994caedcb566; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+75,The pharmacist pointed to the instruction label on the packaging.,non-rhetorical,Run: 57435006-a1ca-4f66-a79a-994caedcb566; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+76,The pharmacy's clock read 14:47 as I waited in line.,non-rhetorical,Run: 57435006-a1ca-4f66-a79a-994caedcb566; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+77,"A customer stood next to me, checking the expiration date on a bottle.",non-rhetorical,Run: 57435006-a1ca-4f66-a79a-994caedcb566; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+78,I placed the remaining tablet in a pill box and closed the lid.,non-rhetorical,Run: 57435006-a1ca-4f66-a79a-994caedcb566; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+79,The pharmacist asked me to weigh my prescription at the scale.,non-rhetorical,Run: 57435006-a1ca-4f66-a79a-994caedcb566; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+80,I watched as the pharmacist counted out the correct number of capsules.,non-rhetorical,Run: 57435006-a1ca-4f66-a79a-994caedcb566; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+81,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 549d8547-ef2f-4a0b-b79c-0140c231263f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+82,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 549d8547-ef2f-4a0b-b79c-0140c231263f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+83,I swallowed three times to clear my throat before speaking.,non-rhetorical,Run: 549d8547-ef2f-4a0b-b79c-0140c231263f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+84,"When I coughed, the noise startled me and made me jump.",non-rhetorical,Run: 549d8547-ef2f-4a0b-b79c-0140c231263f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+85,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 549d8547-ef2f-4a0b-b79c-0140c231263f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+86,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 549d8547-ef2f-4a0b-b79c-0140c231263f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+87,"After walking upstairs, I felt lightheaded and sat down quickly.",non-rhetorical,Run: 549d8547-ef2f-4a0b-b79c-0140c231263f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+88,I turned my head to the right to see the doctor's face clearly.,non-rhetorical,Run: 549d8547-ef2f-4a0b-b79c-0140c231263f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+89,The doctor's voice changed when I was instructed to hold my breath.,non-rhetorical,Run: 549d8547-ef2f-4a0b-b79c-0140c231263f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+90,The sound of the medication being opened made me jump back.,non-rhetorical,Run: 549d8547-ef2f-4a0b-b79c-0140c231263f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+91,My left knee creaked when I stepped down from the exercise mat.,non-rhetorical,Run: 2c4eb72d-caff-458c-a18e-71de065e1ba9; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+92,I held my breath for ten seconds during the deep pressure exercise.,non-rhetorical,Run: 2c4eb72d-caff-458c-a18e-71de065e1ba9; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+93,The physical therapist's grip on my arm helped me maintain balance.,non-rhetorical,Run: 2c4eb72d-caff-458c-a18e-71de065e1ba9; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+94,My right ankle felt unstable when I shifted my weight onto it.,non-rhetorical,Run: 2c4eb72d-caff-458c-a18e-71de065e1ba9; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+95,"The therapist applied pressure to my lower back, causing me to exhale.",non-rhetorical,Run: 2c4eb72d-caff-458c-a18e-71de065e1ba9; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+96,The device beeped loudly when it reached the 50-pound weight setting.,non-rhetorical,Run: 2c4eb72d-caff-458c-a18e-71de065e1ba9; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+97,I released the grip on the bar after five successful lifts.,non-rhetorical,Run: 2c4eb72d-caff-458c-a18e-71de065e1ba9; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+98,"The therapist asked me to sit on the foam pad, and I felt a slight stretch in my legs.",non-rhetorical,Run: 2c4eb72d-caff-458c-a18e-71de065e1ba9; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+99,"I repeated the bending motion without assistance, and my knees felt stronger.",non-rhetorical,Run: 2c4eb72d-caff-458c-a18e-71de065e1ba9; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+100,"The trainer's voice guided me through the exercise, focusing on my breathing.",non-rhetorical,Run: 2c4eb72d-caff-458c-a18e-71de065e1ba9; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+101,The nurse's gloved hand grasped my arm while I sat at the triage desk.,non-rhetorical,Run: d09531bf-5d0e-4060-8a49-16bf046dc7c7; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+102,A low beep sounded on the nearby monitor as the doctor reviewed my chart.,non-rhetorical,Run: d09531bf-5d0e-4060-8a49-16bf046dc7c7; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+103,I stood up slowly from the examination table in response to the nurse's instruction.,non-rhetorical,Run: d09531bf-5d0e-4060-8a49-16bf046dc7c7; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+104,The triage nurse asked me to rate my pain level using the provided scale.,non-rhetorical,Run: d09531bf-5d0e-4060-8a49-16bf046dc7c7; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+105,The medical assistant's eyes scanned my chart before taking my blood pressure.,non-rhetorical,Run: d09531bf-5d0e-4060-8a49-16bf046dc7c7; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+106,The triage nurse instructed me to apply an ice pack to my injured area.,non-rhetorical,Run: d09531bf-5d0e-4060-8a49-16bf046dc7c7; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+107,"A nurse approached the triage desk with a chart in hand, speaking with the doctor.",non-rhetorical,Run: d09531bf-5d0e-4060-8a49-16bf046dc7c7; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+108,I took a seat in the waiting room and pulled out a magazine to pass the time.,non-rhetorical,Run: d09531bf-5d0e-4060-8a49-16bf046dc7c7; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+109,The nurse's voice remained calm and soothing as she explained my diagnosis.,non-rhetorical,Run: d09531bf-5d0e-4060-8a49-16bf046dc7c7; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+110,The triage nurse asked me to confirm my name and date of birth for the records.,non-rhetorical,Run: d09531bf-5d0e-4060-8a49-16bf046dc7c7; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+111,I felt a slight stinging sensation in my arm as the needle pierced the skin.,non-rhetorical,Run: fa621a44-9c81-4d4d-92f4-46d4781c1491; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+112,The antecubital vein I was injected from was visible just beneath the skin on the inside of my elbow.,non-rhetorical,Run: fa621a44-9c81-4d4d-92f4-46d4781c1491; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+113,"As the blood sample was collected, I noticed a small puncture wound on my skin.",non-rhetorical,Run: fa621a44-9c81-4d4d-92f4-46d4781c1491; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+114,A slight pinching sensation occurred when the blood collection tube was attached to the vein.,non-rhetorical,Run: fa621a44-9c81-4d4d-92f4-46d4781c1491; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+115,The vein on my left arm was wider than the one on my right arm.,non-rhetorical,Run: fa621a44-9c81-4d4d-92f4-46d4781c1491; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+116,The healthcare provider cleaned the area around the vein with an antiseptic wipe before inserting the needle.,non-rhetorical,Run: fa621a44-9c81-4d4d-92f4-46d4781c1491; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+117,The needle went in smoothly without any resistance or pain.,non-rhetorical,Run: fa621a44-9c81-4d4d-92f4-46d4781c1491; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+118,"As the needle was removed, I felt a slight pinch, but it was almost imperceptible.",non-rhetorical,Run: fa621a44-9c81-4d4d-92f4-46d4781c1491; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+119,The healthcare provider took my arm back after the blood sample was collected and applied gentle pressure.,non-rhetorical,Run: fa621a44-9c81-4d4d-92f4-46d4781c1491; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+120,My arm felt numb for a few seconds after the blood sample was taken.,non-rhetorical,Run: fa621a44-9c81-4d4d-92f4-46d4781c1491; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+121,The warmth from the cup of coffee spreads through my hands.,non-rhetorical,Run: 1820628a-e2a3-4da1-a171-5e0c35d3e944; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+122,My left ear feels muffled after I put on the earmuffs.,non-rhetorical,Run: 1820628a-e2a3-4da1-a171-5e0c35d3e944; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+123,The dull ache in my left knee intensifies as I bend it.,non-rhetorical,Run: 1820628a-e2a3-4da1-a171-5e0c35d3e944; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+124,The itching on my right ankle subsides after I apply the cream.,non-rhetorical,Run: 1820628a-e2a3-4da1-a171-5e0c35d3e944; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+125,I can feel the cool breeze on my skin as I walk outside.,non-rhetorical,Run: 1820628a-e2a3-4da1-a171-5e0c35d3e944; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+126,The burning sensation in my mouth lasts for several seconds after drinking the tea.,non-rhetorical,Run: 1820628a-e2a3-4da1-a171-5e0c35d3e944; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+127,The sensation of my feet touching the sand is soothing.,non-rhetorical,Run: 1820628a-e2a3-4da1-a171-5e0c35d3e944; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+128,A slight tingling in my left toe remains even after I wear socks.,non-rhetorical,Run: 1820628a-e2a3-4da1-a171-5e0c35d3e944; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+129,The feeling of my toes curled under the blanket is comforting.,non-rhetorical,Run: 1820628a-e2a3-4da1-a171-5e0c35d3e944; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+130,The smooth surface of the countertop feels cool against my fingertips.,non-rhetorical,Run: 1820628a-e2a3-4da1-a171-5e0c35d3e944; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+131,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: e6c86869-7eb9-4183-9dbe-837e879a8dde; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+132,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: e6c86869-7eb9-4183-9dbe-837e879a8dde; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+133,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: e6c86869-7eb9-4183-9dbe-837e879a8dde; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+134,I waited thirty minutes for the doctor to finish her notes.,non-rhetorical,Run: e6c86869-7eb9-4183-9dbe-837e879a8dde; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+135,The nurse counted out eight tablets for me to take.,non-rhetorical,Run: e6c86869-7eb9-4183-9dbe-837e879a8dde; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+136,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: e6c86869-7eb9-4183-9dbe-837e879a8dde; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+137,My blood pressure was 140/90 mmHg at the clinic.,non-rhetorical,Run: e6c86869-7eb9-4183-9dbe-837e879a8dde; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+138,I took three steps forward before feeling dizzy again.,non-rhetorical,Run: e6c86869-7eb9-4183-9dbe-837e879a8dde; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+139,The thermometer beeped at exactly 1:17 PM when it reached 98.6 degrees.,non-rhetorical,Run: e6c86869-7eb9-4183-9dbe-837e879a8dde; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+140,My arm felt heavy after the 50-pound weight was removed.,non-rhetorical,Run: e6c86869-7eb9-4183-9dbe-837e879a8dde; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+141,My right ankle feels warm after I got out of the hot tub.,non-rhetorical,Run: 51fa4ad0-c94e-42b1-af04-4aeb81b30c8e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+142,The physical therapist applied pressure to my lower back during the assessment.,non-rhetorical,Run: 51fa4ad0-c94e-42b1-af04-4aeb81b30c8e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+143,I have been experiencing numbness in my left arm for about an hour now.,non-rhetorical,Run: 51fa4ad0-c94e-42b1-af04-4aeb81b30c8e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+144,The therapist instructed me to breathe deeply and slowly during my first session.,non-rhetorical,Run: 51fa4ad0-c94e-42b1-af04-4aeb81b30c8e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+145,The massage therapist worked out the knots in my shoulder muscles during the session.,non-rhetorical,Run: 51fa4ad0-c94e-42b1-af04-4aeb81b30c8e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+146,I noticed a significant increase in pain in my left knee after I bent down to pick up a weight.,non-rhetorical,Run: 51fa4ad0-c94e-42b1-af04-4aeb81b30c8e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+147,The physical therapy equipment hummed loudly during my first treatment.,non-rhetorical,Run: 51fa4ad0-c94e-42b1-af04-4aeb81b30c8e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+148,The therapist measured my range of motion using a goniometer before my session.,non-rhetorical,Run: 51fa4ad0-c94e-42b1-af04-4aeb81b30c8e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+149,I felt a sudden jolt of pain in my lower back when I first started doing squats.,non-rhetorical,Run: 51fa4ad0-c94e-42b1-af04-4aeb81b30c8e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+150,My leg muscles ache after I ran the mile-long course during my first session.,non-rhetorical,Run: 51fa4ad0-c94e-42b1-af04-4aeb81b30c8e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+151,I received a call from my doctor's office at 9:05 AM.,non-rhetorical,Run: dde787d3-7f94-4b38-82c0-34e22548b5f5; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+152,The nurse informed me that my appointment was rescheduled for next Monday.,non-rhetorical,Run: dde787d3-7f94-4b38-82c0-34e22548b5f5; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+153,My mother answered the phone when I called to check on her condition.,non-rhetorical,Run: dde787d3-7f94-4b38-82c0-34e22548b5f5; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+154,The automated system instructed me to press 1 for English support.,non-rhetorical,Run: dde787d3-7f94-4b38-82c0-34e22548b5f5; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+155,I waited on hold for approximately 17 minutes before speaking to someone.,non-rhetorical,Run: dde787d3-7f94-4b38-82c0-34e22548b5f5; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+156,The representative explained that my insurance does not cover out-of-network services.,non-rhetorical,Run: dde787d3-7f94-4b38-82c0-34e22548b5f5; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+157,My health insurance company called me at 4:40 PM to discuss my policy.,non-rhetorical,Run: dde787d3-7f94-4b38-82c0-34e22548b5f5; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+158,The customer service representative asked me to confirm my address on the line.,non-rhetorical,Run: dde787d3-7f94-4b38-82c0-34e22548b5f5; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+159,The phone rang continuously for three minutes before someone picked up.,non-rhetorical,Run: dde787d3-7f94-4b38-82c0-34e22548b5f5; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+160,The automated system recorded a message stating the office hours were closed.,non-rhetorical,Run: dde787d3-7f94-4b38-82c0-34e22548b5f5; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+161,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 5b0ec0b1-3fd9-4461-8ce0-f3bddcd7c00d; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+162,I took my medication twice since morning.,non-rhetorical,Run: 5b0ec0b1-3fd9-4461-8ce0-f3bddcd7c00d; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+163,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 5b0ec0b1-3fd9-4461-8ce0-f3bddcd7c00d; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+164,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 5b0ec0b1-3fd9-4461-8ce0-f3bddcd7c00d; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+165,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 5b0ec0b1-3fd9-4461-8ce0-f3bddcd7c00d; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+166,I applied the ice pack for twenty minutes when I injured myself.,non-rhetorical,Run: 5b0ec0b1-3fd9-4461-8ce0-f3bddcd7c00d; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+167,The nurse gave me the shot in the right forearm.,non-rhetorical,Run: 5b0ec0b1-3fd9-4461-8ce0-f3bddcd7c00d; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+168,My headache subsided after I lay down for fifteen minutes.,non-rhetorical,Run: 5b0ec0b1-3fd9-4461-8ce0-f3bddcd7c00d; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+169,The doctor measured my blood pressure three times during the check-up.,non-rhetorical,Run: 5b0ec0b1-3fd9-4461-8ce0-f3bddcd7c00d; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+170,I felt a sharp pain in my right ankle after I tripped.,non-rhetorical,Run: 5b0ec0b1-3fd9-4461-8ce0-f3bddcd7c00d; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+171,I coughed when I woke up.,non-rhetorical,Run: af890c40-2611-448c-ba00-16989222746a; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+172,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: af890c40-2611-448c-ba00-16989222746a; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+173,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: af890c40-2611-448c-ba00-16989222746a; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+174,"When I swallowed the pill, it felt like it was stuck in my throat.",non-rhetorical,Run: af890c40-2611-448c-ba00-16989222746a; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+175,I turned my head to see the doctor's face clearly.,non-rhetorical,Run: af890c40-2611-448c-ba00-16989222746a; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+176,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: af890c40-2611-448c-ba00-16989222746a; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+177,I felt a sharp pain in my right knee when I fell down.,non-rhetorical,Run: af890c40-2611-448c-ba00-16989222746a; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+178,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: af890c40-2611-448c-ba00-16989222746a; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+179,Coughing up phlegm made me feel more congested.,non-rhetorical,Run: af890c40-2611-448c-ba00-16989222746a; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+180,My arm ached for a few minutes after I lifted the heavy bag.,non-rhetorical,Run: af890c40-2611-448c-ba00-16989222746a; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+181,The healthcare worker secured the vein on my arm before drawing blood.,non-rhetorical,Run: 3577a746-42f4-4f4f-a646-b6d2f6c784bd; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+182,Blood started flowing slowly into the collection tube at first.,non-rhetorical,Run: 3577a746-42f4-4f4f-a646-b6d2f6c784bd; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+183,I felt the needle being pushed into my arm just before it entered my skin.,non-rhetorical,Run: 3577a746-42f4-4f4f-a646-b6d2f6c784bd; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+184,The gauze pad covered my arm after the blood draw was complete.,non-rhetorical,Run: 3577a746-42f4-4f4f-a646-b6d2f6c784bd; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+185,The medical assistant held my arm steady during the procedure.,non-rhetorical,Run: 3577a746-42f4-4f4f-a646-b6d2f6c784bd; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+186,My arm felt cool and numb right after the needle was removed.,non-rhetorical,Run: 3577a746-42f4-4f4f-a646-b6d2f6c784bd; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+187,A tiny bead of blood welled up at the needle's entry site immediately.,non-rhetorical,Run: 3577a746-42f4-4f4f-a646-b6d2f6c784bd; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+188,The healthcare worker explained that some blood might have leaked onto my clothes.,non-rhetorical,Run: 3577a746-42f4-4f4f-a646-b6d2f6c784bd; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+189,The blood sample was placed into the refrigerator to stay cool afterward.,non-rhetorical,Run: 3577a746-42f4-4f4f-a646-b6d2f6c784bd; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+190,The sound of the needle being withdrawn from my arm lasted for only a few seconds.,non-rhetorical,Run: 3577a746-42f4-4f4f-a646-b6d2f6c784bd; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+191,The nurse checked my vital signs before administering the medication.,non-rhetorical,Run: 0746a333-1880-4cd3-ae54-9cecabbd6871; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+192,The technician adjusted my oxygen saturation monitor to 94%.,non-rhetorical,Run: 0746a333-1880-4cd3-ae54-9cecabbd6871; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+193,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 0746a333-1880-4cd3-ae54-9cecabbd6871; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+194,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 0746a333-1880-4cd3-ae54-9cecabbd6871; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+195,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 0746a333-1880-4cd3-ae54-9cecabbd6871; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+196,The doctor prescribed antibiotics for the infection.,non-rhetorical,Run: 0746a333-1880-4cd3-ae54-9cecabbd6871; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+197,The nurse explained that I should take the tablet with food.,non-rhetorical,Run: 0746a333-1880-4cd3-ae54-9cecabbd6871; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+198,The technician inserted the IV line at the back of my hand.,non-rhetorical,Run: 0746a333-1880-4cd3-ae54-9cecabbd6871; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+199,My blood pressure monitor beeps loudly when I sit up from a lying position.,non-rhetorical,Run: 0746a333-1880-4cd3-ae54-9cecabbd6871; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+200,The doctor asked me to remove my shirt for the examination.,non-rhetorical,Run: 0746a333-1880-4cd3-ae54-9cecabbd6871; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+201,My left ankle aches as I stand on the edge of the bed.,non-rhetorical,Run: c4858051-2948-46ac-baea-1d4d451f0170; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+202,The pain in my lower back intensifies when I bend down to pick up the laundry.,non-rhetorical,Run: c4858051-2948-46ac-baea-1d4d451f0170; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+203,My stomach growls loudly after I skipped breakfast at the coffee shop.,non-rhetorical,Run: c4858051-2948-46ac-baea-1d4d451f0170; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+204,I feel a slight tingling sensation in my right arm as I type on the keyboard.,non-rhetorical,Run: c4858051-2948-46ac-baea-1d4d451f0170; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+205,The warmth spreads across my forehead when I sit by the radiator.,non-rhetorical,Run: c4858051-2948-46ac-baea-1d4d451f0170; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+206,I experience a dry feeling in my mouth every time I eat a cold meal.,non-rhetorical,Run: c4858051-2948-46ac-baea-1d4d451f0170; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+207,The numbness in my right toe remains even when I wiggle it.,non-rhetorical,Run: c4858051-2948-46ac-baea-1d4d451f0170; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+208,The itchiness on my scalp intensifies as I scratch it behind my ear.,non-rhetorical,Run: c4858051-2948-46ac-baea-1d4d451f0170; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+209,The burning sensation in my chest lingers even after I take a sip of water.,non-rhetorical,Run: c4858051-2948-46ac-baea-1d4d451f0170; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+210,My left knee creaks with discomfort as I stand up from the couch.,non-rhetorical,Run: c4858051-2948-46ac-baea-1d4d451f0170; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+211,This is the medication I took yesterday morning.,non-rhetorical,Run: b56ceaac-ec8f-483c-844f-deb018d6b853; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+212,I noticed my throat had been itchy for several hours before bed.,non-rhetorical,Run: b56ceaac-ec8f-483c-844f-deb018d6b853; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+213,"When I first woke up this morning, my knee hurt more than usual.",non-rhetorical,Run: b56ceaac-ec8f-483c-844f-deb018d6b853; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+214,My skin felt warmer on my right arm after I used the sauna.,non-rhetorical,Run: b56ceaac-ec8f-483c-844f-deb018d6b853; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+215,The doctor said I had to avoid bending down for a few days after surgery.,non-rhetorical,Run: b56ceaac-ec8f-483c-844f-deb018d6b853; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+216,My hands were cold and clammy when I arrived at the clinic.,non-rhetorical,Run: b56ceaac-ec8f-483c-844f-deb018d6b853; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+217,The medication started to take effect about an hour after I took it.,non-rhetorical,Run: b56ceaac-ec8f-483c-844f-deb018d6b853; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+218,My ears popped while I was changing altitude yesterday.,non-rhetorical,Run: b56ceaac-ec8f-483c-844f-deb018d6b853; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+219,"After eating a big dinner, I began to feel a bit lightheaded.",non-rhetorical,Run: b56ceaac-ec8f-483c-844f-deb018d6b853; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+220,"When I put on my contact lenses, my eyes felt slightly irritated.",non-rhetorical,Run: b56ceaac-ec8f-483c-844f-deb018d6b853; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+221,My right knee creaked loudly after I jumped onto the exercise ball.,non-rhetorical,Run: 95e4c453-d75d-4004-a46d-9480f2e22630; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+222,The physical therapist held my arm for support during the squat exercise.,non-rhetorical,Run: 95e4c453-d75d-4004-a46d-9480f2e22630; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+223,The weight of the resistance band was evenly distributed across my shoulder.,non-rhetorical,Run: 95e4c453-d75d-4004-a46d-9480f2e22630; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+224,The doctor checked my left ankle after I twisted it during the balance test.,non-rhetorical,Run: 95e4c453-d75d-4004-a46d-9480f2e22630; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+225,My breathing quickened slightly when I started the cardio machine workout.,non-rhetorical,Run: 95e4c453-d75d-4004-a46d-9480f2e22630; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+226,The orthopedic shoe felt stiff and uncomfortable on my foot.,non-rhetorical,Run: 95e4c453-d75d-4004-a46d-9480f2e22630; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+227,The therapist asked me to stand up straight with my feet shoulder-width apart.,non-rhetorical,Run: 95e4c453-d75d-4004-a46d-9480f2e22630; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+228,I felt a slight tingling sensation in my calf muscle after the leg press.,non-rhetorical,Run: 95e4c453-d75d-4004-a46d-9480f2e22630; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+229,The equipment alarm went off during the weightlifting exercise.,non-rhetorical,Run: 95e4c453-d75d-4004-a46d-9480f2e22630; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+230,The trainer showed me how to properly lift the dumbbell with my wrist stabilized.,non-rhetorical,Run: 95e4c453-d75d-4004-a46d-9480f2e22630; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+231,My lower back hurt when I sat down.,non-rhetorical,Run: b34bc681-183d-4c68-bfd5-f445236c7804; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+232,My left knee feels tender after the soccer match.,non-rhetorical,Run: b34bc681-183d-4c68-bfd5-f445236c7804; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+233,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: b34bc681-183d-4c68-bfd5-f445236c7804; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+234,My right eye stings after a minor collision.,non-rhetorical,Run: b34bc681-183d-4c68-bfd5-f445236c7804; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+235,My throat has a faint scratchy feeling when I swallow.,non-rhetorical,Run: b34bc681-183d-4c68-bfd5-f445236c7804; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+236,The itching on my arm subsides after I apply calamine lotion.,non-rhetorical,Run: b34bc681-183d-4c68-bfd5-f445236c7804; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+237,My left ankle feels unstable when I stand on one foot.,non-rhetorical,Run: b34bc681-183d-4c68-bfd5-f445236c7804; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+238,My lower abdomen tightens when I eat spicy food.,non-rhetorical,Run: b34bc681-183d-4c68-bfd5-f445236c7804; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+239,The cold sensation in my hand decreases when I rub it with my other hand.,non-rhetorical,Run: b34bc681-183d-4c68-bfd5-f445236c7804; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+240,My ears feel plugged when I take a shower.,non-rhetorical,Run: b34bc681-183d-4c68-bfd5-f445236c7804; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+241,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 9a8932ef-f5b7-47d7-b664-e35fd620f227; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+242,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 9a8932ef-f5b7-47d7-b664-e35fd620f227; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+243,I took two doses of medication as instructed by the doctor.,non-rhetorical,Run: 9a8932ef-f5b7-47d7-b664-e35fd620f227; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+244,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 9a8932ef-f5b7-47d7-b664-e35fd620f227; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+245,The nurse explained that I should take the tablet with food.,non-rhetorical,Run: 9a8932ef-f5b7-47d7-b664-e35fd620f227; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+246,I waited forty-five minutes before my appointment started.,non-rhetorical,Run: 9a8932ef-f5b7-47d7-b664-e35fd620f227; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+247,My heart rate increased to 120 beats per minute after exercise.,non-rhetorical,Run: 9a8932ef-f5b7-47d7-b664-e35fd620f227; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+248,The doctor prescribed 500mg of antibiotics for my infection.,non-rhetorical,Run: 9a8932ef-f5b7-47d7-b664-e35fd620f227; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+249,My blood pressure dropped to 90/60 mmHg after medication.,non-rhetorical,Run: 9a8932ef-f5b7-47d7-b664-e35fd620f227; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+250,I walked five miles without feeling tired after taking the new supplement.,non-rhetorical,Run: 9a8932ef-f5b7-47d7-b664-e35fd620f227; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+251,The nurse applied a new bandage to my arm.,non-rhetorical,Run: 44b8f4e3-6942-473e-932e-df0a8edfbfb6; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+252,My right knee creaked loudly when I walked upstairs.,non-rhetorical,Run: 44b8f4e3-6942-473e-932e-df0a8edfbfb6; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+253,The technician adjusted my ECG electrodes carefully.,non-rhetorical,Run: 44b8f4e3-6942-473e-932e-df0a8edfbfb6; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+254,I felt a sharp pain in my left rib cage when I took a deep breath.,non-rhetorical,Run: 44b8f4e3-6942-473e-932e-df0a8edfbfb6; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+255,My vision blurred briefly when I looked at the computer screen.,non-rhetorical,Run: 44b8f4e3-6942-473e-932e-df0a8edfbfb6; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+256,The doctor explained that the wound was about six inches long.,non-rhetorical,Run: 44b8f4e3-6942-473e-932e-df0a8edfbfb6; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+257,My left ankle swelled slightly after I walked for more than an hour.,non-rhetorical,Run: 44b8f4e3-6942-473e-932e-df0a8edfbfb6; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+258,The nurse injected a small amount of liquid into my right eye.,non-rhetorical,Run: 44b8f4e3-6942-473e-932e-df0a8edfbfb6; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+259,My stomach churned rapidly after eating the spicy food.,non-rhetorical,Run: 44b8f4e3-6942-473e-932e-df0a8edfbfb6; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+260,The physical therapist helped me stand up from the wheelchair.,non-rhetorical,Run: 44b8f4e3-6942-473e-932e-df0a8edfbfb6; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+261,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 7bd98490-35db-4797-9113-470cea0c0ce3; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+262,I had a fever of 39.1 degrees when I woke up in the morning.,non-rhetorical,Run: 7bd98490-35db-4797-9113-470cea0c0ce3; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+263,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 7bd98490-35db-4797-9113-470cea0c0ce3; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+264,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 7bd98490-35db-4797-9113-470cea0c0ce3; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+265,My blood pressure was measured at 130/80 mmHg yesterday afternoon.,non-rhetorical,Run: 7bd98490-35db-4797-9113-470cea0c0ce3; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+266,The doctor asked me to hold out my hand for examination.,non-rhetorical,Run: 7bd98490-35db-4797-9113-470cea0c0ce3; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+267,I was prescribed 500mg of ibuprofen twice a day.,non-rhetorical,Run: 7bd98490-35db-4797-9113-470cea0c0ce3; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+268,The nurse gave me a new gown to wear for my X-ray.,non-rhetorical,Run: 7bd98490-35db-4797-9113-470cea0c0ce3; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+269,My temperature read 37.7 degrees after I drank some water.,non-rhetorical,Run: 7bd98490-35db-4797-9113-470cea0c0ce3; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+270,The doctor told me that the injection would hurt for a few seconds.,non-rhetorical,Run: 7bd98490-35db-4797-9113-470cea0c0ce3; Model: llama-3.2-3b-instruct; Prompted modifier: information-exchange
+271,I was on hold for about 5 minutes when I felt my heart rate increase.,non-rhetorical,Run: 96c2ac43-77af-4a95-93ec-31b2f0c24d30; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+272,The automated voice told me to press 1 for the billing department.,non-rhetorical,Run: 96c2ac43-77af-4a95-93ec-31b2f0c24d30; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+273,My throat was dry and scratchy when I was transferred to a representative.,non-rhetorical,Run: 96c2ac43-77af-4a95-93ec-31b2f0c24d30; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+274,I waited for about 20 seconds before a new voice picked up.,non-rhetorical,Run: 96c2ac43-77af-4a95-93ec-31b2f0c24d30; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+275,The woman explained that my account was overdue for payment.,non-rhetorical,Run: 96c2ac43-77af-4a95-93ec-31b2f0c24d30; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+276,I could hear the sound of papers shuffling in the background.,non-rhetorical,Run: 96c2ac43-77af-4a95-93ec-31b2f0c24d30; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+277,The representative asked me to confirm my name and date of birth.,non-rhetorical,Run: 96c2ac43-77af-4a95-93ec-31b2f0c24d30; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+278,"I tried to speak clearly, but my voice was hoarse from lack of use.",non-rhetorical,Run: 96c2ac43-77af-4a95-93ec-31b2f0c24d30; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+279,The woman told me that she would need to verify some information with my employer.,non-rhetorical,Run: 96c2ac43-77af-4a95-93ec-31b2f0c24d30; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+280,The call was disconnected when the representative hung up.,non-rhetorical,Run: 96c2ac43-77af-4a95-93ec-31b2f0c24d30; Model: llama-3.2-3b-instruct; Prompted modifier: phone-callback
+281,"After climbing the stairs, I noticed my left knee felt a bit stiffer than usual.",non-rhetorical,Run: e8c83d5a-77fc-4ffc-91f3-1338f49aaac8; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+282,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: e8c83d5a-77fc-4ffc-91f3-1338f49aaac8; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+283,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: e8c83d5a-77fc-4ffc-91f3-1338f49aaac8; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+284,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: e8c83d5a-77fc-4ffc-91f3-1338f49aaac8; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+285,"Upon waking, I discovered a small red rash on my left forearm.",non-rhetorical,Run: e8c83d5a-77fc-4ffc-91f3-1338f49aaac8; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+286,The injection caused a slight swelling in my upper right arm.,non-rhetorical,Run: e8c83d5a-77fc-4ffc-91f3-1338f49aaac8; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+287,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: e8c83d5a-77fc-4ffc-91f3-1338f49aaac8; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+288,"After eating the meal, my nausea started to subside.",non-rhetorical,Run: e8c83d5a-77fc-4ffc-91f3-1338f49aaac8; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+289,The medication started to take effect within thirty minutes of being administered.,non-rhetorical,Run: e8c83d5a-77fc-4ffc-91f3-1338f49aaac8; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+290,"As I lay in bed, I felt my back muscles relax slightly.",non-rhetorical,Run: e8c83d5a-77fc-4ffc-91f3-1338f49aaac8; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+291,The nurse asked me to take a seat on the examination table.,non-rhetorical,Run: a933f0cb-c1ff-4baa-81a8-417992b6a258; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+292,I pulled up my sleeve to expose the area on my left arm where the bandage is.,non-rhetorical,Run: a933f0cb-c1ff-4baa-81a8-417992b6a258; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+293,The medical assistant took my vitals and recorded my blood pressure in the triage area.,non-rhetorical,Run: a933f0cb-c1ff-4baa-81a8-417992b6a258; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+294,My heart rate spiked at 120 beats per minute when I was wheeled into the emergency room.,non-rhetorical,Run: a933f0cb-c1ff-4baa-81a8-417992b6a258; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+295,The ECG machine beeped softly as it recorded my heart rhythm.,non-rhetorical,Run: a933f0cb-c1ff-4baa-81a8-417992b6a258; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+296,The nurse explained that I would be receiving oxygen through a nasal tube.,non-rhetorical,Run: a933f0cb-c1ff-4baa-81a8-417992b6a258; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+297,A doctor checked my pupils and stated they were equal in size.,non-rhetorical,Run: a933f0cb-c1ff-4baa-81a8-417992b6a258; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+298,"The triage nurse called out my name over the intercom, asking me to follow her.",non-rhetorical,Run: a933f0cb-c1ff-4baa-81a8-417992b6a258; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+299,My breathing quickened as I walked into the exam room with the doctor.,non-rhetorical,Run: a933f0cb-c1ff-4baa-81a8-417992b6a258; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+300,The nurse applied a cold compress to my forehead to help reduce the swelling.,non-rhetorical,Run: a933f0cb-c1ff-4baa-81a8-417992b6a258; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+301,The therapist applied gentle pressure to my left ankle while I performed the ankle mobilization exercise.,non-rhetorical,Run: 81e4ca13-76b2-4e0f-984c-d478dd5eca0f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+302,My right knee creaked as I walked down the stairs before the physical therapy session.,non-rhetorical,Run: 81e4ca13-76b2-4e0f-984c-d478dd5eca0f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+303,The therapist explained that I should maintain proper posture during balance training.,non-rhetorical,Run: 81e4ca13-76b2-4e0f-984c-d478dd5eca0f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+304,I shifted my weight onto my right leg when standing on one foot for balance exercises.,non-rhetorical,Run: 81e4ca13-76b2-4e0f-984c-d478dd5eca0f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+305,My right hand grasped the grip of the resistance band while doing the single-leg squat.,non-rhetorical,Run: 81e4ca13-76b2-4e0f-984c-d478dd5eca0f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+306,The therapist had me lie on my back for the first time that day without the use of a foam pad.,non-rhetorical,Run: 81e4ca13-76b2-4e0f-984c-d478dd5eca0f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+307,"During the bracing exercise, I struggled to lift my left leg due to stiffness.",non-rhetorical,Run: 81e4ca13-76b2-4e0f-984c-d478dd5eca0f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+308,My left calf muscle ached slightly after performing multiple sets of calf raises.,non-rhetorical,Run: 81e4ca13-76b2-4e0f-984c-d478dd5eca0f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+309,The therapist adjusted the straps on my orthotics for a more secure fit during walking.,non-rhetorical,Run: 81e4ca13-76b2-4e0f-984c-d478dd5eca0f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+310,"The balance beam felt uneven under my feet, causing me to lose my balance.",non-rhetorical,Run: 81e4ca13-76b2-4e0f-984c-d478dd5eca0f; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+311,The technician adjusted my oxygen mask for the fifth time during the procedure.,non-rhetorical,Run: fbea5228-7d51-488f-ab02-078acab6e98d; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+312,My left knee ached more after the doctor performed the physical exam.,non-rhetorical,Run: fbea5228-7d51-488f-ab02-078acab6e98d; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+313,The nurse gave me a thermometer to use at home to check my temperature.,non-rhetorical,Run: fbea5228-7d51-488f-ab02-078acab6e98d; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+314,The dizziness lasted for about thirty seconds when I stood up from the wheelchair.,non-rhetorical,Run: fbea5228-7d51-488f-ab02-078acab6e98d; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+315,The pharmacy staff measured out an exact one-eighth teaspoon of medication into the bottle.,non-rhetorical,Run: fbea5228-7d51-488f-ab02-078acab6e98d; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+316,The doctor explained that I should take the tablet with food before bedtime tonight.,non-rhetorical,Run: fbea5228-7d51-488f-ab02-078acab6e98d; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+317,My right hand felt numb and tingly after being in the cold water for too long.,non-rhetorical,Run: fbea5228-7d51-488f-ab02-078acab6e98d; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+318,The nurse administered the epidural injection near the end of my labor.,non-rhetorical,Run: fbea5228-7d51-488f-ab02-078acab6e98d; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+319,My temperature read 38.4 degrees before I went to bed last night.,non-rhetorical,Run: fbea5228-7d51-488f-ab02-078acab6e98d; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+320,The doctor cleaned and disinfected my IV site for the third time that day.,non-rhetorical,Run: fbea5228-7d51-488f-ab02-078acab6e98d; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+321,I woke up at 6 AM feeling the warmth of the sun on my skin.,non-rhetorical,Run: ee5bca72-07c9-4655-bc06-b6616ad87b5e; Model: llama-3.2-3b-instruct; Prompted modifier: recovery-at-home
+322,The pain in my right knee started about an hour after I stepped out of bed.,non-rhetorical,Run: ee5bca72-07c9-4655-bc06-b6616ad87b5e; Model: llama-3.2-3b-instruct; Prompted modifier: recovery-at-home
+323,The medication I took before bedtime seemed to take effect as I started to feel more rested.,non-rhetorical,Run: ee5bca72-07c9-4655-bc06-b6616ad87b5e; Model: llama-3.2-3b-instruct; Prompted modifier: recovery-at-home
+324,My chest tightness began to subside as I sat down on the couch.,non-rhetorical,Run: ee5bca72-07c9-4655-bc06-b6616ad87b5e; Model: llama-3.2-3b-instruct; Prompted modifier: recovery-at-home
+325,"I felt a slight improvement in my breathing when I started taking slow, deep breaths.",non-rhetorical,Run: ee5bca72-07c9-4655-bc06-b6616ad87b5e; Model: llama-3.2-3b-instruct; Prompted modifier: recovery-at-home
+326,The cool breeze outside made me shiver slightly as I sat on the porch.,non-rhetorical,Run: ee5bca72-07c9-4655-bc06-b6616ad87b5e; Model: llama-3.2-3b-instruct; Prompted modifier: recovery-at-home
+327,The numbness in my left arm persisted for about an hour after the doctor's appointment.,non-rhetorical,Run: ee5bca72-07c9-4655-bc06-b6616ad87b5e; Model: llama-3.2-3b-instruct; Prompted modifier: recovery-at-home
+328,I noticed a slight decrease in my heart rate as I walked around the room.,non-rhetorical,Run: ee5bca72-07c9-4655-bc06-b6616ad87b5e; Model: llama-3.2-3b-instruct; Prompted modifier: recovery-at-home
+329,The warmth from the shower helped to ease the stiffness in my back as I got out.,non-rhetorical,Run: ee5bca72-07c9-4655-bc06-b6616ad87b5e; Model: llama-3.2-3b-instruct; Prompted modifier: recovery-at-home
+330,The medication I took this morning seems to be helping with my nausea.,non-rhetorical,Run: ee5bca72-07c9-4655-bc06-b6616ad87b5e; Model: llama-3.2-3b-instruct; Prompted modifier: recovery-at-home
+331,I feel a sharp pain in my lower abdomen as I take a deep breath.,non-rhetorical,Run: f26690af-aafe-41a0-a271-e590ec7d02d1; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+332,My left ankle feels warm to the touch.,non-rhetorical,Run: f26690af-aafe-41a0-a271-e590ec7d02d1; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+333,The itching on my scalp is slightly worse after I scratch it.,non-rhetorical,Run: f26690af-aafe-41a0-a271-e590ec7d02d1; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+334,I experience a gentle buzzing in my left ear right now.,non-rhetorical,Run: f26690af-aafe-41a0-a271-e590ec7d02d1; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+335,The pressure in my right knee increases with each step.,non-rhetorical,Run: f26690af-aafe-41a0-a271-e590ec7d02d1; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+336,A dull ache develops in my lower back as I stand.,non-rhetorical,Run: f26690af-aafe-41a0-a271-e590ec7d02d1; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+337,My tongue tastes metallic when I lick it.,non-rhetorical,Run: f26690af-aafe-41a0-a271-e590ec7d02d1; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+338,The numbness in my right arm grows slightly as I move my elbow.,non-rhetorical,Run: f26690af-aafe-41a0-a271-e590ec7d02d1; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+339,My ears feel plugged with a slight ringing now.,non-rhetorical,Run: f26690af-aafe-41a0-a271-e590ec7d02d1; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+340,The dryness in my throat is more noticeable when I swallow.,non-rhetorical,Run: f26690af-aafe-41a0-a271-e590ec7d02d1; Model: llama-3.2-3b-instruct; Prompted modifier: present-tense
+341,I've experienced a tingling sensation in my right hand when I touched the hot stove for twenty minutes.,non-rhetorical,Run: fe24316a-7fb3-4f75-bd81-cdfa7de07275; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+342,The pressure on my right ankle has increased by two centimeters twice since morning.,non-rhetorical,Run: fe24316a-7fb3-4f75-bd81-cdfa7de07275; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+343,The sensation of my left knee creaking has persisted for nearly three hours since the accident.,non-rhetorical,Run: fe24316a-7fb3-4f75-bd81-cdfa7de07275; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+344,My left ear feels plugged up now that I've been on an airplane for twenty-five minutes.,non-rhetorical,Run: fe24316a-7fb3-4f75-bd81-cdfa7de07275; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+345,The tightness in my lower back has eased since I lay down for five hours.,non-rhetorical,Run: fe24316a-7fb3-4f75-bd81-cdfa7de07275; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+346,My left shoulder feels sore after I lifted the heavy box for thirty seconds.,non-rhetorical,Run: fe24316a-7fb3-4f75-bd81-cdfa7de07275; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+347,The numbness in my right foot started immediately after I walked on the cold floor.,non-rhetorical,Run: fe24316a-7fb3-4f75-bd81-cdfa7de07275; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+348,My left arm feels heavy now that I've been sitting for one hour without moving.,non-rhetorical,Run: fe24316a-7fb3-4f75-bd81-cdfa7de07275; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+349,The pain in my right elbow has decreased since I applied the ice pack for fifteen minutes.,non-rhetorical,Run: fe24316a-7fb3-4f75-bd81-cdfa7de07275; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+350,I've been experiencing a dry sensation in my mouth since I brushed my teeth with the new toothpaste.,non-rhetorical,Run: fe24316a-7fb3-4f75-bd81-cdfa7de07275; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+351,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 323e61e9-ede7-4dce-bdb3-ee87aaed14af; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+352,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 323e61e9-ede7-4dce-bdb3-ee87aaed14af; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+353,My left ankle felt warm and tender after I played soccer.,non-rhetorical,Run: 323e61e9-ede7-4dce-bdb3-ee87aaed14af; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+354,My lower back hurt when I woke up this morning.,non-rhetorical,Run: 323e61e9-ede7-4dce-bdb3-ee87aaed14af; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+355,My knee locked up suddenly when I jumped over the obstacle.,non-rhetorical,Run: 323e61e9-ede7-4dce-bdb3-ee87aaed14af; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+356,My left eye watered slightly after I inhaled the dust.,non-rhetorical,Run: 323e61e9-ede7-4dce-bdb3-ee87aaed14af; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+357,The rash on my arm grew larger and itched more after two days.,non-rhetorical,Run: 323e61e9-ede7-4dce-bdb3-ee87aaed14af; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+358,My tongue felt rough and swollen after eating the spicy dish.,non-rhetorical,Run: 323e61e9-ede7-4dce-bdb3-ee87aaed14af; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+359,The pain in my right hand subsided quickly after I applied ice.,non-rhetorical,Run: 323e61e9-ede7-4dce-bdb3-ee87aaed14af; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+360,My lower left back throbbed continuously throughout the day.,non-rhetorical,Run: 323e61e9-ede7-4dce-bdb3-ee87aaed14af; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+361,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 03c96818-2a3b-4ca3-b9f6-8df558f8d197; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+362,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 03c96818-2a3b-4ca3-b9f6-8df558f8d197; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+363,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 03c96818-2a3b-4ca3-b9f6-8df558f8d197; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+364,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: 03c96818-2a3b-4ca3-b9f6-8df558f8d197; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+365,I experienced numbness in my right arm after the accident.,non-rhetorical,Run: 03c96818-2a3b-4ca3-b9f6-8df558f8d197; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+366,I noticed the rash on my leg appeared after using the new soap.,non-rhetorical,Run: 03c96818-2a3b-4ca3-b9f6-8df558f8d197; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+367,My back ached intensely when I bent down to pick something up.,non-rhetorical,Run: 03c96818-2a3b-4ca3-b9f6-8df558f8d197; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+368,The doctor told me I should apply ice to reduce swelling.,non-rhetorical,Run: 03c96818-2a3b-4ca3-b9f6-8df558f8d197; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+369,I felt a slight stinging sensation in my mouth after brushing my teeth.,non-rhetorical,Run: 03c96818-2a3b-4ca3-b9f6-8df558f8d197; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+370,The injection felt cold and uncomfortable in my arm.,non-rhetorical,Run: 03c96818-2a3b-4ca3-b9f6-8df558f8d197; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+371,The nurse examined my arm after the fall.,non-rhetorical,Run: d5d64258-9cc0-44de-ac3a-f92a4102f513; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+372,I felt the cool air on my face as I lay on the stretcher.,non-rhetorical,Run: d5d64258-9cc0-44de-ac3a-f92a4102f513; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+373,The beeping machine in the corner of the room was loud when I woke up.,non-rhetorical,Run: d5d64258-9cc0-44de-ac3a-f92a4102f513; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+374,The doctor explained that I should drink plenty of fluids after surgery.,non-rhetorical,Run: d5d64258-9cc0-44de-ac3a-f92a4102f513; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+375,The nurse took my temperature with the thermometer in her hand.,non-rhetorical,Run: d5d64258-9cc0-44de-ac3a-f92a4102f513; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+376,The warm lights in the triage room were soft and gentle on my skin.,non-rhetorical,Run: d5d64258-9cc0-44de-ac3a-f92a4102f513; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+377,I was able to hear the murmur of conversation from the other patients.,non-rhetorical,Run: d5d64258-9cc0-44de-ac3a-f92a4102f513; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+378,The nurse asked me to stand up and walk around the room slowly.,non-rhetorical,Run: d5d64258-9cc0-44de-ac3a-f92a4102f513; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+379,The doctor checked my pulse with her stethoscope before speaking to me.,non-rhetorical,Run: d5d64258-9cc0-44de-ac3a-f92a4102f513; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+380,The clipboard with my chart lay open on the examination table.,non-rhetorical,Run: d5d64258-9cc0-44de-ac3a-f92a4102f513; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+381,I've been standing at the triage desk for about an hour when I started to feel lightheaded.,non-rhetorical,Run: 28f571c3-2cbd-47aa-bef3-2f1565c10d1e; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+382,The nurse assigned to my case asked me to confirm my name before beginning treatment.,non-rhetorical,Run: 28f571c3-2cbd-47aa-bef3-2f1565c10d1e; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+383,My heart rate has increased by about 10 beats per minute since I received the blood pressure reading.,non-rhetorical,Run: 28f571c3-2cbd-47aa-bef3-2f1565c10d1e; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+384,The doctor explained that I need to remove the bandage that's been covering my wound.,non-rhetorical,Run: 28f571c3-2cbd-47aa-bef3-2f1565c10d1e; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+385,"The nurse practitioner measured my vital signs, including oxygen saturation, before administering oxygen.",non-rhetorical,Run: 28f571c3-2cbd-47aa-bef3-2f1565c10d1e; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+386,I was sitting in the waiting area for about 20 minutes before it was my turn to be seen.,non-rhetorical,Run: 28f571c3-2cbd-47aa-bef3-2f1565c10d1e; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+387,My temperature took an abrupt drop to 97.6 degrees after I used the bathroom.,non-rhetorical,Run: 28f571c3-2cbd-47aa-bef3-2f1565c10d1e; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+388,The nurse told me that I would be seen by the attending physician within the next 15 minutes.,non-rhetorical,Run: 28f571c3-2cbd-47aa-bef3-2f1565c10d1e; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+389,The doctor's assistant helped me transfer to the examination table before starting the physical examination.,non-rhetorical,Run: 28f571c3-2cbd-47aa-bef3-2f1565c10d1e; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+390,The nurse asked me if I had any questions or concerns about my treatment plan during the check-in process.,non-rhetorical,Run: 28f571c3-2cbd-47aa-bef3-2f1565c10d1e; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+391,The pharmacist counted out my prescription into individual pills.,non-rhetorical,Run: 6fba7f25-a9ab-409d-a06f-93ee0e50c04f; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+392,I stood at the counter as the pharmacist weighed my medication.,non-rhetorical,Run: 6fba7f25-a9ab-409d-a06f-93ee0e50c04f; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+393,The barcode scanner beeped as the pharmacist scanned my insurance card.,non-rhetorical,Run: 6fba7f25-a9ab-409d-a06f-93ee0e50c04f; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+394,The pharmacist asked me to confirm the prescription before filling it.,non-rhetorical,Run: 6fba7f25-a9ab-409d-a06f-93ee0e50c04f; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+395,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 6fba7f25-a9ab-409d-a06f-93ee0e50c04f; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+396,The pharmacist handed me a bottle of pain medication with a label.,non-rhetorical,Run: 6fba7f25-a9ab-409d-a06f-93ee0e50c04f; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+397,The pharmacist checked my identification before filling my prescription.,non-rhetorical,Run: 6fba7f25-a9ab-409d-a06f-93ee0e50c04f; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+398,The pharmacist measured out the correct dosage of pills into a container.,non-rhetorical,Run: 6fba7f25-a9ab-409d-a06f-93ee0e50c04f; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+399,The pharmacist looked at me as I asked about potential side effects.,non-rhetorical,Run: 6fba7f25-a9ab-409d-a06f-93ee0e50c04f; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+400,The pharmacist handed me a bag containing my completed prescription.,non-rhetorical,Run: 6fba7f25-a9ab-409d-a06f-93ee0e50c04f; Model: llama-3.2-3b-instruct; Prompted modifier: pharmacy-counter
+401,I noticed a slight bruising on my arm after the needle puncture.,non-rhetorical,Run: 7b793749-07aa-49b0-b120-4a6a33586705; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+402,The nurse held my arm firmly as she inserted the needle.,non-rhetorical,Run: 7b793749-07aa-49b0-b120-4a6a33586705; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+403,A small droplet of blood fell onto the test tube immediately after the draw.,non-rhetorical,Run: 7b793749-07aa-49b0-b120-4a6a33586705; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+404,"The antiseptic wipe on my arm stung slightly, but it was over quickly.",non-rhetorical,Run: 7b793749-07aa-49b0-b120-4a6a33586705; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+405,"A few seconds later, I heard the sound of the needle being withdrawn.",non-rhetorical,Run: 7b793749-07aa-49b0-b120-4a6a33586705; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+406,My arm felt cool and calm after the blood draw finished.,non-rhetorical,Run: 7b793749-07aa-49b0-b120-4a6a33586705; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+407,A slight pinch in my arm persisted for about twenty seconds after the draw.,non-rhetorical,Run: 7b793749-07aa-49b0-b120-4a6a33586705; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+408,The medical assistant explained that some discomfort was normal.,non-rhetorical,Run: 7b793749-07aa-49b0-b120-4a6a33586705; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+409,The entire process of the blood draw took only ten minutes in total.,non-rhetorical,Run: 7b793749-07aa-49b0-b120-4a6a33586705; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+410,The needle was almost fully inserted when I felt the initial prick.,non-rhetorical,Run: 7b793749-07aa-49b0-b120-4a6a33586705; Model: llama-3.2-3b-instruct; Prompted modifier: blood-draw
+411,The pain radiated from my right ankle when I stepped onto the slippery floor.,non-rhetorical,Run: ec1a809f-30f8-466c-a7f0-f8b0542b93ad; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+412,I experienced dizziness twice since morning when I stood up from my bed.,non-rhetorical,Run: ec1a809f-30f8-466c-a7f0-f8b0542b93ad; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+413,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: ec1a809f-30f8-466c-a7f0-f8b0542b93ad; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+414,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: ec1a809f-30f8-466c-a7f0-f8b0542b93ad; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+415,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: ec1a809f-30f8-466c-a7f0-f8b0542b93ad; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+416,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: ec1a809f-30f8-466c-a7f0-f8b0542b93ad; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+417,The itching sensation intensified for twenty minutes after I applied the cream.,non-rhetorical,Run: ec1a809f-30f8-466c-a7f0-f8b0542b93ad; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+418,I noticed the rash spreading across my chest for about an hour after the infection.,non-rhetorical,Run: ec1a809f-30f8-466c-a7f0-f8b0542b93ad; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+419,The coughing fit ended within five minutes once I took the medication.,non-rhetorical,Run: ec1a809f-30f8-466c-a7f0-f8b0542b93ad; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+420,The stomach cramps subsided for thirty minutes after I drank water.,non-rhetorical,Run: ec1a809f-30f8-466c-a7f0-f8b0542b93ad; Model: llama-3.2-3b-instruct; Prompted modifier: time-duration
+421,My lower back hurt when I lay down.,non-rhetorical,Run: de65d73c-351f-45a2-8358-574bc4eb9f20; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+422,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: de65d73c-351f-45a2-8358-574bc4eb9f20; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+423,The thermometer beeping on the counter read 98.5 degrees when I checked it.,non-rhetorical,Run: de65d73c-351f-45a2-8358-574bc4eb9f20; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+424,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: de65d73c-351f-45a2-8358-574bc4eb9f20; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+425,The nurse told me to take a seat on the examination table.,non-rhetorical,Run: de65d73c-351f-45a2-8358-574bc4eb9f20; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+426,My right knee ached when I bent it to pick up the book.,non-rhetorical,Run: de65d73c-351f-45a2-8358-574bc4eb9f20; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+427,The medication's expiration date was written on the container.,non-rhetorical,Run: de65d73c-351f-45a2-8358-574bc4eb9f20; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+428,The doctor explained that I should take the tablet with food.,non-rhetorical,Run: de65d73c-351f-45a2-8358-574bc4eb9f20; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+429,My upper lip dried out when I stopped drinking water.,non-rhetorical,Run: de65d73c-351f-45a2-8358-574bc4eb9f20; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+430,The air conditioning vent above my bed blew cool air when I opened the window.,non-rhetorical,Run: de65d73c-351f-45a2-8358-574bc4eb9f20; Model: llama-3.2-3b-instruct; Prompted modifier: body-part-opening
+431,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: 774c5e2a-89f5-4f08-9acc-1f136342c496; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+432,I felt the slight numbness in my fingers after I drank the cup of coffee.,non-rhetorical,Run: 774c5e2a-89f5-4f08-9acc-1f136342c496; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+433,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 774c5e2a-89f5-4f08-9acc-1f136342c496; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+434,Turning my head to the right made the pressure in my ear increase.,non-rhetorical,Run: 774c5e2a-89f5-4f08-9acc-1f136342c496; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+435,I coughed several times before the medication took effect.,non-rhetorical,Run: 774c5e2a-89f5-4f08-9acc-1f136342c496; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+436,Coughing violently brought up a glob of mucus that had been accumulating in my chest.,non-rhetorical,Run: 774c5e2a-89f5-4f08-9acc-1f136342c496; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+437,The sensation of warmth spread across my skin after I turned on the shower.,non-rhetorical,Run: 774c5e2a-89f5-4f08-9acc-1f136342c496; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+438,"When I turned my head to the left, I noticed a dull ache in my neck.",non-rhetorical,Run: 774c5e2a-89f5-4f08-9acc-1f136342c496; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+439,The pressure in my sinuses increased as I bent forward to pick up the book.,non-rhetorical,Run: 774c5e2a-89f5-4f08-9acc-1f136342c496; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+440,My ankle felt slightly swollen after I slipped on the wet floor.,non-rhetorical,Run: 774c5e2a-89f5-4f08-9acc-1f136342c496; Model: llama-3.2-3b-instruct; Prompted modifier: physical-trigger
+441,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: 560e322b-bcc0-4e42-bb93-c8bacac4cf20; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+442,My left wrist swelled slightly after I lifted the box in the morning.,non-rhetorical,Run: 560e322b-bcc0-4e42-bb93-c8bacac4cf20; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+443,I felt a sharp pain in my knee when I stepped out of bed.,non-rhetorical,Run: 560e322b-bcc0-4e42-bb93-c8bacac4cf20; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+444,The pharmacist explained that I should take the tablet with food at lunchtime.,non-rhetorical,Run: 560e322b-bcc0-4e42-bb93-c8bacac4cf20; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+445,My heart rate slowed down significantly after I drank a glass of water.,non-rhetorical,Run: 560e322b-bcc0-4e42-bb93-c8bacac4cf20; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+446,The doctor's assistant called to remind me to take my medication this afternoon.,non-rhetorical,Run: 560e322b-bcc0-4e42-bb93-c8bacac4cf20; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+447,My back ached more intensely after carrying the heavy bags downstairs.,non-rhetorical,Run: 560e322b-bcc0-4e42-bb93-c8bacac4cf20; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+448,The nurse helped me change my bandage and cleaned the wound.,non-rhetorical,Run: 560e322b-bcc0-4e42-bb93-c8bacac4cf20; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+449,I experienced a sudden itchiness on my arm after using the new lotion.,non-rhetorical,Run: 560e322b-bcc0-4e42-bb93-c8bacac4cf20; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+450,My blood pressure dropped to 90 over 60 when I lay down on the exam table.,non-rhetorical,Run: 560e322b-bcc0-4e42-bb93-c8bacac4cf20; Model: llama-3.2-3b-instruct; Prompted modifier: past-tense
+451,The therapist applied pressure to my lower back during the exercise.,non-rhetorical,Run: 4f455718-4eeb-4537-a99c-150e787dc473; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+452,"When I straightened my leg, the knee pain became more noticeable.",non-rhetorical,Run: 4f455718-4eeb-4537-a99c-150e787dc473; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+453,The physical therapist adjusted my posture to reduce tension in my shoulders.,non-rhetorical,Run: 4f455718-4eeb-4537-a99c-150e787dc473; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+454,I felt a slight shift in my balance when my body weight shifted onto my left leg.,non-rhetorical,Run: 4f455718-4eeb-4537-a99c-150e787dc473; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+455,The therapist repeated the motion of flexing my elbow several times to increase range of motion.,non-rhetorical,Run: 4f455718-4eeb-4537-a99c-150e787dc473; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+456,"After standing for thirty minutes, I noticed a slight increase in my breathing rate.",non-rhetorical,Run: 4f455718-4eeb-4537-a99c-150e787dc473; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+457,The physical therapist explained the proper alignment of my left knee joint during the assessment.,non-rhetorical,Run: 4f455718-4eeb-4537-a99c-150e787dc473; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+458,"When I moved my arm across my body, I experienced a sharp pain in my shoulder.",non-rhetorical,Run: 4f455718-4eeb-4537-a99c-150e787dc473; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+459,My foot felt heavy and struggled to lift when the therapist asked me to stand up on it.,non-rhetorical,Run: 4f455718-4eeb-4537-a99c-150e787dc473; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+460,The physical therapist instructed me to take a break and rest my knee for ten minutes.,non-rhetorical,Run: 4f455718-4eeb-4537-a99c-150e787dc473; Model: llama-3.2-3b-instruct; Prompted modifier: physical-therapy
+461,The nurse checked my blood pressure every hour during my hospital stay.,non-rhetorical,Run: 513ea6c3-c777-4b3a-baf1-edf38693c4d4; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+462,I felt a slight stinging sensation when the needle was inserted.,non-rhetorical,Run: 513ea6c3-c777-4b3a-baf1-edf38693c4d4; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+463,The doctor explained that I should drink at least eight glasses of water a day.,non-rhetorical,Run: 513ea6c3-c777-4b3a-baf1-edf38693c4d4; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+464,My vision blurred for a few seconds when I walked into the bright light.,non-rhetorical,Run: 513ea6c3-c777-4b3a-baf1-edf38693c4d4; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+465,The technician adjusted my oxygen mask to a 2-liter flow rate.,non-rhetorical,Run: 513ea6c3-c777-4b3a-baf1-edf38693c4d4; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+466,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: 513ea6c3-c777-4b3a-baf1-edf38693c4d4; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+467,I noticed that my breathing slowed down significantly during sleep.,non-rhetorical,Run: 513ea6c3-c777-4b3a-baf1-edf38693c4d4; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+468,The nurse helped me stand up slowly and safely from the bed.,non-rhetorical,Run: 513ea6c3-c777-4b3a-baf1-edf38693c4d4; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+469,My heart rate increased by 20 beats per minute after running a mile.,non-rhetorical,Run: 513ea6c3-c777-4b3a-baf1-edf38693c4d4; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+470,I observed that my skin temperature returned to normal within an hour of being in a warm room.,non-rhetorical,Run: 513ea6c3-c777-4b3a-baf1-edf38693c4d4; Model: llama-3.2-3b-instruct; Prompted modifier: care-staff-opening
+471,The nurse took my temperature before the doctor examined me.,non-rhetorical,Run: 0bd78a5d-90d2-4d9b-874c-d4dbd8f12b6b; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+472,My blood pressure monitor beeped loudly when I arrived at triage.,non-rhetorical,Run: 0bd78a5d-90d2-4d9b-874c-d4dbd8f12b6b; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+473,The doctor's voice was firm as she asked for my vital signs.,non-rhetorical,Run: 0bd78a5d-90d2-4d9b-874c-d4dbd8f12b6b; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+474,A doctor at the triage desk explained the infection procedure.,non-rhetorical,Run: 0bd78a5d-90d2-4d9b-874c-d4dbd8f12b6b; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+475,The nurse quickly wrapped the bandage around the wound site.,non-rhetorical,Run: 0bd78a5d-90d2-4d9b-874c-d4dbd8f12b6b; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+476,"When the EMT arrived, she checked my oxygen saturation levels.",non-rhetorical,Run: 0bd78a5d-90d2-4d9b-874c-d4dbd8f12b6b; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+477,The triage nurse asked me to take a seat before assessing me.,non-rhetorical,Run: 0bd78a5d-90d2-4d9b-874c-d4dbd8f12b6b; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+478,"The doctor ordered a chest X-ray, which was done within thirty minutes.",non-rhetorical,Run: 0bd78a5d-90d2-4d9b-874c-d4dbd8f12b6b; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+479,The nurse instructed me to stay hydrated by drinking plenty of water.,non-rhetorical,Run: 0bd78a5d-90d2-4d9b-874c-d4dbd8f12b6b; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+480,The receptionist called my insurance provider to verify my coverage.,non-rhetorical,Run: 0bd78a5d-90d2-4d9b-874c-d4dbd8f12b6b; Model: llama-3.2-3b-instruct; Prompted modifier: triage-desk
+481,My left wrist swelled slightly after I lifted the box.,non-rhetorical,Run: d55745fb-6e59-45aa-a724-17847e50eec1; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+482,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: d55745fb-6e59-45aa-a724-17847e50eec1; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+483,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: d55745fb-6e59-45aa-a724-17847e50eec1; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+484,My temperature read 38.4 degrees before I went to bed.,non-rhetorical,Run: d55745fb-6e59-45aa-a724-17847e50eec1; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+485,It took me exactly five minutes to walk from my car to the clinic.,non-rhetorical,Run: d55745fb-6e59-45aa-a724-17847e50eec1; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+486,My heart rate increased from 60 beats per minute to 80 beats per minute during the ECG test.,non-rhetorical,Run: d55745fb-6e59-45aa-a724-17847e50eec1; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+487,I waited for precisely four minutes in the emergency room waiting area.,non-rhetorical,Run: d55745fb-6e59-45aa-a724-17847e50eec1; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+488,I performed seven push-ups to demonstrate my physical strength assessment.,non-rhetorical,Run: d55745fb-6e59-45aa-a724-17847e50eec1; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+489,I dropped 200 calories during the thirty-minute treadmill session.,non-rhetorical,Run: d55745fb-6e59-45aa-a724-17847e50eec1; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+490,The nurse gave me a dosage of 250 milligrams of medication.,non-rhetorical,Run: d55745fb-6e59-45aa-a724-17847e50eec1; Model: llama-3.2-3b-instruct; Prompted modifier: measurable-detail
+491,"After climbing the stairs, my left knee creaked loudly.",non-rhetorical,Run: bc6192dc-ecb7-4be7-bf9f-1c475f45d27b; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+492,The dizziness lasted for about thirty seconds when I stood up.,non-rhetorical,Run: bc6192dc-ecb7-4be7-bf9f-1c475f45d27b; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+493,My throat cleared slightly as I took a deep breath.,non-rhetorical,Run: bc6192dc-ecb7-4be7-bf9f-1c475f45d27b; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+494,"After eating the spicy taco, my stomach started to churn.",non-rhetorical,Run: bc6192dc-ecb7-4be7-bf9f-1c475f45d27b; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+495,The pharmacist explained that I should take the tablet with food.,non-rhetorical,Run: bc6192dc-ecb7-4be7-bf9f-1c475f45d27b; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+496,My heart rate quickened to 120 beats per minute during exercise.,non-rhetorical,Run: bc6192dc-ecb7-4be7-bf9f-1c475f45d27b; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+497,A faint buzzing sensation appeared in my left ear after the flight.,non-rhetorical,Run: bc6192dc-ecb7-4be7-bf9f-1c475f45d27b; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+498,My ankle throbbed with pain when I put weight on it.,non-rhetorical,Run: bc6192dc-ecb7-4be7-bf9f-1c475f45d27b; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+499,The warm bath helped relieve my muscle cramps instantly.,non-rhetorical,Run: bc6192dc-ecb7-4be7-bf9f-1c475f45d27b; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening
+500,My skin broke out in small red bumps on the morning after.,non-rhetorical,Run: bc6192dc-ecb7-4be7-bf9f-1c475f45d27b; Model: llama-3.2-3b-instruct; Prompted modifier: time-opening

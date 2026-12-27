@@ -1,0 +1,501 @@
+ID,Phrase,Category,Notes
+1,A stitch of pain unraveled my focus.,metaphor,Run: 655b14ae-3a90-4a40-a29f-06458c7376bb; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+2,The nausea rolled in like a fog on a winter's morning.,metaphor,Run: 655b14ae-3a90-4a40-a29f-06458c7376bb; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+3,My breath came out ragged and paper-thin.,metaphor,Run: 655b14ae-3a90-4a40-a29f-06458c7376bb; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+4,A low static hummed behind my eyes.,metaphor,Run: 655b14ae-3a90-4a40-a29f-06458c7376bb; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+5,A sharp ache chewed through my knee.,metaphor,Run: 655b14ae-3a90-4a40-a29f-06458c7376bb; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+6,Fatigue clawed at the edges of my exhaustion.,metaphor,Run: 655b14ae-3a90-4a40-a29f-06458c7376bb; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+7,My heart throbbed like a bass guitar in the darkness.,metaphor,Run: 655b14ae-3a90-4a40-a29f-06458c7376bb; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+8,The pain seeped into my bones like cold water in a refrigerator.,metaphor,Run: 655b14ae-3a90-4a40-a29f-06458c7376bb; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+9,My lungs fought to pull air through a straw.,metaphor,Run: 655b14ae-3a90-4a40-a29f-06458c7376bb; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+10,My legs turned to wet concrete on the stairs.,metaphor,Run: 655b14ae-3a90-4a40-a29f-06458c7376bb; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+11,A dull fog settled in my mind when I woke up.,metaphor,Run: 05ba896a-4ddf-4ba9-9019-124d3dda1906; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+12,My breath came out ragged and paper-thin after the run.,metaphor,Run: 05ba896a-4ddf-4ba9-9019-124d3dda1906; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+13,The fever pressed a hot palm against my forehead tonight.,metaphor,Run: 05ba896a-4ddf-4ba9-9019-124d3dda1906; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+14,My legs turned to wet concrete on the stairs this morning.,metaphor,Run: 05ba896a-4ddf-4ba9-9019-124d3dda1906; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+15,"A low static hummed behind my eyes, even in silence.",metaphor,Run: 05ba896a-4ddf-4ba9-9019-124d3dda1906; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+16,"The weight of exhaustion pinned me down, refusing to budge.",metaphor,Run: 05ba896a-4ddf-4ba9-9019-124d3dda1906; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+17,A sharp ache chewed through my knee from the impact.,metaphor,Run: 05ba896a-4ddf-4ba9-9019-124d3dda1906; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+18,My stomach churned like a stormy sea beneath my skin.,metaphor,Run: 05ba896a-4ddf-4ba9-9019-124d3dda1906; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+19,"The world outside became a dull, muted gray after the headache.",metaphor,Run: 05ba896a-4ddf-4ba9-9019-124d3dda1906; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+20,"A heavy fog clung to my chest, refusing to lift.",metaphor,Run: 05ba896a-4ddf-4ba9-9019-124d3dda1906; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+21,Anxiety knotted my stomach.,metaphor,Run: fe332327-0a5d-41b1-b3b6-f054ec7bf578; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+22,A warm breeze swept across my skin.,metaphor,Run: fe332327-0a5d-41b1-b3b6-f054ec7bf578; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+23,A low static hummed behind my eyes.,metaphor,Run: fe332327-0a5d-41b1-b3b6-f054ec7bf578; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+24,My breath came out ragged and paper-thin.,metaphor,Run: fe332327-0a5d-41b1-b3b6-f054ec7bf578; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+25,A fog pooled behind my eyes.,metaphor,Run: fe332327-0a5d-41b1-b3b6-f054ec7bf578; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+26,A sharp ache chewed through my knee.,metaphor,Run: fe332327-0a5d-41b1-b3b6-f054ec7bf578; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+27,The heat pressed a hot palm against my forehead.,metaphor,Run: fe332327-0a5d-41b1-b3b6-f054ec7bf578; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+28,"A loud, empty room echoed through my ears.",metaphor,Run: fe332327-0a5d-41b1-b3b6-f054ec7bf578; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+29,My legs turned to wet concrete on the stairs.,metaphor,Run: fe332327-0a5d-41b1-b3b6-f054ec7bf578; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+30,A gentle lullaby sang a soothing melody in my ears.,metaphor,Run: fe332327-0a5d-41b1-b3b6-f054ec7bf578; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+31,A dull fog seeped into my legs as I walked the stairs.,metaphor,Run: 2d8030eb-c252-474a-aa24-212cab3f44c5; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+32,My breath came out ragged and paper-thin after the long flight.,metaphor,Run: 2d8030eb-c252-474a-aa24-212cab3f44c5; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+33,A low static hummed behind my eyes during the exam.,metaphor,Run: 2d8030eb-c252-474a-aa24-212cab3f44c5; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+34,Fatigue wrapped around me like a worn blanket.,metaphor,Run: 2d8030eb-c252-474a-aa24-212cab3f44c5; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+35,My skin felt like dry sponges in the humid room.,metaphor,Run: 2d8030eb-c252-474a-aa24-212cab3f44c5; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+36,A sharp ache chewed through my knee as I bent down.,metaphor,Run: 2d8030eb-c252-474a-aa24-212cab3f44c5; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+37,"My legs turned to wet concrete on the stairs, refusing to lift.",metaphor,Run: 2d8030eb-c252-474a-aa24-212cab3f44c5; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+38,"The fever pressed a hot palm against my forehead, searing.",metaphor,Run: 2d8030eb-c252-474a-aa24-212cab3f44c5; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+39,"My voice felt like a rusty gate, squeaking in protest.",metaphor,Run: 2d8030eb-c252-474a-aa24-212cab3f44c5; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+40,My stomach churned into a churning sea during the nausea.,metaphor,Run: 2d8030eb-c252-474a-aa24-212cab3f44c5; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+41,Fatigue trudged through me like a herd of elephants.,metaphor,Run: 7f8a2891-041a-4ab6-a88a-f87c58515b55; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+42,My breath came out ragged and paper-thin.,metaphor,Run: 7f8a2891-041a-4ab6-a88a-f87c58515b55; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+43,A low static hummed behind my eyes.,metaphor,Run: 7f8a2891-041a-4ab6-a88a-f87c58515b55; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+44,The fever pressed a hot palm against my forehead.,metaphor,Run: 7f8a2891-041a-4ab6-a88a-f87c58515b55; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+45,My legs turned to wet concrete on the stairs.,metaphor,Run: 7f8a2891-041a-4ab6-a88a-f87c58515b55; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+46,"Dizziness swooped down, a black cloud without wings.",metaphor,Run: 7f8a2891-041a-4ab6-a88a-f87c58515b55; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+47,"My stomach churned with a slow, grinding sandstorm.",metaphor,Run: 7f8a2891-041a-4ab6-a88a-f87c58515b55; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+48,"My back ached with a jagged, splintered mirror reflecting pain.",metaphor,Run: 7f8a2891-041a-4ab6-a88a-f87c58515b55; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+49,"My mind was a dense, thorny forest with no path out.",metaphor,Run: 7f8a2891-041a-4ab6-a88a-f87c58515b55; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+50,My senses felt muffled and wrapped in a damp cloth.,metaphor,Run: 7f8a2891-041a-4ab6-a88a-f87c58515b55; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+51,Fear seeped into my legs like ice water.,metaphor,Run: c31d456c-cd4a-45d8-bcd4-e9b5e60550fd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+52,A low hum vibrated behind my ears.,metaphor,Run: c31d456c-cd4a-45d8-bcd4-e9b5e60550fd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+53,Pain stretched across my skin like a thin rope.,metaphor,Run: c31d456c-cd4a-45d8-bcd4-e9b5e60550fd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+54,Dizziness spiralled down my spine.,metaphor,Run: c31d456c-cd4a-45d8-bcd4-e9b5e60550fd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+55,The ache in my knee felt like a hollow drumbeat.,metaphor,Run: c31d456c-cd4a-45d8-bcd4-e9b5e60550fd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+56,"My breath came out in ragged gasps, a paper-thin shroud around me.",metaphor,Run: c31d456c-cd4a-45d8-bcd4-e9b5e60550fd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+57,"The pressure in my head intensified, like a weight crushing a fragile vase.",metaphor,Run: c31d456c-cd4a-45d8-bcd4-e9b5e60550fd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+58,"My muscles trembled, like leaves caught in a gust of wind.",metaphor,Run: c31d456c-cd4a-45d8-bcd4-e9b5e60550fd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+59,"Fatigue swooped in, a dark cloud that engulfed everything.",metaphor,Run: c31d456c-cd4a-45d8-bcd4-e9b5e60550fd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+60,"The nausea twisted and turned in my stomach, a coiled snake preparing to strike.",metaphor,Run: c31d456c-cd4a-45d8-bcd4-e9b5e60550fd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+61,"A tinny, frayed ache pulled at my jaw.",metaphor,Run: b1ff421c-6957-43a5-96a1-36dc97f0f085; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+62,My breath came out ragged and paper-thin.,metaphor,Run: b1ff421c-6957-43a5-96a1-36dc97f0f085; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+63,The fever pressed a hot palm against my forehead.,metaphor,Run: b1ff421c-6957-43a5-96a1-36dc97f0f085; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+64,A low static hummed behind my eyes.,metaphor,Run: b1ff421c-6957-43a5-96a1-36dc97f0f085; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+65,My legs turned to wet concrete on the stairs.,metaphor,Run: b1ff421c-6957-43a5-96a1-36dc97f0f085; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+66,"A sharp, splintered pain sliced through my knee.",metaphor,Run: b1ff421c-6957-43a5-96a1-36dc97f0f085; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+67,"I felt a bruised, heavy silence in my chest.",metaphor,Run: b1ff421c-6957-43a5-96a1-36dc97f0f085; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+68,The pain of a dropped hammer clanged through my side.,metaphor,Run: b1ff421c-6957-43a5-96a1-36dc97f0f085; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+69,"A cold, dusty wind whistled through my throat.",metaphor,Run: b1ff421c-6957-43a5-96a1-36dc97f0f085; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+70,My lungs fought to pull air through a straw.,metaphor,Run: b1ff421c-6957-43a5-96a1-36dc97f0f085; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+71,Thunder shook my ribcage with every breath.,metaphor,Run: 2ee3e57d-6c34-4677-8cb8-ce4fec60de7f; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+72,"Fog pooled behind my eyes, obscuring the world.",metaphor,Run: 2ee3e57d-6c34-4677-8cb8-ce4fec60de7f; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+73,The highway to my brain was congested with thoughts.,metaphor,Run: 2ee3e57d-6c34-4677-8cb8-ce4fec60de7f; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+74,"A fog bank settled over my shoulders, weighing me down.",metaphor,Run: 2ee3e57d-6c34-4677-8cb8-ce4fec60de7f; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+75,"My joints were ice skates, slippery and treacherous.",metaphor,Run: 2ee3e57d-6c34-4677-8cb8-ce4fec60de7f; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+76,"Hail pummeled my eardrums, making them ache.",metaphor,Run: 2ee3e57d-6c34-4677-8cb8-ce4fec60de7f; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+77,"The wind howled through my nostrils, raw and biting.",metaphor,Run: 2ee3e57d-6c34-4677-8cb8-ce4fec60de7f; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+78,"A foghorn blared in my chest, shrill and insistent.",metaphor,Run: 2ee3e57d-6c34-4677-8cb8-ce4fec60de7f; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+79,"My thoughts churned like a maelstrom, turbulent and deep.",metaphor,Run: 2ee3e57d-6c34-4677-8cb8-ce4fec60de7f; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+80,"The morning light seeped into my muscles, warming them.",metaphor,Run: 2ee3e57d-6c34-4677-8cb8-ce4fec60de7f; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+81,My breath came out ragged and paper-thin.,metaphor,Run: 54d182d3-55b2-4b94-a645-7a4b50884ec1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+82,A low static hummed behind my eyes.,metaphor,Run: 54d182d3-55b2-4b94-a645-7a4b50884ec1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+83,The fever pressed a hot palm against my forehead.,metaphor,Run: 54d182d3-55b2-4b94-a645-7a4b50884ec1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+84,"A tinny, frayed ache pulled at my jaw.",metaphor,Run: 54d182d3-55b2-4b94-a645-7a4b50884ec1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+85,My legs turned to wet concrete on the stairs.,metaphor,Run: 54d182d3-55b2-4b94-a645-7a4b50884ec1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+86,The pain seeped into my fingers like wet clay.,metaphor,Run: 54d182d3-55b2-4b94-a645-7a4b50884ec1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+87,"A heavy fog settled over my shoulders, weighing me down.",metaphor,Run: 54d182d3-55b2-4b94-a645-7a4b50884ec1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+88,"A dull, hollow echo resonated through my chest.",metaphor,Run: 54d182d3-55b2-4b94-a645-7a4b50884ec1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+89,"My joints throbbed with a tired, heavy artillery.",metaphor,Run: 54d182d3-55b2-4b94-a645-7a4b50884ec1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+90,"My mind churned with a swarm of buzzing, angry bees.",metaphor,Run: 54d182d3-55b2-4b94-a645-7a4b50884ec1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+91,A heavy fog crept into my throat.,metaphor,Run: 0d46e5ba-6471-4973-8154-cd7af7934008; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+92,Pain clawed at my ribs like a winter storm.,metaphor,Run: 0d46e5ba-6471-4973-8154-cd7af7934008; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+93,The weight of fatigue settled upon my shoulders.,metaphor,Run: 0d46e5ba-6471-4973-8154-cd7af7934008; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+94,"Dizziness spiraled down my spine, chasing shadows.",metaphor,Run: 0d46e5ba-6471-4973-8154-cd7af7934008; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+95,Fever seeped into my skin like warm oil on stone.,metaphor,Run: 0d46e5ba-6471-4973-8154-cd7af7934008; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+96,A dull ache gnawed at my jawbone like a raccoon in a garbage can.,metaphor,Run: 0d46e5ba-6471-4973-8154-cd7af7934008; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+97,The nausea churned in my stomach like a churning sea.,metaphor,Run: 0d46e5ba-6471-4973-8154-cd7af7934008; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+98,"My breath came out ragged and paper-thin, like a torn page.",metaphor,Run: 0d46e5ba-6471-4973-8154-cd7af7934008; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+99,"The ache in my knee grew louder, a hammer pounding the pavement.",metaphor,Run: 0d46e5ba-6471-4973-8154-cd7af7934008; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+100,"A low static hummed behind my eyes, a distant engine idling.",metaphor,Run: 0d46e5ba-6471-4973-8154-cd7af7934008; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+101,Fears clawed at my ribcage.,metaphor,Run: 58a5e00c-0f0e-4df2-887d-e3f36b168c65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+102,"Sweat seeped into my shirt, chilling my skin.",metaphor,Run: 58a5e00c-0f0e-4df2-887d-e3f36b168c65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+103,A low static hummed behind my eyes.,metaphor,Run: 58a5e00c-0f0e-4df2-887d-e3f36b168c65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+104,Fatigue compressed the air in my lungs like a squeezed balloon.,metaphor,Run: 58a5e00c-0f0e-4df2-887d-e3f36b168c65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+105,Pain seeped into my muscles like cold water seeping into a stone.,metaphor,Run: 58a5e00c-0f0e-4df2-887d-e3f36b168c65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+106,"Tears fell on dry skin, a heavy weight on my face.",metaphor,Run: 58a5e00c-0f0e-4df2-887d-e3f36b168c65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+107,My legs turned to wet concrete on the stairs.,metaphor,Run: 58a5e00c-0f0e-4df2-887d-e3f36b168c65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+108,A sharp ache chewed through my knee.,metaphor,Run: 58a5e00c-0f0e-4df2-887d-e3f36b168c65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+109,The fever pressed a hot palm against my forehead.,metaphor,Run: 58a5e00c-0f0e-4df2-887d-e3f36b168c65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+110,Dizziness spun me around like a ragdoll on a string.,metaphor,Run: 58a5e00c-0f0e-4df2-887d-e3f36b168c65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+111,A chill settled on my skin like a damp shawl.,metaphor,Run: 84564639-a9b8-4d19-804a-6bb649aae956; Model: llama-3.2-3b-instruct; Prompted modifier: occupying-object
+112,Fatigue wrapped itself around my limbs like a damp cloth.,metaphor,Run: 84564639-a9b8-4d19-804a-6bb649aae956; Model: llama-3.2-3b-instruct; Prompted modifier: occupying-object
+113,"My breath came out ragged and paper-thin, like the pages of a worn book.",metaphor,Run: 84564639-a9b8-4d19-804a-6bb649aae956; Model: llama-3.2-3b-instruct; Prompted modifier: occupying-object
+114,Dizziness pulled me under like a riptide in the ocean.,metaphor,Run: 84564639-a9b8-4d19-804a-6bb649aae956; Model: llama-3.2-3b-instruct; Prompted modifier: occupying-object
+115,"A low hum vibrate through my chest, causing my ribs to vibrate too.",metaphor,Run: 84564639-a9b8-4d19-804a-6bb649aae956; Model: llama-3.2-3b-instruct; Prompted modifier: occupying-object
+116,Heat seeped into my skin like oil on dry wood.,metaphor,Run: 84564639-a9b8-4d19-804a-6bb649aae956; Model: llama-3.2-3b-instruct; Prompted modifier: occupying-object
+117,"A sharp ache gnawed at my knee, relentless as a tiny woodworm.",metaphor,Run: 84564639-a9b8-4d19-804a-6bb649aae956; Model: llama-3.2-3b-instruct; Prompted modifier: occupying-object
+118,"My legs turned to ice on the cold floor, frozen solid like a statue.",metaphor,Run: 84564639-a9b8-4d19-804a-6bb649aae956; Model: llama-3.2-3b-instruct; Prompted modifier: occupying-object
+119,"A heavy weight pressed against my chest, an anchor that pulled me down.",metaphor,Run: 84564639-a9b8-4d19-804a-6bb649aae956; Model: llama-3.2-3b-instruct; Prompted modifier: occupying-object
+120,My stomach churned like a washing machine on its final cycle.,metaphor,Run: 84564639-a9b8-4d19-804a-6bb649aae956; Model: llama-3.2-3b-instruct; Prompted modifier: occupying-object
+121,Darkness seeped into my knees after the crash.,metaphor,Run: 9c0711d4-03b5-4b31-bbcc-c4e396482819; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+122,Rain lashed against the walls of my chest.,metaphor,Run: 9c0711d4-03b5-4b31-bbcc-c4e396482819; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+123,Fog pooled behind my eyes and blurred the edges.,metaphor,Run: 9c0711d4-03b5-4b31-bbcc-c4e396482819; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+124,The engine rumbled in my belly like a live thing.,metaphor,Run: 9c0711d4-03b5-4b31-bbcc-c4e396482819; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+125,A low tide drew out of my mouth.,metaphor,Run: 9c0711d4-03b5-4b31-bbcc-c4e396482819; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+126,Thunder shook loose my shoulders and sent me stumbling.,metaphor,Run: 9c0711d4-03b5-4b31-bbcc-c4e396482819; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+127,Mist crept into my throat and chilled it to ice.,metaphor,Run: 9c0711d4-03b5-4b31-bbcc-c4e396482819; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+128,The wind howled through my eardrums and made them ache.,metaphor,Run: 9c0711d4-03b5-4b31-bbcc-c4e396482819; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+129,Snow fell thick and heavy onto the top of my skull.,metaphor,Run: 9c0711d4-03b5-4b31-bbcc-c4e396482819; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+130,Steam rose from the soles of my feet and evaporated.,metaphor,Run: 9c0711d4-03b5-4b31-bbcc-c4e396482819; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+131,"Fatigue grasped my ankles, pulling me down into the darkness.",metaphor,Run: ea88876a-59ff-4fb9-bb78-1807ee2f0d7c; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+132,A dull ache seeped into my shoulders like oil spreading through a worn-out engine.,metaphor,Run: ea88876a-59ff-4fb9-bb78-1807ee2f0d7c; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+133,My breath came out ragged and paper-thin as if I'd been holding my breath for years.,metaphor,Run: ea88876a-59ff-4fb9-bb78-1807ee2f0d7c; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+134,"A low static hummed behind my eyes, growing louder by the second.",metaphor,Run: ea88876a-59ff-4fb9-bb78-1807ee2f0d7c; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+135,"The fever pressed a hot palm against my forehead, searing my skin.",metaphor,Run: ea88876a-59ff-4fb9-bb78-1807ee2f0d7c; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+136,"My legs turned to wet concrete on the stairs, making every step a struggle.",metaphor,Run: ea88876a-59ff-4fb9-bb78-1807ee2f0d7c; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+137,"A sharp ache chewed through my knee, leaving a trail of tender spots in its wake.",metaphor,Run: ea88876a-59ff-4fb9-bb78-1807ee2f0d7c; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+138,"I felt a bruised, heavy silence in my chest, where emotions were bottled up.",metaphor,Run: ea88876a-59ff-4fb9-bb78-1807ee2f0d7c; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+139,"A buzzing in my ear became a jackhammer, relentless and unrelenting.",metaphor,Run: ea88876a-59ff-4fb9-bb78-1807ee2f0d7c; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+140,"My stomach churned with a slow-burning fire, refusing to be extinguished.",metaphor,Run: ea88876a-59ff-4fb9-bb78-1807ee2f0d7c; Model: llama-3.2-3b-instruct; Prompted modifier: action-verb
+141,Pain seeped into my bones like a chill on a winter morning.,metaphor,Run: 30d13365-a8c5-4e8d-a35b-3fa57818fdeb; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+142,Fatigue wrapped around me like a damp cloth that's been washed too long.,metaphor,Run: 30d13365-a8c5-4e8d-a35b-3fa57818fdeb; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+143,"The medication's effects left my mouth a dry, cracked canvas.",metaphor,Run: 30d13365-a8c5-4e8d-a35b-3fa57818fdeb; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+144,A low hum thrummed beneath my skin as the world outside moved quickly.,metaphor,Run: 30d13365-a8c5-4e8d-a35b-3fa57818fdeb; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+145,The pain in my leg came with the weight of a heavy suitcase.,metaphor,Run: 30d13365-a8c5-4e8d-a35b-3fa57818fdeb; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+146,"My breath was a ragged, torn page from a well-loved book.",metaphor,Run: 30d13365-a8c5-4e8d-a35b-3fa57818fdeb; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+147,"Every cough sawed at my sternum, searching for a weak point.",metaphor,Run: 30d13365-a8c5-4e8d-a35b-3fa57818fdeb; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+148,A cold sweat clung to my forehead like a damp bandage.,metaphor,Run: 30d13365-a8c5-4e8d-a35b-3fa57818fdeb; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+149,"The fever pressed a hot palm against my forehead, radiating warmth.",metaphor,Run: 30d13365-a8c5-4e8d-a35b-3fa57818fdeb; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+150,"My legs turned to wet concrete on the stairs, refusing to give support.",metaphor,Run: 30d13365-a8c5-4e8d-a35b-3fa57818fdeb; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+151,The pain in my arm became a cold draft that swept through my entire side.,metaphor,Run: c7ca0e1a-3618-48fa-9725-8f6d6342b9fe; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+152,A gentle breeze in the park felt like a muffled scream in my head.,metaphor,Run: c7ca0e1a-3618-48fa-9725-8f6d6342b9fe; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+153,My fatigue turned into a dark pool that swallowed my energy.,metaphor,Run: c7ca0e1a-3618-48fa-9725-8f6d6342b9fe; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+154,"The sound of the ocean became a heavy, oppressive weight on my chest.",metaphor,Run: c7ca0e1a-3618-48fa-9725-8f6d6342b9fe; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+155,"My muscles felt like dry, cracked earth as I tried to walk.",metaphor,Run: c7ca0e1a-3618-48fa-9725-8f6d6342b9fe; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+156,A dull throb in my tooth turned into a screaming chainsaw in my jaw.,metaphor,Run: c7ca0e1a-3618-48fa-9725-8f6d6342b9fe; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+157,The silence in my room became a screaming match that I couldn't win.,metaphor,Run: c7ca0e1a-3618-48fa-9725-8f6d6342b9fe; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+158,The pain in my foot became a slow-moving landslide that ate away at my ankle.,metaphor,Run: c7ca0e1a-3618-48fa-9725-8f6d6342b9fe; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+159,A cold shower felt like a warm hug for my entire body.,metaphor,Run: c7ca0e1a-3618-48fa-9725-8f6d6342b9fe; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+160,"The smell of smoke turned into a living, crawling thing that invaded my nostrils.",metaphor,Run: c7ca0e1a-3618-48fa-9725-8f6d6342b9fe; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+161,"A tinny, frayed ache pulled at my jaw.",metaphor,Run: e84915b1-8ec2-4392-95f6-52dec64cf532; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+162,Fatigue wrapped itself in a damp cloth and settled over me.,metaphor,Run: e84915b1-8ec2-4392-95f6-52dec64cf532; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+163,"My breath came out ragged and paper-thin, fluttering like a leaf.",metaphor,Run: e84915b1-8ec2-4392-95f6-52dec64cf532; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+164,"A low static hummed behind my eyes, growing louder by the minute.",metaphor,Run: e84915b1-8ec2-4392-95f6-52dec64cf532; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+165,"The fever pressed a hot palm against my forehead, spreading warmth across my skin.",metaphor,Run: e84915b1-8ec2-4392-95f6-52dec64cf532; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+166,"My legs turned to wet concrete on the stairs, heavy and unyielding.",metaphor,Run: e84915b1-8ec2-4392-95f6-52dec64cf532; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+167,"A sharp ache chewed through my knee, ripping at the soft tissue.",metaphor,Run: e84915b1-8ec2-4392-95f6-52dec64cf532; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+168,"My body trembled, a leaf blown about by a gust of wind.",metaphor,Run: e84915b1-8ec2-4392-95f6-52dec64cf532; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+169,"A dull throb thumped against my eardrums, muffled but insistent.",metaphor,Run: e84915b1-8ec2-4392-95f6-52dec64cf532; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+170,"My skin felt like a sheet of fine silk, delicate and transparent.",metaphor,Run: e84915b1-8ec2-4392-95f6-52dec64cf532; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+171,Ice formed at the edges of my feet.,metaphor,Run: ed48c604-8d76-4fc0-83b4-3c00a48d2be9; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+172,The rain pounded against the roof of my mouth.,metaphor,Run: ed48c604-8d76-4fc0-83b4-3c00a48d2be9; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+173,A low fog pooled behind my eyes.,metaphor,Run: ed48c604-8d76-4fc0-83b4-3c00a48d2be9; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+174,My breath came out ragged and paper-thin.,metaphor,Run: ed48c604-8d76-4fc0-83b4-3c00a48d2be9; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+175,Thunder rolled across the expanse of my chest.,metaphor,Run: ed48c604-8d76-4fc0-83b4-3c00a48d2be9; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+176,"The wind whipped through my hair, tangling it in a knotted mass.",metaphor,Run: ed48c604-8d76-4fc0-83b4-3c00a48d2be9; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+177,A bruise blossomed on the surface of my knee.,metaphor,Run: ed48c604-8d76-4fc0-83b4-3c00a48d2be9; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+178,The ocean's undertow pulled me down into darkness.,metaphor,Run: ed48c604-8d76-4fc0-83b4-3c00a48d2be9; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+179,My legs turned to wet concrete on the stairs.,metaphor,Run: ed48c604-8d76-4fc0-83b4-3c00a48d2be9; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+180,A storm cloud gathered behind my eardrums.,metaphor,Run: ed48c604-8d76-4fc0-83b4-3c00a48d2be9; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+181,Fatigue swooped in like a shadow at dawn.,metaphor,Run: ae0d3f81-3d51-43a0-934f-d5d500480a52; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+182,My breath came out ragged and paper-thin.,metaphor,Run: ae0d3f81-3d51-43a0-934f-d5d500480a52; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+183,Dizziness spiraled down my spine.,metaphor,Run: ae0d3f81-3d51-43a0-934f-d5d500480a52; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+184,A sharp ache chewed through my knee.,metaphor,Run: ae0d3f81-3d51-43a0-934f-d5d500480a52; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+185,A low static hummed behind my eyes.,metaphor,Run: ae0d3f81-3d51-43a0-934f-d5d500480a52; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+186,Pain crept up my legs like a thief in the night.,metaphor,Run: ae0d3f81-3d51-43a0-934f-d5d500480a52; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+187,"Nausea rolled out to sea, a cold wave crashing against the shore.",metaphor,Run: ae0d3f81-3d51-43a0-934f-d5d500480a52; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+188,"My stomach churned with a slow, heavy earthquake.",metaphor,Run: ae0d3f81-3d51-43a0-934f-d5d500480a52; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+189,The fever pressed a hot palm against my forehead.,metaphor,Run: ae0d3f81-3d51-43a0-934f-d5d500480a52; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+190,My legs turned to wet concrete on the stairs.,metaphor,Run: ae0d3f81-3d51-43a0-934f-d5d500480a52; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+191,Fatigue weighed me down like a waterlogged backpack on a hike.,metaphor,Run: 742da42d-0daa-46c8-93b5-4060ad577748; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+192,"A searing pain pierced my earlobe, as if a rusty screwdriver had jammed it.",metaphor,Run: 742da42d-0daa-46c8-93b5-4060ad577748; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+193,"My breath came out ragged and paper-thin, leaving me gasping like an underwater swimmer.",metaphor,Run: 742da42d-0daa-46c8-93b5-4060ad577748; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+194,"Every cough sawed at my sternum, relentless as a chainsaw through dry wood.",metaphor,Run: 742da42d-0daa-46c8-93b5-4060ad577748; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+195,"A low static hummed behind my eyes, pulsating with an electric bass line.",metaphor,Run: 742da42d-0daa-46c8-93b5-4060ad577748; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+196,"My legs turned to wet concrete on the stairs, heavy and unyielding.",metaphor,Run: 742da42d-0daa-46c8-93b5-4060ad577748; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+197,"A cold sweat dripped onto my tongue, a slow-moving lava flowing over volcanic rock.",metaphor,Run: 742da42d-0daa-46c8-93b5-4060ad577748; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+198,"The fever pressed a hot palm against my forehead, radiating heat like a blast furnace.",metaphor,Run: 742da42d-0daa-46c8-93b5-4060ad577748; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+199,"A sharp ache chewed through my knee, gnawing at it like a mouse through cardboard.",metaphor,Run: 742da42d-0daa-46c8-93b5-4060ad577748; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+200,"A dull ache throbbed in my jaw, throbbing with the bass of a distant earthquake.",metaphor,Run: 742da42d-0daa-46c8-93b5-4060ad577748; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+201,My breath came out ragged and paper-thin.,metaphor,Run: a9ef9f2e-d657-4c87-9d24-ee375804cc1e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+202,A low static hummed behind my eyes.,metaphor,Run: a9ef9f2e-d657-4c87-9d24-ee375804cc1e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+203,My legs turned to wet concrete on the stairs.,metaphor,Run: a9ef9f2e-d657-4c87-9d24-ee375804cc1e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+204,A sharp ache chewed through my knee.,metaphor,Run: a9ef9f2e-d657-4c87-9d24-ee375804cc1e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+205,The fever pressed a hot palm against my forehead.,metaphor,Run: a9ef9f2e-d657-4c87-9d24-ee375804cc1e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+206,Every cough sawed at my sternum.,metaphor,Run: a9ef9f2e-d657-4c87-9d24-ee375804cc1e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+207,"I felt a bruised, heavy silence in my chest.",metaphor,Run: a9ef9f2e-d657-4c87-9d24-ee375804cc1e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+208,The pain of every step felt like a slow-moving tide.,metaphor,Run: a9ef9f2e-d657-4c87-9d24-ee375804cc1e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+209,"A dull buzzing filled my ears, threatening to burst.",metaphor,Run: a9ef9f2e-d657-4c87-9d24-ee375804cc1e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+210,"A tight band wrapped around my throat, squeezing the air out.",metaphor,Run: a9ef9f2e-d657-4c87-9d24-ee375804cc1e; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+211,"My calves hardened into iron, unyielding and cold to the touch.",metaphor,Run: 07a19d46-ae53-454b-b14e-43f120b00802; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+212,A fever raged across my skin like a wildfire consuming everything in its path.,metaphor,Run: 07a19d46-ae53-454b-b14e-43f120b00802; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+213,My heartbeat pounded in my ears like a hammer on an anvil.,metaphor,Run: 07a19d46-ae53-454b-b14e-43f120b00802; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+214,My knees turned to frozen glass on the icy sidewalk.,metaphor,Run: 07a19d46-ae53-454b-b14e-43f120b00802; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+215,The pain of my menstrual cramps was a screaming freight train tearing through my uterus.,metaphor,Run: 07a19d46-ae53-454b-b14e-43f120b00802; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+216,"A wave of fatigue crashed over me, weighing me down like a boulder in the ocean.",metaphor,Run: 07a19d46-ae53-454b-b14e-43f120b00802; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+217,"My breath came out in ragged, paper-thin gasps.",metaphor,Run: 07a19d46-ae53-454b-b14e-43f120b00802; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+218,The dizziness spun me around like a top on a merry-go-round.,metaphor,Run: 07a19d46-ae53-454b-b14e-43f120b00802; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+219,"My back muscles stiffened into wooden slats, unyielding and still.",metaphor,Run: 07a19d46-ae53-454b-b14e-43f120b00802; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+220,"A low-grade cough churned like a stagnant pond, its waters murky and slow.",metaphor,Run: 07a19d46-ae53-454b-b14e-43f120b00802; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+221,My calves hardened into iron as I stood for hours.,metaphor,Run: 11ab37ff-c484-4c74-a656-e12d6a18cfd9; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+222,Her arms felt like thick rope after a week of heavy lifting.,metaphor,Run: 11ab37ff-c484-4c74-a656-e12d6a18cfd9; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+223,The numbness in my toes had frozen into a block of ice.,metaphor,Run: 11ab37ff-c484-4c74-a656-e12d6a18cfd9; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+224,Fatigue wrapped itself around my spine like a shroud.,metaphor,Run: 11ab37ff-c484-4c74-a656-e12d6a18cfd9; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+225,The dryness in her mouth made it feel like chewing leather.,metaphor,Run: 11ab37ff-c484-4c74-a656-e12d6a18cfd9; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+226,"A low hum filled the pit of my stomach, a dull thrumming.",metaphor,Run: 11ab37ff-c484-4c74-a656-e12d6a18cfd9; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+227,My ears felt like two empty buckets after a long silence.,metaphor,Run: 11ab37ff-c484-4c74-a656-e12d6a18cfd9; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+228,"The weight of her tears pressed down on her shoulders, a heavy chain.",metaphor,Run: 11ab37ff-c484-4c74-a656-e12d6a18cfd9; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+229,Her eyes were two dark pools of oil on a still surface.,metaphor,Run: 11ab37ff-c484-4c74-a656-e12d6a18cfd9; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+230,"The fatigue seeped into my bones like a cold, slow-moving tide.",metaphor,Run: 11ab37ff-c484-4c74-a656-e12d6a18cfd9; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+231,Grief settled behind my eardrums like a fog.,metaphor,Run: 6890e37d-0ddd-4f58-b1d9-42ccf7686568; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+232,My breath came out ragged and paper-thin in the quiet.,metaphor,Run: 6890e37d-0ddd-4f58-b1d9-42ccf7686568; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+233,A low static hummed behind my eyes like a distant hum.,metaphor,Run: 6890e37d-0ddd-4f58-b1d9-42ccf7686568; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+234,"Fog pooled behind my eyes, obscuring all sensation.",metaphor,Run: 6890e37d-0ddd-4f58-b1d9-42ccf7686568; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+235,"A sharp ache chewed through my knee, leaving a trail of numbness.",metaphor,Run: 6890e37d-0ddd-4f58-b1d9-42ccf7686568; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+236,"My legs turned to wet concrete on the stairs, heavy and unyielding.",metaphor,Run: 6890e37d-0ddd-4f58-b1d9-42ccf7686568; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+237,"Thunder rumbled through my chest, shaking me to my core.",metaphor,Run: 6890e37d-0ddd-4f58-b1d9-42ccf7686568; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+238,"The fever pressed a hot palm against my forehead, searing the skin.",metaphor,Run: 6890e37d-0ddd-4f58-b1d9-42ccf7686568; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+239,"I felt a bruised, heavy silence in my chest, suffocating me.",metaphor,Run: 6890e37d-0ddd-4f58-b1d9-42ccf7686568; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+240,"A low tide pulled the world away from me, leaving emptiness.",metaphor,Run: 6890e37d-0ddd-4f58-b1d9-42ccf7686568; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+241,My legs turned to wet concrete on the stairs.,metaphor,Run: 940ca4b1-3a0c-49c9-b335-86d5243d161c; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+242,A low static hummed behind my eyes.,metaphor,Run: 940ca4b1-3a0c-49c9-b335-86d5243d161c; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+243,The fever pressed a hot palm against my forehead.,metaphor,Run: 940ca4b1-3a0c-49c9-b335-86d5243d161c; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+244,My breath came out ragged and paper-thin.,metaphor,Run: 940ca4b1-3a0c-49c9-b335-86d5243d161c; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+245,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 940ca4b1-3a0c-49c9-b335-86d5243d161c; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+246,The pain of the headache seeped into my skin like a cold mist.,metaphor,Run: 940ca4b1-3a0c-49c9-b335-86d5243d161c; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+247,My senses grew thick as fog on a winter morning.,metaphor,Run: 940ca4b1-3a0c-49c9-b335-86d5243d161c; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+248,Fatigue clawed its way up my throat like a hungry animal.,metaphor,Run: 940ca4b1-3a0c-49c9-b335-86d5243d161c; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+249,The nausea churned in my stomach like a stormy sea.,metaphor,Run: 940ca4b1-3a0c-49c9-b335-86d5243d161c; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+250,My muscles felt like a bed of prickly thorns.,metaphor,Run: 940ca4b1-3a0c-49c9-b335-86d5243d161c; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+251,The fatigue was a heavy fog that clung to me as I stepped out of bed.,metaphor,Run: e7ef5600-f83c-4905-89ed-1193b12f7fe4; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+252,"A wave of nausea crashed over me, washing away the remnants of breakfast.",metaphor,Run: e7ef5600-f83c-4905-89ed-1193b12f7fe4; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+253,My breath came out ragged and paper-thin after a long night of crying.,metaphor,Run: e7ef5600-f83c-4905-89ed-1193b12f7fe4; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+254,My knees became creaky bridges under my weight as I stood up.,metaphor,Run: e7ef5600-f83c-4905-89ed-1193b12f7fe4; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+255,"The fever pressed a hot palm against my forehead, leaving a searing burn.",metaphor,Run: e7ef5600-f83c-4905-89ed-1193b12f7fe4; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+256,"A low static hummed behind my eyes, growing louder with each passing moment.",metaphor,Run: e7ef5600-f83c-4905-89ed-1193b12f7fe4; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+257,The pain of my broken arm became a heavy weight I dragged behind me.,metaphor,Run: e7ef5600-f83c-4905-89ed-1193b12f7fe4; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+258,"I felt a bruised, heavy silence in my chest after the argument.",metaphor,Run: e7ef5600-f83c-4905-89ed-1193b12f7fe4; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+259,"My legs turned to wet concrete on the stairs, refusing to hold me up.",metaphor,Run: e7ef5600-f83c-4905-89ed-1193b12f7fe4; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+260,The anxiety gnawed at my gut like a rabbit trying to get out of its cage.,metaphor,Run: e7ef5600-f83c-4905-89ed-1193b12f7fe4; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+261,Fear seeped into my fingertips like a slow-moving fog.,metaphor,Run: 6819b82f-4796-4008-9af7-d5a211651fdd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+262,Dizziness spiraled down my spine.,metaphor,Run: 6819b82f-4796-4008-9af7-d5a211651fdd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+263,A sharp ache chewed through my knee.,metaphor,Run: 6819b82f-4796-4008-9af7-d5a211651fdd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+264,The fever pressed a hot palm against my forehead.,metaphor,Run: 6819b82f-4796-4008-9af7-d5a211651fdd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+265,My breath came out ragged and paper-thin.,metaphor,Run: 6819b82f-4796-4008-9af7-d5a211651fdd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+266,My legs turned to wet concrete on the stairs.,metaphor,Run: 6819b82f-4796-4008-9af7-d5a211651fdd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+267,A low static hummed behind my eyes.,metaphor,Run: 6819b82f-4796-4008-9af7-d5a211651fdd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+268,Tears dropped from a cracked dam in my chest.,metaphor,Run: 6819b82f-4796-4008-9af7-d5a211651fdd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+269,My stomach churned like a washing machine in overdrive.,metaphor,Run: 6819b82f-4796-4008-9af7-d5a211651fdd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+270,Bile tasted bitter on the back of my tongue.,metaphor,Run: 6819b82f-4796-4008-9af7-d5a211651fdd; Model: llama-3.2-3b-instruct; Prompted modifier: movement
+271,Tension seeped into my joints like a slow-moving oil spill.,metaphor,Run: 34a11178-fb17-46dc-8c49-bb477d21497d; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+272,"A tightness constricted my chest, suffocating a tender sapling.",metaphor,Run: 34a11178-fb17-46dc-8c49-bb477d21497d; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+273,"My legs turned to wet concrete on the stairs, heavy with each step.",metaphor,Run: 34a11178-fb17-46dc-8c49-bb477d21497d; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+274,"The pain clawed at my insides, tearing apart a freshly laundered sheet.",metaphor,Run: 34a11178-fb17-46dc-8c49-bb477d21497d; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+275,"A low hum buzzed behind my ears, vibrating the delicate strings of a harp.",metaphor,Run: 34a11178-fb17-46dc-8c49-bb477d21497d; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+276,"My breath came out ragged and paper-thin, a fragile, torn leaf.",metaphor,Run: 34a11178-fb17-46dc-8c49-bb477d21497d; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+277,"My muscles shuddered, contracting like a shutter closing on a stormy day.",metaphor,Run: 34a11178-fb17-46dc-8c49-bb477d21497d; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+278,"Fever crawled across my skin, leaving a trail of heat in its wake.",metaphor,Run: 34a11178-fb17-46dc-8c49-bb477d21497d; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+279,"Fatigue crept into my bones, settling into the hollows like a dark, velvety moss.",metaphor,Run: 34a11178-fb17-46dc-8c49-bb477d21497d; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+280,"Grief settled into my chest, a leaden weight that pressed down on every breath.",metaphor,Run: 34a11178-fb17-46dc-8c49-bb477d21497d; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+281,Tension seeped into my skin like a cold draft on a winter's morning.,metaphor,Run: 1248c606-4c31-4df3-9bf1-15a6c822ec25; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+282,My breath came out ragged and paper-thin after the long hike.,metaphor,Run: 1248c606-4c31-4df3-9bf1-15a6c822ec25; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+283,The ache in my knee ground against the heel of my palm.,metaphor,Run: 1248c606-4c31-4df3-9bf1-15a6c822ec25; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+284,"A low hum vibrated behind my ears, making it hard to focus.",metaphor,Run: 1248c606-4c31-4df3-9bf1-15a6c822ec25; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+285,"Fog pooled behind my eyes, obscuring everything beyond a few feet.",metaphor,Run: 1248c606-4c31-4df3-9bf1-15a6c822ec25; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+286,"My stomach churned with anxiety, as if a storm was brewing inside.",metaphor,Run: 1248c606-4c31-4df3-9bf1-15a6c822ec25; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+287,"A dull throb pulsed in time with my heartbeat, like the beat of a drum in a crowded room.",metaphor,Run: 1248c606-4c31-4df3-9bf1-15a6c822ec25; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+288,"The pressure built up inside me, threatening to burst like a dam on a mountain stream.",metaphor,Run: 1248c606-4c31-4df3-9bf1-15a6c822ec25; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+289,"Dizziness swirled around me, like a whirlpool pulling me under.",metaphor,Run: 1248c606-4c31-4df3-9bf1-15a6c822ec25; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+290,The pain in my jaw clamped down like a vice on a tightrope walker's grip.,metaphor,Run: 1248c606-4c31-4df3-9bf1-15a6c822ec25; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+291,Anxiety knotted my stomach like a fist squeezing tight.,metaphor,Run: 5f603da9-2804-44c0-9e6f-cfdc97f678e8; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+292,Fatigue wrapped around me like a soggy blanket.,metaphor,Run: 5f603da9-2804-44c0-9e6f-cfdc97f678e8; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+293,My breath came out ragged and paper-thin.,metaphor,Run: 5f603da9-2804-44c0-9e6f-cfdc97f678e8; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+294,A low static hummed behind my eyes.,metaphor,Run: 5f603da9-2804-44c0-9e6f-cfdc97f678e8; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+295,My legs turned to wet concrete on the stairs.,metaphor,Run: 5f603da9-2804-44c0-9e6f-cfdc97f678e8; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+296,The fever pressed a hot palm against my forehead.,metaphor,Run: 5f603da9-2804-44c0-9e6f-cfdc97f678e8; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+297,A sharp ache chewed through my knee like a hungry animal.,metaphor,Run: 5f603da9-2804-44c0-9e6f-cfdc97f678e8; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+298,Fear grasped my throat like a vice squeezing tight.,metaphor,Run: 5f603da9-2804-44c0-9e6f-cfdc97f678e8; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+299,"My body felt heavy and waterlogged, as if I'd swallowed a bucket of lead.",metaphor,Run: 5f603da9-2804-44c0-9e6f-cfdc97f678e8; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+300,"Dread trembled beneath my skin, its vibrations like the strings of a plucked harp.",metaphor,Run: 5f603da9-2804-44c0-9e6f-cfdc97f678e8; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+301,Fear seeped into my bones like a cold mist on a winter morning.,metaphor,Run: f31b8b8c-d8e0-4eab-85d7-e54930bb9ba6; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+302,A dull ache had become a weight that pulled me down a never-ending staircase.,metaphor,Run: f31b8b8c-d8e0-4eab-85d7-e54930bb9ba6; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+303,"My breath came out ragged and paper-thin, like the pages of an old book torn apart.",metaphor,Run: f31b8b8c-d8e0-4eab-85d7-e54930bb9ba6; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+304,"A low static hummed behind my eyes, a persistent drone that I couldn't shake off.",metaphor,Run: f31b8b8c-d8e0-4eab-85d7-e54930bb9ba6; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+305,"My legs turned to wet concrete on the stairs, heavy and unyielding.",metaphor,Run: f31b8b8c-d8e0-4eab-85d7-e54930bb9ba6; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+306,"The fever pressed a hot palm against my forehead, a relentless pressure that wouldn't ease.",metaphor,Run: f31b8b8c-d8e0-4eab-85d7-e54930bb9ba6; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+307,"A sharp ache chewed through my knee, its edges rough and jagged.",metaphor,Run: f31b8b8c-d8e0-4eab-85d7-e54930bb9ba6; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+308,"I felt a bruised, heavy silence in my chest, a stillness that was almost palpable.",metaphor,Run: f31b8b8c-d8e0-4eab-85d7-e54930bb9ba6; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+309,"The pain became a thief, stealing away my sense of balance and equilibrium.",metaphor,Run: f31b8b8c-d8e0-4eab-85d7-e54930bb9ba6; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+310,"My heart turned into a tightly wound spring, coiled and ready to snap into action.",metaphor,Run: f31b8b8c-d8e0-4eab-85d7-e54930bb9ba6; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+311,My throat was a rusty gate on a still morning.,metaphor,Run: 1b2b7ed7-64cf-4615-ade5-15635a7fcc0a; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+312,A dull ache had taken up residence in my left foot.,metaphor,Run: 1b2b7ed7-64cf-4615-ade5-15635a7fcc0a; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+313,My breath came out ragged and paper-thin.,metaphor,Run: 1b2b7ed7-64cf-4615-ade5-15635a7fcc0a; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+314,The fever pressed a hot palm against my forehead.,metaphor,Run: 1b2b7ed7-64cf-4615-ade5-15635a7fcc0a; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+315,A low static hummed behind my eyes.,metaphor,Run: 1b2b7ed7-64cf-4615-ade5-15635a7fcc0a; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+316,My legs turned to wet concrete on the stairs.,metaphor,Run: 1b2b7ed7-64cf-4615-ade5-15635a7fcc0a; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+317,The pain in my shoulder was a slow-moving landslide.,metaphor,Run: 1b2b7ed7-64cf-4615-ade5-15635a7fcc0a; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+318,A sharp ache chewed through my knee like a pair of teeth.,metaphor,Run: 1b2b7ed7-64cf-4615-ade5-15635a7fcc0a; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+319,"I felt a bruised, heavy silence in my chest.",metaphor,Run: 1b2b7ed7-64cf-4615-ade5-15635a7fcc0a; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+320,The nausea churned a muddied swamp in the pit of my stomach.,metaphor,Run: 1b2b7ed7-64cf-4615-ade5-15635a7fcc0a; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+321,A low static hummed behind my eyes.,metaphor,Run: d21e44d5-1f7b-4855-93c4-1e1d6304934d; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+322,My breath came out ragged and paper-thin.,metaphor,Run: d21e44d5-1f7b-4855-93c4-1e1d6304934d; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+323,The pain chewed through my knee like a rusty saw.,metaphor,Run: d21e44d5-1f7b-4855-93c4-1e1d6304934d; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+324,My legs turned to wet concrete on the stairs.,metaphor,Run: d21e44d5-1f7b-4855-93c4-1e1d6304934d; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+325,The fever pressed a hot palm against my forehead.,metaphor,Run: d21e44d5-1f7b-4855-93c4-1e1d6304934d; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+326,"A dull, thrumming vibration thrummed through my body.",metaphor,Run: d21e44d5-1f7b-4855-93c4-1e1d6304934d; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+327,A sharp ache seared through my calf.,metaphor,Run: d21e44d5-1f7b-4855-93c4-1e1d6304934d; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+328,My body felt like a rusty gate in the morning.,metaphor,Run: d21e44d5-1f7b-4855-93c4-1e1d6304934d; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+329,"My skin was a parched, cracked earth in the desert.",metaphor,Run: d21e44d5-1f7b-4855-93c4-1e1d6304934d; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+330,"The fatigue dragged a heavy, black cloud across my eyes.",metaphor,Run: d21e44d5-1f7b-4855-93c4-1e1d6304934d; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+331,Fog pooled behind my eyes.,metaphor,Run: b1fe3346-8933-49a3-9fca-fd3d701b8f2e; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+332,A low static hummed in the depths of my ears.,metaphor,Run: b1fe3346-8933-49a3-9fca-fd3d701b8f2e; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+333,Thunder rolled through the hollow of my throat.,metaphor,Run: b1fe3346-8933-49a3-9fca-fd3d701b8f2e; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+334,Rainwater seeped into the crevices of my skin.,metaphor,Run: b1fe3346-8933-49a3-9fca-fd3d701b8f2e; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+335,Ice crunched beneath my fingertips.,metaphor,Run: b1fe3346-8933-49a3-9fca-fd3d701b8f2e; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+336,A warm breeze swept through the tunnels of my sinuses.,metaphor,Run: b1fe3346-8933-49a3-9fca-fd3d701b8f2e; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+337,Mist blurred the edges of my vision.,metaphor,Run: b1fe3346-8933-49a3-9fca-fd3d701b8f2e; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+338,Echoes bounced off the walls of my eardrums.,metaphor,Run: b1fe3346-8933-49a3-9fca-fd3d701b8f2e; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+339,Frost etched itself into the curves of my cheekbones.,metaphor,Run: b1fe3346-8933-49a3-9fca-fd3d701b8f2e; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+340,Tornado winds twisted through the latticework of my nerves.,metaphor,Run: b1fe3346-8933-49a3-9fca-fd3d701b8f2e; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+341,"Fog crept behind my eyelids, obscuring the world outside.",metaphor,Run: de9f33bf-4a68-4978-9e8a-2d1ad18f26c6; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+342,My legs turned to lead on the worn stairs.,metaphor,Run: de9f33bf-4a68-4978-9e8a-2d1ad18f26c6; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+343,A low hum vibrated in the soles of my feet.,metaphor,Run: de9f33bf-4a68-4978-9e8a-2d1ad18f26c6; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+344,My breath came out ragged and paper-thin.,metaphor,Run: de9f33bf-4a68-4978-9e8a-2d1ad18f26c6; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+345,The ache in my knee was a slow-moving landslide.,metaphor,Run: de9f33bf-4a68-4978-9e8a-2d1ad18f26c6; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+346,The pain in my tooth felt like a tight lid being sealed.,metaphor,Run: de9f33bf-4a68-4978-9e8a-2d1ad18f26c6; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+347,Dread seeped into my bones like cold water.,metaphor,Run: de9f33bf-4a68-4978-9e8a-2d1ad18f26c6; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+348,A heavy weight rested against my chest.,metaphor,Run: de9f33bf-4a68-4978-9e8a-2d1ad18f26c6; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+349,"The nausea churned in a tiny, churning storm.",metaphor,Run: de9f33bf-4a68-4978-9e8a-2d1ad18f26c6; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+350,The fatigue wrapped itself around me like a wet shroud.,metaphor,Run: de9f33bf-4a68-4978-9e8a-2d1ad18f26c6; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+351,My breath came out ragged and paper-thin.,metaphor,Run: 9d56c84b-647e-4d87-b0e4-aeac0e752323; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+352,A low static hummed behind my eyes.,metaphor,Run: 9d56c84b-647e-4d87-b0e4-aeac0e752323; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+353,Fatigue felt like a dense fog clamped to my limbs.,metaphor,Run: 9d56c84b-647e-4d87-b0e4-aeac0e752323; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+354,A sharp ache chewed through my knee.,metaphor,Run: 9d56c84b-647e-4d87-b0e4-aeac0e752323; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+355,My legs turned to wet concrete on the stairs.,metaphor,Run: 9d56c84b-647e-4d87-b0e4-aeac0e752323; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+356,"My voice dropped to a heavy, muffled drum.",metaphor,Run: 9d56c84b-647e-4d87-b0e4-aeac0e752323; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+357,Pain stitched a jagged seam across my forehead.,metaphor,Run: 9d56c84b-647e-4d87-b0e4-aeac0e752323; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+358,Fear crept in like a chill that seeped into my bones.,metaphor,Run: 9d56c84b-647e-4d87-b0e4-aeac0e752323; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+359,My mouth felt like a desert with sandpaper grit.,metaphor,Run: 9d56c84b-647e-4d87-b0e4-aeac0e752323; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+360,Grief pressed a heavy weight against my chest.,metaphor,Run: 9d56c84b-647e-4d87-b0e4-aeac0e752323; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+361,Ice skaters on thin ice stumbled in my feet.,metaphor,Run: c62302d5-bee0-4c62-8254-a0e5fb86c441; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+362,A low tide lapped at the edges of my ears.,metaphor,Run: c62302d5-bee0-4c62-8254-a0e5fb86c441; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+363,Fog pooled behind my eyes.,metaphor,Run: c62302d5-bee0-4c62-8254-a0e5fb86c441; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+364,Thunder rumbled through my ribcage.,metaphor,Run: c62302d5-bee0-4c62-8254-a0e5fb86c441; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+365,"My skin was a dry, cracked lake bed.",metaphor,Run: c62302d5-bee0-4c62-8254-a0e5fb86c441; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+366,A hurricane howled in the tunnels of my nose.,metaphor,Run: c62302d5-bee0-4c62-8254-a0e5fb86c441; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+367,A foggy mirror reflected my confusion.,metaphor,Run: c62302d5-bee0-4c62-8254-a0e5fb86c441; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+368,A cold draft swooped in to grab my arm.,metaphor,Run: c62302d5-bee0-4c62-8254-a0e5fb86c441; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+369,Bare branches snapped in the trees of my knees.,metaphor,Run: c62302d5-bee0-4c62-8254-a0e5fb86c441; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+370,A heavy fog shrouded the edges of my vision.,metaphor,Run: c62302d5-bee0-4c62-8254-a0e5fb86c441; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+371,"A tinny, frayed ache pulled at my jaw.",metaphor,Run: 266c45a2-c4f5-40b6-a768-3bd54e4ec6b1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+372,A low static hummed behind my eyes.,metaphor,Run: 266c45a2-c4f5-40b6-a768-3bd54e4ec6b1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+373,The fever pressed a hot palm against my forehead.,metaphor,Run: 266c45a2-c4f5-40b6-a768-3bd54e4ec6b1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+374,My legs turned to wet concrete on the stairs.,metaphor,Run: 266c45a2-c4f5-40b6-a768-3bd54e4ec6b1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+375,A heavy fog clung to my throat.,metaphor,Run: 266c45a2-c4f5-40b6-a768-3bd54e4ec6b1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+376,Gumdrop-sized bumps rose on my skin like bruises.,metaphor,Run: 266c45a2-c4f5-40b6-a768-3bd54e4ec6b1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+377,"A tight, drawn thread pulled at my tongue.",metaphor,Run: 266c45a2-c4f5-40b6-a768-3bd54e4ec6b1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+378,Rust-colored shadows crept up my arms.,metaphor,Run: 266c45a2-c4f5-40b6-a768-3bd54e4ec6b1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+379,A chunk of ice settled in my stomach.,metaphor,Run: 266c45a2-c4f5-40b6-a768-3bd54e4ec6b1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+380,A smooth stone ground against my ribs.,metaphor,Run: 266c45a2-c4f5-40b6-a768-3bd54e4ec6b1; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+381,"Fog pooled behind my eyes, obscuring the world.",metaphor,Run: 5eca8d7d-8b91-47c5-9222-9993b4dc20fd; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+382,A low hum of thunder rumbled through my chest.,metaphor,Run: 5eca8d7d-8b91-47c5-9222-9993b4dc20fd; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+383,"My breath came out ragged and paper-thin, like a worn newspaper.",metaphor,Run: 5eca8d7d-8b91-47c5-9222-9993b4dc20fd; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+384,"A cold wind howled through my veins, sending shivers down my spine.",metaphor,Run: 5eca8d7d-8b91-47c5-9222-9993b4dc20fd; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+385,The pain in my knee was a rusty gate scraping against concrete.,metaphor,Run: 5eca8d7d-8b91-47c5-9222-9993b4dc20fd; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+386,"A heavy fog of fatigue clung to me, weighing me down.",metaphor,Run: 5eca8d7d-8b91-47c5-9222-9993b4dc20fd; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+387,"The ache in my leg was a slow-moving landslide, inching its way up the mountain.",metaphor,Run: 5eca8d7d-8b91-47c5-9222-9993b4dc20fd; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+388,"My head spun with a stormy sea, waves crashing against the shore of my skull.",metaphor,Run: 5eca8d7d-8b91-47c5-9222-9993b4dc20fd; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+389,"A dense fog of dizziness seeped into my brain, making it hard to think clearly.",metaphor,Run: 5eca8d7d-8b91-47c5-9222-9993b4dc20fd; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+390,"A siren's wail pierced through my eardrums, echoing off the walls of my skull.",metaphor,Run: 5eca8d7d-8b91-47c5-9222-9993b4dc20fd; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+391,Fear crept over me like a frost on a winter morning.,metaphor,Run: 376699d5-f7d2-4f0a-8674-cd39c14e2de4; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+392,My throat was a swollen sea with waves crashing against my jaw.,metaphor,Run: 376699d5-f7d2-4f0a-8674-cd39c14e2de4; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+393,A dull ache seeped into my bones like cold oil seeping into a leaky engine.,metaphor,Run: 376699d5-f7d2-4f0a-8674-cd39c14e2de4; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+394,"My legs turned to lead on the stairs, heavy with weight.",metaphor,Run: 376699d5-f7d2-4f0a-8674-cd39c14e2de4; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+395,The pain in my tooth was a swarm of angry bees buzzing around my jaw.,metaphor,Run: 376699d5-f7d2-4f0a-8674-cd39c14e2de4; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+396,"My breath was a ragged sail on a stormy sea, crashing against the shore of my lungs.",metaphor,Run: 376699d5-f7d2-4f0a-8674-cd39c14e2de4; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+397,Fatigue wrapped itself around me like a damp shroud.,metaphor,Run: 376699d5-f7d2-4f0a-8674-cd39c14e2de4; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+398,"My stomach churned with a restless earthquake, shaking my very foundations.",metaphor,Run: 376699d5-f7d2-4f0a-8674-cd39c14e2de4; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+399,A searing pain shot through my knee like a sharp knife slicing through butter.,metaphor,Run: 376699d5-f7d2-4f0a-8674-cd39c14e2de4; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+400,My mind was a muddled pond with murky waters swirling around my thoughts.,metaphor,Run: 376699d5-f7d2-4f0a-8674-cd39c14e2de4; Model: llama-3.2-3b-instruct; Prompted modifier: sensory-adjective
+401,My legs turned to wet concrete on the stairs.,metaphor,Run: 4e1b44ac-c39a-4be4-9ee3-f0ca1fd55e9b; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+402,A sharp ache chewed through my knee.,metaphor,Run: 4e1b44ac-c39a-4be4-9ee3-f0ca1fd55e9b; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+403,My breath came out ragged and paper-thin.,metaphor,Run: 4e1b44ac-c39a-4be4-9ee3-f0ca1fd55e9b; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+404,The fever pressed a hot palm against my forehead.,metaphor,Run: 4e1b44ac-c39a-4be4-9ee3-f0ca1fd55e9b; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+405,My stomach churned and spat out a sea of bitter vinegar.,metaphor,Run: 4e1b44ac-c39a-4be4-9ee3-f0ca1fd55e9b; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+406,Fatigue wrapped itself around me like a shroud of lead.,metaphor,Run: 4e1b44ac-c39a-4be4-9ee3-f0ca1fd55e9b; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+407,"My ears became a bowl of still water, reflecting the sounds of the world.",metaphor,Run: 4e1b44ac-c39a-4be4-9ee3-f0ca1fd55e9b; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+408,A low static hummed behind my eyes.,metaphor,Run: 4e1b44ac-c39a-4be4-9ee3-f0ca1fd55e9b; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+409,My calves hardened into iron beneath my skin.,metaphor,Run: 4e1b44ac-c39a-4be4-9ee3-f0ca1fd55e9b; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+410,The pain in my side seethed and bubbled like a cauldron of boiling oil.,metaphor,Run: 4e1b44ac-c39a-4be4-9ee3-f0ca1fd55e9b; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+411,A wave of fatigue crashed over me as I stood up from the table.,metaphor,Run: 41cd13db-2cfb-4b21-8f5c-90be86b3da44; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+412,The pain in my knee became a heavy anchor that pulled me down.,metaphor,Run: 41cd13db-2cfb-4b21-8f5c-90be86b3da44; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+413,My breath came out ragged and paper-thin after the long run.,metaphor,Run: 41cd13db-2cfb-4b21-8f5c-90be86b3da44; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+414,"The fever pressed a hot palm against my forehead, searing the skin.",metaphor,Run: 41cd13db-2cfb-4b21-8f5c-90be86b3da44; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+415,"I felt a bruised, heavy silence in my chest as I lay still.",metaphor,Run: 41cd13db-2cfb-4b21-8f5c-90be86b3da44; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+416,"My legs turned to wet concrete on the stairs, refusing to budge.",metaphor,Run: 41cd13db-2cfb-4b21-8f5c-90be86b3da44; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+417,"A low static hummed behind my eyes, a constant reminder of exhaustion.",metaphor,Run: 41cd13db-2cfb-4b21-8f5c-90be86b3da44; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+418,The nausea swirled in my gut like a greasy soup that refused to settle.,metaphor,Run: 41cd13db-2cfb-4b21-8f5c-90be86b3da44; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+419,"Fatigue seeped into my muscles, turning them into leaden weights.",metaphor,Run: 41cd13db-2cfb-4b21-8f5c-90be86b3da44; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+420,"Dizziness spun me around like a top, leaving me disoriented and lost.",metaphor,Run: 41cd13db-2cfb-4b21-8f5c-90be86b3da44; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+421,My calves hardened into iron as I stood for hours.,metaphor,Run: 875a7216-1c3d-4f7f-90b2-f56b588cba0d; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+422,The fever pressed a hot palm against my forehead.,metaphor,Run: 875a7216-1c3d-4f7f-90b2-f56b588cba0d; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+423,A low static hummed behind my eyes.,metaphor,Run: 875a7216-1c3d-4f7f-90b2-f56b588cba0d; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+424,My breath came out ragged and paper-thin.,metaphor,Run: 875a7216-1c3d-4f7f-90b2-f56b588cba0d; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+425,My legs turned to wet concrete on the stairs.,metaphor,Run: 875a7216-1c3d-4f7f-90b2-f56b588cba0d; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+426,A sharp ache chewed through my knee.,metaphor,Run: 875a7216-1c3d-4f7f-90b2-f56b588cba0d; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+427,Fatigue wrapped itself around me like a shroud.,metaphor,Run: 875a7216-1c3d-4f7f-90b2-f56b588cba0d; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+428,Nausea churned the ocean inside me.,metaphor,Run: 875a7216-1c3d-4f7f-90b2-f56b588cba0d; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+429,"My stomach contracted into a tight, fist-like ball.",metaphor,Run: 875a7216-1c3d-4f7f-90b2-f56b588cba0d; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+430,My mouth filled with a desert of dry dust.,metaphor,Run: 875a7216-1c3d-4f7f-90b2-f56b588cba0d; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+431,A low fog crept behind my ears.,metaphor,Run: c1860d7d-2253-4dbe-8d1b-b96e34bec3a2; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+432,Tears fell like acid onto my tongue.,metaphor,Run: c1860d7d-2253-4dbe-8d1b-b96e34bec3a2; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+433,The silence in my throat felt like a shroud.,metaphor,Run: c1860d7d-2253-4dbe-8d1b-b96e34bec3a2; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+434,"Pressure built in my chest, like an impending storm.",metaphor,Run: c1860d7d-2253-4dbe-8d1b-b96e34bec3a2; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+435,A dull hum echoed through the hollow of my throat.,metaphor,Run: c1860d7d-2253-4dbe-8d1b-b96e34bec3a2; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+436,"My heartbeat quickened, a drumbeat on the inside of my head.",metaphor,Run: c1860d7d-2253-4dbe-8d1b-b96e34bec3a2; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+437,Fatigue wrapped itself around my limbs like a shroud.,metaphor,Run: c1860d7d-2253-4dbe-8d1b-b96e34bec3a2; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+438,"My skin was a canvas of fatigue, painted in dry brushstrokes.",metaphor,Run: c1860d7d-2253-4dbe-8d1b-b96e34bec3a2; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+439,"Fear seeped into my joints, like a chill on a winter's night.",metaphor,Run: c1860d7d-2253-4dbe-8d1b-b96e34bec3a2; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+440,"Burning sensation seeped into my gums, a slow-moving ember.",metaphor,Run: c1860d7d-2253-4dbe-8d1b-b96e34bec3a2; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+441,A low static hummed behind my eyes.,metaphor,Run: 33cbe62a-e66b-4c01-801a-d1853c1d76a4; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+442,My legs turned to wet concrete on the stairs.,metaphor,Run: 33cbe62a-e66b-4c01-801a-d1853c1d76a4; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+443,"A tinny, frayed ache pulled at my jaw.",metaphor,Run: 33cbe62a-e66b-4c01-801a-d1853c1d76a4; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+444,The fever pressed a hot palm against my forehead.,metaphor,Run: 33cbe62a-e66b-4c01-801a-d1853c1d76a4; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+445,A slow-moving fog seeped into my joints.,metaphor,Run: 33cbe62a-e66b-4c01-801a-d1853c1d76a4; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+446,"The world outside felt muffled, a soft blanket wrapping around me.",metaphor,Run: 33cbe62a-e66b-4c01-801a-d1853c1d76a4; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+447,The sharpness of the pain sliced through my abdomen like a rusty knife.,metaphor,Run: 33cbe62a-e66b-4c01-801a-d1853c1d76a4; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+448,My breath came out ragged and paper-thin.,metaphor,Run: 33cbe62a-e66b-4c01-801a-d1853c1d76a4; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+449,A cold draft stirred in the pit of my stomach.,metaphor,Run: 33cbe62a-e66b-4c01-801a-d1853c1d76a4; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+450,"My vision was a dark, smeared watercolor painting.",metaphor,Run: 33cbe62a-e66b-4c01-801a-d1853c1d76a4; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+451,Fatigue clutched at my elbows like a pair of ragged gloves.,metaphor,Run: c6f422b8-acbd-429e-880f-ce012f46ee65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+452,My breath came out ragged and paper-thin after the sprint.,metaphor,Run: c6f422b8-acbd-429e-880f-ce012f46ee65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+453,"The fever pressed a hot palm against my forehead, slowly rising.",metaphor,Run: c6f422b8-acbd-429e-880f-ce012f46ee65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+454,A low static hummed behind my eyes as I lay down.,metaphor,Run: c6f422b8-acbd-429e-880f-ce012f46ee65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+455,My legs turned to wet concrete on the stairs as I descended.,metaphor,Run: c6f422b8-acbd-429e-880f-ce012f46ee65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+456,"A sharp ache chewed through my knee, demanding attention.",metaphor,Run: c6f422b8-acbd-429e-880f-ce012f46ee65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+457,My stomach churned with a hunger that gnawed at the walls.,metaphor,Run: c6f422b8-acbd-429e-880f-ce012f46ee65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+458,"Every cough sawed at my sternum, aching for release.",metaphor,Run: c6f422b8-acbd-429e-880f-ce012f46ee65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+459,My heart swelled with a swelling tide that threatened to burst.,metaphor,Run: c6f422b8-acbd-429e-880f-ce012f46ee65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+460,"The pain seeped into my bones, a cold mist that seeped in.",metaphor,Run: c6f422b8-acbd-429e-880f-ce012f46ee65; Model: llama-3.2-3b-instruct; Prompted modifier: physical-force
+461,A low hum of fog pooled behind my eyes.,metaphor,Run: 6ff932e2-63a5-46f8-bdee-1d865a47bc87; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+462,The fever pressed a hot palm against my forehead.,metaphor,Run: 6ff932e2-63a5-46f8-bdee-1d865a47bc87; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+463,My breath came out ragged and paper-thin.,metaphor,Run: 6ff932e2-63a5-46f8-bdee-1d865a47bc87; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+464,The pain seeped into my bones like a slow-moving tide.,metaphor,Run: 6ff932e2-63a5-46f8-bdee-1d865a47bc87; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+465,A sharp ache chewed through my knee.,metaphor,Run: 6ff932e2-63a5-46f8-bdee-1d865a47bc87; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+466,My stomach churned with the turbulent waves of a stormy sea.,metaphor,Run: 6ff932e2-63a5-46f8-bdee-1d865a47bc87; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+467,A low static hummed behind my ears.,metaphor,Run: 6ff932e2-63a5-46f8-bdee-1d865a47bc87; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+468,My legs turned to wet concrete on the stairs.,metaphor,Run: 6ff932e2-63a5-46f8-bdee-1d865a47bc87; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+469,Fog crept up my nose and shrouded my sinuses.,metaphor,Run: 6ff932e2-63a5-46f8-bdee-1d865a47bc87; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+470,"A loud rumble echoed through my chest, threatening to burst free.",metaphor,Run: 6ff932e2-63a5-46f8-bdee-1d865a47bc87; Model: llama-3.2-3b-instruct; Prompted modifier: embedded-phenomenon
+471,My legs turned to wet concrete on the stairs as I tried to navigate the creaky floor.,metaphor,Run: 1e2db911-13da-4753-bc08-fa1603e86360; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+472,A low static hummed behind my eyes when I was anxious or unsure.,metaphor,Run: 1e2db911-13da-4753-bc08-fa1603e86360; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+473,My lungs fought to pull air through a straw as I lay in bed with a cold.,metaphor,Run: 1e2db911-13da-4753-bc08-fa1603e86360; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+474,"I felt a bruised, heavy silence in my chest, like someone had sat on it.",metaphor,Run: 1e2db911-13da-4753-bc08-fa1603e86360; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+475,"A sharp ache chewed through my knee, biting and relentless in its persistence.",metaphor,Run: 1e2db911-13da-4753-bc08-fa1603e86360; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+476,My calves hardened into iron as I stood for hours without rest.,metaphor,Run: 1e2db911-13da-4753-bc08-fa1603e86360; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+477,"My breath came out ragged and paper-thin, like a whispered secret in the night.",metaphor,Run: 1e2db911-13da-4753-bc08-fa1603e86360; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+478,"The fever pressed a hot palm against my forehead, radiating heat and discomfort.",metaphor,Run: 1e2db911-13da-4753-bc08-fa1603e86360; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+479,A low buzz vibrated through my arms as I waited for the bus to arrive.,metaphor,Run: 1e2db911-13da-4753-bc08-fa1603e86360; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+480,"My jaw stiffened into stone, refusing to yield to the pressure of biting down.",metaphor,Run: 1e2db911-13da-4753-bc08-fa1603e86360; Model: llama-3.2-3b-instruct; Prompted modifier: body-transformation
+481,A warm breeze of exhaustion wrapped around my shoulders.,metaphor,Run: cbca7eb9-9d73-4a2c-8b24-633ad8ac0559; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+482,My breath came out in tangled threads of gray.,metaphor,Run: cbca7eb9-9d73-4a2c-8b24-633ad8ac0559; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+483,A sharp ache chewed through my knee like sandpaper on rough wood.,metaphor,Run: cbca7eb9-9d73-4a2c-8b24-633ad8ac0559; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+484,My heart thudded against my rib cage like a trapped cat trying to break free.,metaphor,Run: cbca7eb9-9d73-4a2c-8b24-633ad8ac0559; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+485,Frosty air seeped into my bones on a cold winter's night.,metaphor,Run: cbca7eb9-9d73-4a2c-8b24-633ad8ac0559; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+486,A low hum of nausea vibrated behind my ears.,metaphor,Run: cbca7eb9-9d73-4a2c-8b24-633ad8ac0559; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+487,"A tinny, frayed ache pulled at my jaw like a rusty hinge.",metaphor,Run: cbca7eb9-9d73-4a2c-8b24-633ad8ac0559; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+488,"My legs turned to wet concrete on the stairs, heavy and unyielding.",metaphor,Run: cbca7eb9-9d73-4a2c-8b24-633ad8ac0559; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+489,"A gentle, lapping wave of fatigue washed over me.",metaphor,Run: cbca7eb9-9d73-4a2c-8b24-633ad8ac0559; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+490,My skin prickled with gooseflesh in response to the sudden chill.,metaphor,Run: cbca7eb9-9d73-4a2c-8b24-633ad8ac0559; Model: llama-3.2-3b-instruct; Prompted modifier: material-adjectives
+491,My breath came out ragged and paper-thin.,metaphor,Run: e06d4be1-b5eb-4613-afc6-697e33a77677; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+492,"I felt a bruised, heavy silence in my chest.",metaphor,Run: e06d4be1-b5eb-4613-afc6-697e33a77677; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+493,A low static hummed behind my eyes.,metaphor,Run: e06d4be1-b5eb-4613-afc6-697e33a77677; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+494,The fever pressed a hot palm against my forehead.,metaphor,Run: e06d4be1-b5eb-4613-afc6-697e33a77677; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+495,My legs turned to wet concrete on the stairs.,metaphor,Run: e06d4be1-b5eb-4613-afc6-697e33a77677; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+496,A sharp ache chewed through my knee.,metaphor,Run: e06d4be1-b5eb-4613-afc6-697e33a77677; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+497,Darkness seeped into my skin like a stain.,metaphor,Run: e06d4be1-b5eb-4613-afc6-697e33a77677; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+498,The pain became a slow-moving fog that obscured my vision.,metaphor,Run: e06d4be1-b5eb-4613-afc6-697e33a77677; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+499,Fatigue crept up and wrapped itself around my spine.,metaphor,Run: e06d4be1-b5eb-4613-afc6-697e33a77677; Model: llama-3.2-3b-instruct; Prompted modifier: transformation
+500,The nausea churned into a churning sea in my stomach.,metaphor,Run: e06d4be1-b5eb-4613-afc6-697e33a77677; Model: llama-3.2-3b-instruct; Prompted modifier: transformation

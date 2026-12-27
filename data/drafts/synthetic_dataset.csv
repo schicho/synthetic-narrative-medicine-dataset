@@ -1,0 +1,11 @@
+ID,Phrase,Category,Notes
+1,Fatigue dragged me across the floor.,metaphor,Run: cd356331-d0ed-49e8-8497-c9a2dd5bc7ba; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+2,A low static hummed behind my eyes.,metaphor,Run: cd356331-d0ed-49e8-8497-c9a2dd5bc7ba; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+3,The pain seeped into my skin like a cold sweat.,metaphor,Run: cd356331-d0ed-49e8-8497-c9a2dd5bc7ba; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+4,My breath came out ragged and paper-thin.,metaphor,Run: cd356331-d0ed-49e8-8497-c9a2dd5bc7ba; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+5,My mind felt lost in a maze of dark alleys.,metaphor,Run: cd356331-d0ed-49e8-8497-c9a2dd5bc7ba; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+6,A sharp ache chewed through my knee.,metaphor,Run: cd356331-d0ed-49e8-8497-c9a2dd5bc7ba; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+7,My legs turned to wet concrete on the stairs.,metaphor,Run: cd356331-d0ed-49e8-8497-c9a2dd5bc7ba; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+8,Fear clamped its jaws on my throat.,metaphor,Run: cd356331-d0ed-49e8-8497-c9a2dd5bc7ba; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+9,"A low hum filled my ears, vibrating with every beat.",metaphor,Run: cd356331-d0ed-49e8-8497-c9a2dd5bc7ba; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
+10,"My body trembled with a quiet, steady shiver.",metaphor,Run: cd356331-d0ed-49e8-8497-c9a2dd5bc7ba; Model: llama-3.2-3b-instruct; Prompted modifier: transitive-action
